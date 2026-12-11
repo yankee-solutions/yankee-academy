@@ -1,0 +1,188 @@
+import { useEffect, useState } from "react";
+import { Link, useParams } from "react-router-dom";
+import { api } from "../lib/api";
+import type { LearnerRow, PublicCertificate, Role, Submission } from "../lib/backend";
+import { errorText, useSession } from "../lib/session";
+import { COURSES, LINES, course } from "../data/curriculum";
+import { usePageTitle } from "../components/ui";
+
+const date = (s: string) => new Date(s).toLocaleDateString("en-GB", { day: "numeric", month: "short", year: "numeric" });
+
+export function Trainer() {
+  usePageTitle("Trainer");
+  const { toast } = useSession();
+  const [subs, setSubs] = useState<Submission[] | null>(null);
+  const [learners, setLearners] = useState<LearnerRow[] | null>(null);
+  const [err, setErr] = useState("");
+  const [filter, setFilter] = useState<"submitted" | "all">("submitted");
+  const load = async () => {
+    try { const [s, l] = await Promise.all([api.allSubmissions(), api.learners()]); setSubs(s); setLearners(l); }
+    catch (x) { setErr(errorText(x)); }
+  };
+  useEffect(() => { load(); }, []);
+  const review = async (s: Submission, status: "approved" | "changes_requested") => {
+    const feedback = (document.getElementById("fb-" + s.id) as HTMLTextAreaElement | null)?.value || "";
+    if (status === "changes_requested" && !feedback.trim()) return toast("Add feedback so the learner knows what to change.");
+    try { await api.review(s.id, status, feedback); toast(status === "approved" ? "Approved." : "Sent back with feedback."); load(); }
+    catch (x) { toast(errorText(x)); }
+  };
+  const shown = (subs || []).filter((s) => filter === "all" || s.status === "submitted");
+  return (
+    <div className="wrap page">
+      <span className="eyebrow">Trainer</span>
+      <h1>Projects to <em>review.</em></h1>
+      {err && <div className="alert err" role="alert">{err}</div>}
+      <div className="goal-row" role="group" aria-label="Filter" style={{ margin: "10px 0 18px" }}>
+        <button aria-pressed={filter === "submitted"} onClick={() => setFilter("submitted")}>Waiting ({(subs || []).filter((s) => s.status === "submitted").length})</button>
+        <button aria-pressed={filter === "all"} onClick={() => setFilter("all")}>All</button>
+      </div>
+      {subs && !shown.length && <p className="muted">Nothing waiting for review.</p>}
+      <div style={{ display: "grid", gap: 12 }}>
+        {shown.map((s) => (
+          <div className="card" key={s.id}>
+            <div className="tagrow"><span>{COURSES[s.courseId]?.title || s.courseId}</span><span>{s.learner || "Learner"}</span><span>{date(s.createdAt)}</span><span className={"status " + s.status}>{s.status.replace("_", " ")}</span></div>
+            <p style={{ margin: "10px 0", wordBreak: "break-all" }}><a href={s.url} target="_blank" rel="noopener noreferrer nofollow">{s.url}</a></p>
+            {s.note && <p className="muted" style={{ marginTop: 0 }}>{s.note}</p>}
+            <p className="small muted" style={{ marginTop: 0 }}>Brief: {COURSES[s.courseId]?.project}</p>
+            <label className="field"><span>Feedback</span><textarea id={"fb-" + s.id} defaultValue={s.feedback || ""} maxLength={2000} /></label>
+            <div style={{ display: "flex", gap: 10, flexWrap: "wrap" }}>
+              <button className="btn primary small" onClick={() => review(s, "approved")}>Approve</button>
+              <button className="btn small" onClick={() => review(s, "changes_requested")}>Ask for changes</button>
+            </div>
+          </div>
+        ))}
+      </div>
+
+      <section className="section" style={{ paddingTop: 56 }}>
+        <h2>Learners</h2>
+        {learners && (
+          <div className="table-wrap">
+            <table>
+              <thead><tr><th>Name</th><th>Email</th><th>Joined</th><th>Lessons</th><th>Certificates</th></tr></thead>
+              <tbody>{learners.map((l) => <tr key={l.id}><td>{l.fullName || "—"}</td><td>{l.email}</td><td>{date(l.createdAt)}</td><td>{l.lessonsDone}</td><td>{l.certificates}</td></tr>)}</tbody>
+            </table>
+          </div>
+        )}
+      </section>
+    </div>
+  );
+}
+
+export function Admin() {
+  usePageTitle("Admin");
+  const { profile, toast } = useSession();
+  const [rows, setRows] = useState<LearnerRow[] | null>(null);
+  const [q, setQ] = useState("");
+  const [err, setErr] = useState("");
+  const load = async () => { try { setRows(await api.learners()); } catch (x) { setErr(errorText(x)); } };
+  useEffect(() => { load(); }, []);
+  const change = async (r: LearnerRow, role: Role) => {
+    if (role === r.role) return;
+    if (!window.confirm(`Make ${r.fullName || r.email} a ${role}?`)) return load();
+    try { await api.setRole(r.id, role); toast("Role updated."); load(); } catch (x) { toast(errorText(x)); load(); }
+  };
+  const shown = (rows || []).filter((r) => !q || (r.fullName + " " + r.email).toLowerCase().includes(q.toLowerCase()));
+  const staff = (rows || []).filter((r) => r.role !== "learner");
+  return (
+    <div className="wrap page">
+      <span className="eyebrow">Admin</span>
+      <h1>People and <em>roles.</em></h1>
+      <p className="lead">Everyone who joins is a learner. Only admins can make someone a trainer or admin, here.</p>
+      {err && <div className="alert err" role="alert">{err}</div>}
+      {rows && <p className="muted">{rows.length} accounts · {staff.length} trainers and admins: {staff.map((s) => s.fullName || s.email).join(", ") || "none"}</p>}
+      <label className="field" style={{ maxWidth: 380 }}><span>Search</span><input type="text" value={q} onChange={(e) => setQ(e.target.value)} placeholder="Name or email" /></label>
+      {rows && (
+        <div className="table-wrap">
+          <table>
+            <thead><tr><th>Name</th><th>Email</th><th>Joined</th><th>Lessons</th><th>Role</th></tr></thead>
+            <tbody>
+              {shown.map((r) => (
+                <tr key={r.id}>
+                  <td>{r.fullName || "—"}</td><td>{r.email}</td><td>{date(r.createdAt)}</td><td>{r.lessonsDone}</td>
+                  <td>
+                    <label className="sr" htmlFor={"role-" + r.id}>Role for {r.email}</label>
+                    <select id={"role-" + r.id} value={r.role} onChange={(e) => change(r, e.target.value as Role)} disabled={r.id === profile?.id} style={{ minHeight: 40, padding: "6px 10px" }}>
+                      <option value="learner">Learner</option><option value="trainer">Trainer</option><option value="admin">Admin</option>
+                    </select>
+                  </td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+      )}
+    </div>
+  );
+}
+
+export function CertificatePage() {
+  const { code } = useParams();
+  const [cert, setCert] = useState<PublicCertificate | null | undefined>(undefined);
+  usePageTitle("Certificate");
+  useEffect(() => { api.verify(code || "").then(setCert).catch(() => setCert(null)); }, [code]);
+  if (cert === undefined) return <div className="wrap page"><p className="muted">Checking certificate…</p></div>;
+  if (!cert) return (
+    <div className="narrow page"><span className="eyebrow">Certificate check</span><h1>No certificate <em>found.</em></h1>
+      <p className="lead">There's no Yankee AI Academy certificate with the code “{code}”. Check the code and try again.</p></div>
+  );
+  const c = course(cert.courseId);
+  const line = c ? LINES.find((l) => l.id === c.lines[0]) : undefined;
+  const url = `${location.origin}/certificate/${code}`;
+  return (
+    <div className="wrap page">
+      <div className="cert">
+        <svg className="bars" viewBox="0 0 200 200" aria-hidden="true">
+          {LINES.map((l, i) => <path key={l.id} d={`M${30 + i * 24} 0 V${120 - i * 8} Q${30 + i * 24} ${150 - i * 8} ${60 + i * 24} ${150 - i * 8} H220`} stroke={l.colorLight} strokeWidth="9" fill="none" strokeLinecap="round" />)}
+        </svg>
+        <div className="cert-brand" style={{ position: "relative", display: "flex", alignItems: "center", gap: 10, fontFamily: "var(--display)", fontWeight: 700 }}>
+          <img src="/ys-monogram.png" alt="" width="23" height="34" /> Yankee AI Academy
+        </div>
+        <p className="mono" style={{ marginTop: 40, color: "#444a5c" }}>CERTIFICATE OF COMPLETION</p>
+        <p style={{ margin: "6px 0 0" }}>This certifies that</p>
+        <p className="name">{cert.name}</p>
+        <p style={{ margin: 0 }}>completed every lesson and submitted the final project for</p>
+        <h1 style={{ marginTop: 10 }}>{cert.courseTitle}</h1>
+        {cert.projectApproved && <p style={{ fontWeight: 600, color: "#3d6a00" }}>Project reviewed and approved by a Yankee trainer.</p>}
+        <div className="meta">
+          <span>ISSUED {date(cert.issuedAt).toUpperCase()}</span>
+          {line && <span style={{ color: line.colorLight }}>{line.name.toUpperCase()}</span>}
+          <span>CODE {code?.toUpperCase()}</span>
+          <span>CHECK AT {url.replace(/^https?:\/\//, "").toUpperCase()}</span>
+        </div>
+      </div>
+      <div className="no-print" style={{ display: "flex", gap: 12, flexWrap: "wrap", marginTop: 20 }}>
+        <button className="btn primary" onClick={() => window.print()}>Print or save as PDF</button>
+        <a className="btn" href={`https://www.linkedin.com/sharing/share-offsite/?url=${encodeURIComponent(url)}`} target="_blank" rel="noopener noreferrer">Share on LinkedIn</a>
+        {c && <Link className="btn" to={`/courses/${c.id}`}>About this course</Link>}
+      </div>
+    </div>
+  );
+}
+
+export function Privacy() {
+  usePageTitle("Privacy");
+  return (
+    <div className="narrow page prose">
+      <span className="eyebrow">Privacy</span>
+      <h1>Privacy, <em>in plain words.</em></h1>
+      <p className="muted">How the Yankee AI Academy (learn.yankee-solutions.com) handles your information. Written to follow the spirit of Kenya's Data Protection Act, 2019; it isn't legal advice.</p>
+      <h3>What we keep</h3>
+      <ul>
+        <li>Your account: name, email and a securely stored password (we never see your password).</li>
+        <li>Your learning: lessons you mark as done, project links you submit, trainer feedback and certificates.</li>
+      </ul>
+      <h3>Who can see it</h3>
+      <ul>
+        <li>You see your own learning. Yankee trainers and admins can see learners' progress and projects so they can review them.</li>
+        <li>Your certificate (your name, the course and the date) can be checked by anyone who has its code, so employers can verify it.</li>
+        <li>We don't sell your data or show you ads. There are no tracking or advertising cookies.</li>
+      </ul>
+      <h3>Where it's stored</h3>
+      <p>Accounts and progress are stored with Supabase, and the site is served by Cloudflare. Both protect data in transit with encryption.</p>
+      <h3>Your rights</h3>
+      <p>You can ask for a copy of your data, ask us to correct it, or delete your account: email <a href="mailto:info@yankee-solutions.com">info@yankee-solutions.com</a> from the address you signed up with. We reply within 7 working days. You can also complain to the Office of the Data Protection Commissioner (ODPC).</p>
+      <h3>Project links</h3>
+      <p>Only share links to work you're happy for a trainer to see. Don't put passwords, ID numbers or customers' private data in your projects.</p>
+    </div>
+  );
+}

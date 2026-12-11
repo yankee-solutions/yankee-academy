@@ -1,0 +1,458 @@
+{
+ "ai": {
+  "ai-basics": {
+   "title": "AI, explained for work",
+   "level": "Starter",
+   "hours": 2,
+   "project": "A one-page list of five tasks in your job AI can help with, and three it should not touch.",
+   "lessons": [
+    "What today's AI can and cannot do",
+    "Choosing an assistant: ChatGPT, Claude, Gemini, Copilot",
+    "Privacy: what never goes into a chatbot",
+    "Spotting wrong answers and made-up facts"
+   ]
+  },
+  "prompting": {
+   "title": "Prompting that works",
+   "level": "Starter",
+   "hours": 3,
+   "project": "Your own prompt library: ten tested prompts for your weekly work.",
+   "lessons": [
+    "Role, task, context, format",
+    "Giving examples and checklists",
+    "Iterating: critique, then rewrite",
+    "Saving and sharing prompts in a team"
+   ]
+  },
+  "research": {
+   "title": "Research and writing with AI",
+   "level": "Starter",
+   "hours": 3,
+   "project": "A two-page briefing on a real question at work, every claim checked against a source.",
+   "lessons": [
+    "Search assistants and citing sources",
+    "Summarising long documents and calls",
+    "Drafting emails, reports and proposals",
+    "Editing for tone and plain English"
+   ]
+  },
+  "data-ai": {
+   "title": "Analyse data with AI",
+   "level": "Practitioner",
+   "hours": 4,
+   "project": "A cleaned sales or stock sheet with three charts and a written finding.",
+   "lessons": [
+    "Cleaning a messy spreadsheet",
+    "Asking questions of your data",
+    "Charts that make the point",
+    "Checking AI's numbers by hand"
+   ]
+  },
+  "agents": {
+   "title": "AI assistants and agents",
+   "level": "Practitioner",
+   "hours": 4,
+   "project": "A custom assistant that answers from your FAQs or procedures, tested on twenty real questions.",
+   "lessons": [
+    "Custom GPTs, Claude Projects and Gemini Gems",
+    "Feeding it your documents safely",
+    "Connecting AI to forms, email and sheets",
+    "Testing, limits and human review"
+   ]
+  },
+  "ai-meetings": {
+   "title": "AI for meetings and projects",
+   "level": "Practitioner",
+   "hours": 2,
+   "project": "A meeting routine that produces notes, decisions and owners every time.",
+   "lessons": [
+    "Recording and consent",
+    "Notes, actions and follow-ups",
+    "Project plans and status updates",
+    "Keeping a team knowledge base"
+   ]
+  },
+  "ai-lead": {
+   "title": "Lead AI in your organisation",
+   "level": "Advanced",
+   "hours": 3,
+   "project": "A one-page AI policy and a 90-day rollout plan for your team.",
+   "lessons": [
+    "Where AI pays off: picking use cases",
+    "Build, buy or wait",
+    "Data protection: Kenya's Data Protection Act in practice",
+    "Training, measuring and scaling"
+   ]
+  }
+ },
+ "auto": {
+  "process": {
+   "title": "Map your process first",
+   "level": "Starter",
+   "hours": 2,
+   "project": "A one-page map of one process, with the steps worth automating marked.",
+   "lessons": [
+    "Writing down how work really happens",
+    "Finding the repeat steps",
+    "Writing a procedure people follow",
+    "Measuring time saved"
+   ]
+  },
+  "forms": {
+   "title": "Forms, sheets and email",
+   "level": "Starter",
+   "hours": 3,
+   "project": "An enquiry form that files each reply in a sheet and emails a confirmation.",
+   "lessons": [
+    "Google Forms and Microsoft Forms",
+    "A sheet as a simple database",
+    "Auto-replies and notifications",
+    "Sharing and permissions"
+   ]
+  },
+  "sheets": {
+   "title": "Spreadsheets that think",
+   "level": "Starter",
+   "hours": 4,
+   "project": "A live tracker with lookups, dropdowns and a one-tab summary.",
+   "lessons": [
+    "Formulas you will use every week",
+    "XLOOKUP, FILTER and pivot tables",
+    "Dropdowns and protected ranges",
+    "A dashboard on one tab"
+   ]
+  },
+  "nocode": {
+   "title": "No-code automations with Zapier and Make",
+   "level": "Practitioner",
+   "hours": 4,
+   "project": "Three working automations that move data between your apps.",
+   "lessons": [
+    "Triggers, actions and filters",
+    "Connecting email, sheets and a CRM",
+    "Handling errors and duplicates",
+    "Running costs, and when to stop"
+   ]
+  },
+  "whatsapp": {
+   "title": "WhatsApp Business and chatbots",
+   "level": "Practitioner",
+   "hours": 3,
+   "project": "A WhatsApp Business setup with catalogue, quick replies and an FAQ bot that hands over to a person.",
+   "lessons": [
+    "WhatsApp Business app or API",
+    "Catalogue, labels and quick replies",
+    "Chatbots with a human hand-off",
+    "Opt-in, privacy and spam rules"
+   ]
+  },
+  "apps": {
+   "title": "Build an internal tool without code",
+   "level": "Advanced",
+   "hours": 5,
+   "project": "A small app your team uses for requests, approvals or stock.",
+   "lessons": [
+    "Choosing a no-code builder",
+    "Data, screens and roles",
+    "Approvals and notifications",
+    "Handing it over and keeping it running"
+   ]
+  }
+ },
+ "money": {
+  "books": {
+   "title": "Bookkeeping basics",
+   "level": "Starter",
+   "hours": 3,
+   "project": "One month of income and expenses recorded and reconciled.",
+   "lessons": [
+    "Income, expenses and receipts",
+    "Cash book and bank reconciliation",
+    "Choosing accounting software",
+    "A monthly close in an hour"
+   ]
+  },
+  "mpesa": {
+   "title": "M-Pesa for business",
+   "level": "Starter",
+   "hours": 2,
+   "project": "A reconciled month of till or paybill statements.",
+   "lessons": [
+    "Till, paybill or Pochi la Biashara",
+    "Statements and reconciliation",
+    "Refunds, reversals and fraud signs",
+    "Linking M-Pesa to your books"
+   ]
+  },
+  "etims": {
+   "title": "eTIMS invoicing in practice",
+   "level": "Practitioner",
+   "hours": 2,
+   "project": "An invoice and receipt checklist for your team's purchases and travel.",
+   "lessons": [
+    "What eTIMS is and who it touches",
+    "Issuing and checking electronic invoices",
+    "Getting supplier invoices on the road",
+    "When to ask your tax adviser"
+   ]
+  },
+  "cash": {
+   "title": "Cash-flow planning",
+   "level": "Practitioner",
+   "hours": 3,
+   "project": "A 13-week cash-flow forecast for your business.",
+   "lessons": [
+    "Cash is not profit",
+    "Building a 13-week forecast",
+    "Late payers and deposits",
+    "Scenarios: a slow month, a big order"
+   ]
+  },
+  "pricing": {
+   "title": "Price your offer",
+   "level": "Practitioner",
+   "hours": 3,
+   "project": "A price sheet with packages, margins and a discount rule.",
+   "lessons": [
+    "Costing your product or service",
+    "Pricing on value",
+    "Packages and tiers",
+    "Raising prices without losing customers"
+   ]
+  },
+  "funding": {
+   "title": "Funding, grants and proposals",
+   "level": "Advanced",
+   "hours": 4,
+   "project": "A grant application draft for a real open call.",
+   "lessons": [
+    "Loans, investors or grants: which fits",
+    "Finding open calls",
+    "Writing a proposal reviewers can score",
+    "Budgets and reporting"
+   ]
+  }
+ },
+ "sales": {
+  "prospect": {
+   "title": "Find your next customers",
+   "level": "Starter",
+   "hours": 3,
+   "project": "A list of fifty qualified prospects, each with a reason to contact them.",
+   "lessons": [
+    "Your ideal customer, written down",
+    "Lead lists from LinkedIn, directories and events",
+    "Five-minute prospect research",
+    "First messages that get replies"
+   ]
+  },
+  "discovery": {
+   "title": "Discovery calls",
+   "level": "Starter",
+   "hours": 2,
+   "project": "A call guide and a recorded practice call, reviewed.",
+   "lessons": [
+    "Opening and agenda",
+    "Questions that find the real problem",
+    "Listening and notes",
+    "Agreeing the next step"
+   ]
+  },
+  "proposals": {
+   "title": "Proposals that close",
+   "level": "Practitioner",
+   "hours": 3,
+   "project": "A proposal template with scope, three price options and a clear next step.",
+   "lessons": [
+    "What buyers read first",
+    "Scope, timeline and price options",
+    "Proof without overclaiming",
+    "Following up without nagging"
+   ]
+  },
+  "crm": {
+   "title": "CRM and follow-up",
+   "level": "Practitioner",
+   "hours": 3,
+   "project": "A clean pipeline in a free CRM, with follow-up reminders set.",
+   "lessons": [
+    "Choosing a CRM: HubSpot, Zoho or a sheet",
+    "Stages, fields and hygiene",
+    "Follow-up sequences by email and WhatsApp",
+    "A weekly pipeline review"
+   ]
+  },
+  "objections": {
+   "title": "Handle objections",
+   "level": "Practitioner",
+   "hours": 2,
+   "project": "Answers to your eight most common objections, practised aloud.",
+   "lessons": [
+    "Acknowledge, ask, reframe, next step",
+    "Price and timing objections",
+    "Role-play with AI as the buyer",
+    "Negotiating without discounting"
+   ]
+  },
+  "service": {
+   "title": "Service that keeps customers",
+   "level": "Practitioner",
+   "hours": 2,
+   "project": "A service playbook: response times, tone and escalation.",
+   "lessons": [
+    "First-response standards",
+    "Handling complaints",
+    "Reviews and referrals",
+    "Measuring satisfaction"
+   ]
+  }
+ },
+ "mkt": {
+  "brand": {
+   "title": "Brand basics",
+   "level": "Starter",
+   "hours": 2,
+   "project": "A one-page brand sheet: promise, voice, colours and type.",
+   "lessons": [
+    "What a brand is, and is not",
+    "Your promise and your voice",
+    "Colours, type and a simple logo",
+    "Using it the same way everywhere"
+   ]
+  },
+  "social": {
+   "title": "A social content system",
+   "level": "Starter",
+   "hours": 3,
+   "project": "A 30-day content calendar with twelve posts drafted.",
+   "lessons": [
+    "Content pillars and formats",
+    "Batching a month in a day",
+    "Hooks and captions",
+    "Scheduling tools"
+   ]
+  },
+  "video": {
+   "title": "Short video with a phone",
+   "level": "Starter",
+   "hours": 3,
+   "project": "Three 30-second videos shot, edited and captioned.",
+   "lessons": [
+    "Framing, light and sound",
+    "Scripts and hooks",
+    "Editing in CapCut",
+    "Captions and posting"
+   ]
+  },
+  "linkedin": {
+   "title": "Personal brand and LinkedIn",
+   "level": "Starter",
+   "hours": 2,
+   "project": "A rewritten LinkedIn profile and four posts.",
+   "lessons": [
+    "Headline and About section",
+    "Posting without cringe",
+    "Comments and networking",
+    "Recommendations and featured work"
+   ]
+  },
+  "ads": {
+   "title": "Ads on Meta and Google",
+   "level": "Practitioner",
+   "hours": 4,
+   "project": "A small test campaign set up with tracking, ready to launch.",
+   "lessons": [
+    "Objectives, audiences and budgets",
+    "Creative that stops the scroll",
+    "Google Search ads basics",
+    "Reading results and cutting waste"
+   ]
+  },
+  "analytics": {
+   "title": "Measure what works: GA4 and dashboards",
+   "level": "Advanced",
+   "hours": 3,
+   "project": "A one-page marketing dashboard from GA4 and ad data.",
+   "lessons": [
+    "Setting up GA4 and conversions",
+    "UTM links that stay clean",
+    "Looker Studio dashboards",
+    "Turning numbers into decisions"
+   ]
+  }
+ },
+ "career": {
+  "digital": {
+   "title": "Digital skills for everyday work",
+   "level": "Starter",
+   "hours": 2,
+   "project": "Your files organised in the cloud, with sharing set up right.",
+   "lessons": [
+    "Email, calendar and cloud files",
+    "Documents, sheets and slides",
+    "Video calls that work",
+    "Shortcuts that save an hour a week"
+   ]
+  },
+  "safety": {
+   "title": "Stay safe online",
+   "level": "Starter",
+   "hours": 2,
+   "project": "Your accounts protected with two-factor login and a password manager.",
+   "lessons": [
+    "Phishing and SIM-swap scams",
+    "Passwords and two-factor login",
+    "Safe mobile money and banking habits",
+    "What to do if you are hacked"
+   ]
+  },
+  "cv": {
+   "title": "CVs and interviews, with AI",
+   "level": "Starter",
+   "hours": 2,
+   "project": "A tailored CV and cover letter, plus a recorded practice interview.",
+   "lessons": [
+    "A CV that matches the job",
+    "Cover letters that are not generic",
+    "Interview practice with AI",
+    "Following up after an interview"
+   ]
+  },
+  "freelance": {
+   "title": "Freelance online",
+   "level": "Practitioner",
+   "hours": 3,
+   "project": "A freelance profile and your first two proposals.",
+   "lessons": [
+    "Choosing a skill to sell",
+    "Upwork, Fiverr and direct clients",
+    "Pricing and getting paid",
+    "Contracts and reviews"
+   ]
+  },
+  "website": {
+   "title": "Build a simple website",
+   "level": "Practitioner",
+   "hours": 4,
+   "project": "A one-page site for you or a small business, live on a free host.",
+   "lessons": [
+    "Domains and hosting, simply",
+    "Building with a site builder",
+    "Pages that turn visitors into enquiries",
+    "Google Business Profile"
+   ]
+  },
+  "present": {
+   "title": "Present with confidence",
+   "level": "Practitioner",
+   "hours": 2,
+   "project": "A five-minute talk with slides, recorded and reviewed.",
+   "lessons": [
+    "One message per talk",
+    "Slides that support you",
+    "Voice, pace and nerves",
+    "Questions and answers"
+   ]
+  }
+ }
+}

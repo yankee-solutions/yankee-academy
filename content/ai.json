@@ -1,0 +1,653 @@
+{
+  "ai-basics": {
+    "summary": "You will be able to decide which tasks in your job AI can help with, pick a suitable assistant, keep private information out of it and catch its mistakes.",
+    "lessons": [
+      {
+        "title": "What today's AI can and cannot do",
+        "minutes": 10,
+        "body": "Most AI tools you hear about today are **chatbots built on large language models**. A large language model is software trained on huge amounts of text so it can predict which words should come next. That simple trick turns out to be very useful: it can draft, summarise, explain, translate and brainstorm in seconds.\n\n### Where it shines\n\n- **First drafts:** a WhatsApp Business reply to a customer, a job advert, a short report.\n- **Rewording:** turning rough notes into clear English, or English into Kiswahili.\n- **Summarising:** pulling the main points out of a long document or email thread.\n- **Thinking partner:** listing options, questions to ask, or risks you may have missed.\n\n**Where it struggles**\n\nAI does not *know* things the way a person does. It produces text that sounds right, and most of the time it is right, but sometimes it is confidently wrong. It may not know today's prices at your county market, your duka's stock levels or what your boss said in yesterday's meeting unless you tell it. It cannot take responsibility for a decision.\n\nA useful way to think about it: AI is like a fast, well-read intern on their first day. Give clear instructions, check the work, and never let them sign anything on your behalf.\n\nSay you run Wanjiru's Salon. AI can draft your price list post and a polite reply to a late-paying client. It should not decide whom to give credit to, or send messages without you reading them first.",
+        "key_points": [
+          "AI predicts likely text; it does not truly know facts.",
+          "It is strong at drafting, rewording, summarising and brainstorming.",
+          "It can be confidently wrong, so you check its work.",
+          "You stay responsible for every decision and message."
+        ],
+        "try_it": "Write down ten tasks you did this week. Next to each, mark it 'AI can draft', 'AI can help me think' or 'keep human'. Pick one 'AI can draft' task, ask ChatGPT, Claude or Gemini to do a first version, and note how much editing it needed. This list is the start of your course project.",
+        "quiz": {
+          "q": "Which task is the best fit for an AI assistant on its own, before a human checks it?",
+          "options": [
+            "Drafting a polite reminder message to a customer who owes money",
+            "Deciding which customers get credit this month",
+            "Sending payment confirmations directly to customers"
+          ],
+          "answer": 0,
+          "why": "Drafting text is a strength of AI, and you still review it before sending. Credit decisions and sending confirmations need human judgement and responsibility."
+        }
+      },
+      {
+        "title": "Choosing an assistant: ChatGPT, Claude, Gemini, Copilot",
+        "minutes": 10,
+        "body": "There are several popular AI assistants. They are more alike than different, so do not worry about picking the \"perfect\" one. Pick one that fits where you already work.\n\n- **ChatGPT** (from OpenAI): the best-known general assistant, available on web and phone apps.\n- **Claude** (from Anthropic): a general assistant that many people use for writing and working through long documents.\n- **Gemini** (from Google): built into many Google products, handy if your work lives in Gmail, Google Docs and Google Sheets.\n- **Copilot** (from Microsoft): built into many Microsoft products, handy if your office runs on Outlook, Word and Excel.\n\n### How to choose\n\nAsk yourself three questions:\n\n1. **Where do my documents live?** If your team uses Google Workspace, Gemini may feel natural. If it is Microsoft 365, try Copilot.\n2. **What does my employer allow?** Many organisations approve one tool. Use that one for work.\n3. **Which one gives me better results on my tasks?** Test, do not guess.\n\nFree versions are fine for learning. Paid plans usually add more usage and features, but check the current plans on each provider's website rather than relying on what a friend said, because these change often.\n\nA fair test: give the same task, for example \"write a short WhatsApp message announcing that Baraka Hardware will open at 9am on Saturday\", to two assistants and compare. Notice which one needs fewer corrections for your style.",
+        "key_points": [
+          "The main assistants are similar; fit matters more than brand.",
+          "Choose based on where your work lives and what your employer allows.",
+          "Compare tools on your real tasks before committing.",
+          "Check current plans and features on official websites."
+        ],
+        "try_it": "Choose one real task from your week, such as a customer reply or a meeting summary. Give exactly the same instruction to two assistants, for example ChatGPT and Gemini on your phone. Compare the answers for accuracy, tone and how much you would need to edit. Write one sentence on which you would use for this task and why.",
+        "quiz": {
+          "q": "Your office runs everything on Outlook, Word and Excel and has approved one AI tool. What is the most sensible first step?",
+          "options": [
+            "Use whichever assistant is most popular on social media",
+            "Use the assistant your employer has approved, and test it on your real tasks",
+            "Use several free tools for work documents to see which is best"
+          ],
+          "answer": 1,
+          "why": "Using the approved tool keeps company data within agreed rules, and testing on real tasks shows whether it actually helps you."
+        }
+      },
+      {
+        "title": "Privacy: what never goes into a chatbot",
+        "minutes": 10,
+        "body": "When you type into a chatbot, your words leave your phone and go to the provider's computers. Depending on the tool and your settings, conversations may be stored, reviewed or used to improve the service. So treat every chat box like a message to a stranger who is helpful but not your employee.\n\n### Never paste these in\n\n- **Passwords, PINs and one-time codes**, including M-Pesa PINs and bank logins.\n- **ID numbers, KRA PINs, phone numbers and addresses** of customers or staff.\n- **Health, salary or disciplinary details** about any person.\n- **Client contracts, tenders or prices** your employer has not cleared for sharing.\n- **Screenshots** that show any of the above, even in the background.\n\n**Safer habits**\n\n- **Anonymise:** replace names with \"Customer A\" and remove numbers before you paste.\n- **Summarise instead of copy:** describe the situation rather than pasting the full record.\n- **Use approved tools:** work accounts often have stronger privacy terms than personal free accounts. Ask your IT or manager.\n- **Check settings:** many assistants let you turn off chat history or training on your data. Look in the settings menu.\n\nSay a member of your chama asks you to help write a letter about a loan dispute. You can ask AI for a polite structure using \"Member A owes the group an amount\", without names, amounts or phone numbers.\n\nKenya has a Data Protection Act that covers personal information about people. For how it applies to your situation, confirm with your organisation's data protection officer or a qualified lawyer.",
+        "key_points": [
+          "Anything you type may be stored by the provider.",
+          "Never share passwords, PINs, ID numbers or other people's personal details.",
+          "Anonymise and summarise before you paste.",
+          "Prefer employer-approved tools and check privacy settings."
+        ],
+        "try_it": "Open the settings of the assistant you use most and find the options for chat history and data use. Write down what they are set to. Then take one real message you might want help with, and rewrite it with all names, numbers and identifying details removed, so it is safe to paste.",
+        "quiz": {
+          "q": "You want AI help replying to an angry customer email. What is the safest approach?",
+          "options": [
+            "Paste the whole email thread, including the customer's phone number and order details",
+            "Forward the email to the chatbot from your work account",
+            "Describe the complaint in general terms with names and numbers removed"
+          ],
+          "answer": 2,
+          "why": "Removing identifying details still gets you useful help with tone and structure while keeping the customer's personal information private."
+        }
+      },
+      {
+        "title": "Spotting wrong answers and made-up facts",
+        "minutes": 10,
+        "body": "AI assistants sometimes produce answers that sound confident but are wrong. When an AI invents a fact, a source, a quote or a number, people call it a **hallucination**. It is not lying on purpose; it is generating text that looks plausible.\n\n### Warning signs\n\n- **Very specific numbers** with no source, such as exact percentages or prices.\n- **Names of laws, studies, books or people** you have never heard of.\n- **Links or references** that do not open, or open to something unrelated.\n- **Local details** about Kenya, a county or a small business that seem too neat.\n- **Answers that change** when you ask the same question again.\n\n**How to check**\n\n1. **Ask for sources**, then open them yourself. If a source does not exist or does not say what the AI claims, discard the claim.\n2. **Cross-check important facts** with an official or trusted website, a colleague, or a second tool.\n3. **Do the maths yourself** for anything involving money. A calculator or Google Sheets is more reliable for arithmetic.\n4. **Ask the AI to show its reasoning** and look for the weak step.\n\nThe higher the stakes, the more you check. A wrong word in a social media caption is a small problem. A wrong figure in a quote to a client, or a wrong rule in advice about a licence, can be costly.\n\nSay AI tells you a county permit costs a certain amount. Treat that as a hint to verify with the county office, not as the answer.",
+        "key_points": [
+          "AI can invent facts, sources and numbers that sound real.",
+          "Be most suspicious of specific figures, names and local details.",
+          "Open every source and check important facts elsewhere.",
+          "Check harder when money, law or reputation is at stake."
+        ],
+        "try_it": "Ask an assistant a factual question about your own industry or town that you already know the answer to. Then ask for its sources. Open each one and check whether it really supports the answer. Note anything wrong or invented. This shows you how much checking your field needs.",
+        "quiz": {
+          "q": "An AI gives you a precise figure and a study name to support a proposal. What should you do before using it?",
+          "options": [
+            "Find and read the study yourself to confirm it exists and says that",
+            "Use it, because a specific figure shows the AI is confident",
+            "Ask the AI if it is sure, and use it if it says yes"
+          ],
+          "answer": 0,
+          "why": "AI can invent studies and numbers. Only checking the real source tells you whether the claim is true; the AI saying it is sure proves nothing."
+        }
+      }
+    ]
+  },
+  "prompting": {
+    "summary": "You will be able to write clear prompts, improve them step by step and keep a tested prompt library for your weekly work.",
+    "lessons": [
+      {
+        "title": "Role, task, context, format",
+        "minutes": 10,
+        "body": "A **prompt** is the instruction you give an AI assistant. Vague prompts get vague answers. A simple four-part structure fixes most problems.\n\n- **Role:** who should the AI act as? \"You are an experienced customer service trainer.\"\n- **Task:** what exactly should it do? \"Write a reply to a customer whose delivery is late.\"\n- **Context:** what does it need to know? \"We are Baraka Hardware in Thika. The order was cement, delayed two days because of a supplier problem. The customer is a regular.\"\n- **Format:** how should the answer look? \"Under 80 words, friendly, in English, ready to send on WhatsApp Business, end with a clear next step.\"\n\n### Before and after\n\nA weak prompt: \"Write a message about the late order.\"\n\nA strong prompt combines all four parts, as above. The second version gives the AI what a new staff member would need. It does not have to guess your business, tone or length.\n\n**Tips**\n\n- **Context is usually what is missing.** AI does not know your customers, prices or history unless you say so.\n- **Be specific about length and channel.** An SMS, an email and a LinkedIn post need different shapes.\n- **Name the audience.** \"For a matatu SACCO committee\" gives a different tone from \"for a bank manager\".\n\nYou do not need fancy wording. Clear, plain instructions work best, just as they do with people.",
+        "key_points": [
+          "Good prompts state role, task, context and format.",
+          "Missing context is the most common cause of weak answers.",
+          "Say the length, channel and audience you need.",
+          "Plain, clear instructions beat clever wording."
+        ],
+        "try_it": "Pick a message you need to write this week. First type a one-line prompt and save the answer. Then rewrite the prompt with a role, a clear task, two or three lines of context and a format. Compare the two answers and note which needed less editing.",
+        "quiz": {
+          "q": "An AI keeps giving you generic replies that do not fit your business. Which part of the prompt is most likely missing?",
+          "options": [
+            "The role",
+            "The context",
+            "The format"
+          ],
+          "answer": 1,
+          "why": "Without context about your business, customers and situation, the AI can only give general answers. Adding context makes the output specific."
+        }
+      },
+      {
+        "title": "Giving examples and checklists",
+        "minutes": 10,
+        "body": "Sometimes describing what you want is hard, but showing it is easy. Giving the AI one or two **examples** of good work is one of the most reliable ways to get the style you need. Some people call this \"few-shot prompting\", which just means \"a prompt with a few examples\".\n\n### Using examples\n\nSay you run Wanjiru's Salon and you like how you write Instagram captions. Paste two of your best captions and say: \"Here are two captions in my style. Write three more in the same style for our new braiding offer.\" The AI will copy your length, tone and habits far better than if you had described them.\n\nGood examples are:\n\n- **Real**, from your own past work.\n- **Similar** to the task you want done.\n- **Clean**, with any private details removed.\n\n**Using checklists**\n\nA **checklist** tells the AI what the answer must include or avoid. For example:\n\n- Mention the price in KES.\n- Include the location and opening hours.\n- No more than 60 words.\n- No exaggerated claims like \"best in Kenya\".\n\nYou can also ask the AI to check its own answer against your checklist before finishing: \"After writing, confirm each checklist item is met and fix anything missing.\"\n\nExamples show the *style*. Checklists protect the *must-haves*. Together they turn a so-so answer into something close to ready.",
+        "key_points": [
+          "One or two real examples teach style better than long descriptions.",
+          "Choose examples that are similar to the task and free of private details.",
+          "A checklist lists must-include and must-avoid items.",
+          "Ask the AI to check its answer against your checklist."
+        ],
+        "try_it": "Find two pieces of your own writing you are happy with, such as emails, captions or reports. Remove private details. Paste them into an assistant with a new, similar task and a four-item checklist. Ask it to confirm each item at the end. Save the prompt if the result is good.",
+        "quiz": {
+          "q": "You want AI to write product descriptions that sound like your shop. What will help most?",
+          "options": [
+            "Asking it to sound 'professional and engaging'",
+            "Asking for ten versions and picking one at random",
+            "Pasting two of your own good descriptions as examples"
+          ],
+          "answer": 2,
+          "why": "Real examples show the AI your exact tone and structure, which general words like 'engaging' cannot describe."
+        }
+      },
+      {
+        "title": "Iterating: critique, then rewrite",
+        "minutes": 10,
+        "body": "Your first prompt rarely gives the perfect answer. That is normal. Good AI users treat it as a conversation: get a draft, critique it, then ask for a rewrite. This is called **iterating**.\n\n### A simple loop\n\n1. **Draft:** ask for the first version.\n2. **Critique:** point out what is wrong, specifically. \"Too formal. The second paragraph repeats the first. You forgot the M-Pesa till number.\"\n3. **Rewrite:** ask for a new version that fixes those points.\n4. **Repeat** once or twice, then finish the last edits yourself.\n\n**Let the AI critique too**\n\nYou can ask the assistant to review its own work before you do: \"Act as a demanding editor. List the three biggest weaknesses of this draft for a busy SACCO manager, then rewrite it to fix them.\" This often catches problems you would have missed.\n\n**Be specific in feedback**\n\n\"Make it better\" gives random changes. Specific feedback gives targeted changes:\n\n- \"Shorter, under 100 words.\"\n- \"Use simpler words; the readers are new to banking.\"\n- \"Start with the action we want, not the background.\"\n\n**Know when to stop**\n\nAfter two or three rounds, the gains get small. At that point, it is usually faster to edit the text yourself. And if the answers keep missing the point, go back and fix the original prompt, usually by adding context, rather than iterating forever.\n\nWhen you find a version that works, save the improved prompt, not just the answer.",
+        "key_points": [
+          "Treat prompting as a conversation: draft, critique, rewrite.",
+          "Give specific feedback, not 'make it better'.",
+          "Ask the AI to critique its own draft as a tough editor.",
+          "Stop after a few rounds and save the improved prompt."
+        ],
+        "try_it": "Take a draft an AI wrote for you recently, or create one now. Ask the assistant to act as a demanding editor and list its three biggest weaknesses. Then give your own two specific pieces of feedback and ask for a rewrite. Compare the first and final versions.",
+        "quiz": {
+          "q": "After four rounds of edits the AI still misses the point. What is the best next step?",
+          "options": [
+            "Go back and improve the original prompt, usually with more context",
+            "Keep asking it to 'make it better' until it works",
+            "Switch to a different topic"
+          ],
+          "answer": 0,
+          "why": "If repeated rewrites miss the point, the original instruction usually lacks context or clarity. Fixing the prompt solves the root problem."
+        }
+      },
+      {
+        "title": "Saving and sharing prompts in a team",
+        "minutes": 10,
+        "body": "Once you have a prompt that works, do not lose it in your chat history. A **prompt library** is simply a saved collection of tested prompts that you and your team can reuse. It saves time and makes the quality of work more consistent.\n\n### What to save for each prompt\n\n- **Name:** \"Late delivery apology (WhatsApp)\".\n- **When to use it:** one line.\n- **The prompt itself**, with blanks in square brackets, like [customer name] and [new delivery date].\n- **An example of a good output.**\n- **Notes:** what to check before sending, and who last updated it.\n\n**Where to keep it**\n\nKeep it simple. A shared Google Doc, a Google Sheets tab with one row per prompt, or a page in your team's usual workspace all work. Some assistants also let you save instructions or build custom assistants, which you will meet in a later course.\n\n**Team habits**\n\n- **One owner** keeps the library tidy and removes outdated prompts.\n- **Test before adding:** a prompt goes in only after it has worked on two or three real cases.\n- **No private data** inside saved prompts, only blanks.\n- **Review now and then**, because tools and your business change.\n\nImagine a small team at Baraka Hardware: one person answers WhatsApp, another writes supplier emails. With a shared library, a new staff member can produce on-brand messages from day one instead of starting from scratch.",
+        "key_points": [
+          "A prompt library stores tested prompts for reuse.",
+          "Save the prompt with blanks, an example output and notes.",
+          "A shared doc or sheet with one owner is enough.",
+          "Only add prompts tested on real cases, with no private data."
+        ],
+        "try_it": "Create a Google Sheet or Doc called 'Prompt library'. Add columns or headings for name, when to use, prompt, example output and notes. Add the best prompt you have written so far, with blanks in square brackets. Aim to add one prompt each week until you reach ten.",
+        "quiz": {
+          "q": "Why should saved prompts use blanks like [customer name] instead of real details?",
+          "options": [
+            "Because AI cannot read real names",
+            "So they can be reused and do not store anyone's private information",
+            "Because blanks make the answers longer"
+          ],
+          "answer": 1,
+          "why": "Blanks make the prompt reusable for any case and keep personal data out of a shared document."
+        }
+      }
+    ]
+  },
+  "research": {
+    "summary": "You will be able to research a work question with AI, summarise long material, draft clear documents and check every claim against a real source.",
+    "lessons": [
+      {
+        "title": "Search assistants and citing sources",
+        "minutes": 10,
+        "body": "Some AI tools can search the web and show where their information came from. Examples include the search features in ChatGPT, Gemini and Copilot, and dedicated research assistants. These are useful because they point you to **sources**, the actual web pages, reports or documents behind an answer.\n\n### Why sources matter\n\nAn answer without a source is only a claim. A source lets you check whether the claim is true, current and relevant to Kenya. In your work, a briefing with sources is far more trustworthy to a manager or client than one without.\n\n**A good research routine**\n\n1. **Ask a clear question:** \"What are the main steps to register a small business name in Kenya? Cite official sources.\"\n2. **Open every source** the AI lists. Check it exists and says what the AI claims.\n3. **Prefer primary sources:** official government sites, the organisation's own website, original reports. Blogs that repeat other blogs are weaker.\n4. **Check the date.** Rules, fees and procedures change.\n5. **Record the source** next to each claim in your notes.\n\n**Citing simply**\n\nYou do not need academic referencing at work. A simple format is enough: the claim, then in brackets the source name and date you checked it. For example: \"Applications are made online (official registration portal, checked 3 March).\"\n\nIf you cannot find a real source for a claim, leave it out or mark it clearly as unverified.",
+        "key_points": [
+          "A source turns an AI claim into something you can check.",
+          "Open every source and confirm it says what the AI says.",
+          "Prefer official and original sources, and check dates.",
+          "Drop or flag any claim you cannot verify."
+        ],
+        "try_it": "Choose a real question from your work, such as a supplier option or a procedure. Ask a search-enabled assistant to answer it with sources. Open each source, mark whether it supports the claim, and write a three-line summary with the source and date beside each point. This is the start of your briefing project.",
+        "quiz": {
+          "q": "An AI answer lists three sources, but one link opens a page that says something different. What should you do?",
+          "options": [
+            "Keep the claim because the other two sources exist",
+            "Ask the AI to rephrase the claim more confidently",
+            "Remove or re-check that claim until a real source supports it"
+          ],
+          "answer": 2,
+          "why": "Each claim must be backed by a source that actually supports it. A mismatched source means the claim is unverified."
+        }
+      },
+      {
+        "title": "Summarising long documents and calls",
+        "minutes": 10,
+        "body": "AI is very good at turning long material into short notes. You can paste or upload a long report, policy, email thread or call transcript (a written record of what was said) and ask for a summary. This can save a lot of reading time, but only if you ask well and check the result.\n\n### Ask for the summary you need\n\n\"Summarise this\" gives a generic answer. Better:\n\n- \"Summarise this 30-page tender document in ten bullet points for a small contractor. List all deadlines and required documents separately.\"\n- \"From this call transcript, list decisions made, open questions and who agreed to do what.\"\n\nTell the AI **who will read the summary** and **what they need to decide**.\n\n**Watch for gaps**\n\nSummaries can drop important details or blur what was actually said. Protect yourself:\n\n- Ask the AI to **quote the exact sentence** behind each key point.\n- **Spot-check** two or three points against the original.\n- Read the original yourself for anything involving money, contracts or commitments.\n\n**Privacy first**\n\nBefore uploading, ask whether the document can leave your organisation. Contracts, HR files and customer lists usually should not go into a personal chatbot account. Use an approved work tool or remove private details first.\n\nSay your chama has a long constitution and members keep asking about the rules on late contributions. AI can help you find and summarise the relevant section, and you then check the wording yourself before sharing.",
+        "key_points": [
+          "Tell the AI who the summary is for and what they need to decide.",
+          "Ask for exact quotes behind key points so you can check them.",
+          "Spot-check summaries against the original, especially on money and commitments.",
+          "Only upload documents you are allowed to share."
+        ],
+        "try_it": "Take a long email thread, report or meeting notes you are allowed to share, with private details removed. Ask an assistant for a summary aimed at a specific reader, with decisions, deadlines and actions listed separately, and a quote for each key point. Check three points against the original.",
+        "quiz": {
+          "q": "Why ask the AI to include the exact quote behind each key point of a summary?",
+          "options": [
+            "It lets you quickly check each point against the original",
+            "It makes the summary longer and more impressive",
+            "It stops the AI from using any of its own words"
+          ],
+          "answer": 0,
+          "why": "Quotes let you verify that each point really appears in the source, which catches dropped or distorted details."
+        }
+      },
+      {
+        "title": "Drafting emails, reports and proposals",
+        "minutes": 10,
+        "body": "Starting from a blank page is often the hardest part of writing. AI is excellent at giving you a solid first draft so you can spend your time improving it rather than staring at the screen.\n\n### Give it the raw material\n\nAI writes well when you supply the facts. Before asking for a draft, jot down:\n\n- **Purpose:** what should the reader do after reading?\n- **Reader:** who are they and what do they care about?\n- **Key facts:** dates, amounts, names of products or services, deadlines.\n- **Tone:** formal, friendly, firm.\n\nThen ask: \"Using these notes, draft a one-page proposal to a county youth group for a basic computer skills training. Include background, what we offer, schedule, cost in KES and next steps.\"\n\n**Structure first, then words**\n\nFor longer documents like reports and proposals, ask for an **outline** first. Agree the headings, then ask for one section at a time. This keeps you in control and makes errors easier to catch.\n\n**Your job after the draft**\n\n- **Check every fact and figure** against your own notes.\n- **Remove anything the AI added** that you did not give it, such as invented results or claims.\n- **Add your voice**, a personal line or detail only you would know.\n- **Read it aloud** once before sending.\n\nA proposal for Baraka Hardware should sound like Baraka Hardware, not like a template. AI gives you the skeleton; you give it the life and the accuracy.",
+        "key_points": [
+          "Supply purpose, reader, key facts and tone before asking for a draft.",
+          "For long documents, agree an outline first, then draft section by section.",
+          "Check every fact and remove anything the AI invented.",
+          "Add your own voice before sending."
+        ],
+        "try_it": "Pick an email, report or proposal you need to write this week. Write five short notes: purpose, reader, three key facts and tone. Ask an assistant for an outline, adjust it, then ask for the full draft. Mark every fact in the draft and check each against your notes before using it.",
+        "quiz": {
+          "q": "An AI draft of your proposal includes a strong claim about past results you never mentioned. What should you do?",
+          "options": [
+            "Keep it because it makes the proposal stronger",
+            "Remove it unless you can confirm it is true",
+            "Soften the wording slightly and keep it"
+          ],
+          "answer": 1,
+          "why": "AI can add plausible-sounding but invented claims. Anything you did not supply and cannot confirm should not go to a client."
+        }
+      },
+      {
+        "title": "Editing for tone and plain English",
+        "minutes": 10,
+        "body": "Even good writing can miss the mark if the tone is wrong or the words are hard to follow. AI is a useful editor for both, as long as you tell it exactly what you want.\n\n### Plain English\n\n**Plain English** means writing so your reader understands it the first time. Short sentences, common words, active voice (\"we will deliver\" instead of \"delivery will be effected\"), and the main point first. It matters in Kenya, where many readers use English as a second or third language and often read on a small phone screen.\n\nUseful prompts:\n\n- \"Rewrite this in plain English for a reader with basic secondary school English. Keep all the facts.\"\n- \"Shorten this to half the length without losing any deadlines or amounts.\"\n- \"Flag any jargon and suggest simpler words.\"\n\n**Tone**\n\nThe same message can sound rude, cold, warm or grovelling. Ask for the tone you need:\n\n- \"Make this firm but polite. The client is two months late paying.\"\n- \"Make this warmer; it is to a long-time supplier.\"\n- \"Remove anything that sounds like blaming the customer.\"\n\n**Keep control**\n\nEditing tools sometimes change meaning, drop a condition or soften a deadline. After any AI edit, compare against your original: are all facts, numbers and promises still exactly right?\n\nYou can also ask for **two or three versions** in different tones and pick the one that fits your relationship with the reader best.",
+        "key_points": [
+          "Plain English means short sentences, common words and the main point first.",
+          "Tell the AI the reader and the exact tone you want.",
+          "Ask for alternative versions and choose the best fit.",
+          "Check that edits did not change facts, numbers or promises."
+        ],
+        "try_it": "Take a recent email or notice you wrote. Ask an assistant to rewrite it in plain English for a busy reader on a phone, and to list the changes it made. Then ask for a firmer and a warmer version. Check each for changed facts, and send or save the one that fits best.",
+        "quiz": {
+          "q": "An AI edit made your payment reminder friendlier, but the due date now reads 'soon'. What is the problem?",
+          "options": [
+            "The tone is too friendly for a reminder",
+            "Nothing; 'soon' is plainer English",
+            "The edit changed a key fact, so it must be corrected"
+          ],
+          "answer": 2,
+          "why": "Plain English should never remove important facts. A clear due date is essential, so the edit must be fixed."
+        }
+      }
+    ]
+  },
+  "data-ai": {
+    "summary": "You will be able to clean a messy spreadsheet, ask AI clear questions about your data, build charts that make a point and check the numbers yourself.",
+    "lessons": [
+      {
+        "title": "Cleaning a messy spreadsheet",
+        "minutes": 12,
+        "body": "Real business data is messy. Names typed three different ways, dates in mixed formats, prices with \"KES\" in some cells and not others, blank rows, duplicates. Before you can learn anything from the data, you need to **clean** it, meaning make it consistent and correct.\n\n### Common problems\n\n- **Inconsistent text:** \"Nairobi\", \"nairobi\", \"NRB\".\n- **Mixed formats:** dates as 3/4/24 and 4 March 2024; amounts with commas, spaces or currency text.\n- **Duplicates:** the same sale entered twice.\n- **Blanks and merged cells** that break sorting and totals.\n\n**How AI helps**\n\nYou can describe the problem to ChatGPT, Claude, Gemini or Copilot and ask for step-by-step instructions or a formula for Google Sheets or Excel. For example: \"Column B has prices like 'KES 1,200' and '1200'. Give me a Google Sheets formula to turn them all into plain numbers.\" Some assistants can also work directly on an uploaded file and return a cleaned version.\n\n**Safe cleaning habits**\n\n- **Keep the original.** Make a copy before any change.\n- **Work on a sample first.** Try the fix on 20 rows and check them.\n- **Remove private data** such as customer phone numbers before uploading anywhere.\n- **Count before and after.** If you had 500 rows and now have 430, you should know exactly why.\n\nSay you track daily sales for a duka in a sheet. After cleaning, every row should have one date format, one product name per product and a plain number for the amount. Then the totals you calculate can be trusted.",
+        "key_points": [
+          "Clean data means consistent names, formats and no duplicates.",
+          "AI can write formulas and steps for Sheets or Excel.",
+          "Always keep the original and test fixes on a sample.",
+          "Check row counts before and after cleaning."
+        ],
+        "try_it": "Open a real sales, stock or contact sheet, and save a copy. List three problems you see, such as mixed date formats. Describe each to an assistant and ask for a Google Sheets or Excel formula to fix it. Apply each fix to the copy, check 20 rows, and compare row counts.",
+        "quiz": {
+          "q": "After using an AI-suggested fix, your sheet goes from 500 rows to 430. What should you do first?",
+          "options": [
+            "Find out exactly which rows were removed and why",
+            "Carry on, since cleaning always removes rows",
+            "Delete the original so you are not confused"
+          ],
+          "answer": 0,
+          "why": "You need to know whether the removed rows were real duplicates or valid data lost by mistake. That is why you keep the original."
+        }
+      },
+      {
+        "title": "Asking questions of your data",
+        "minutes": 12,
+        "body": "Once your data is clean, AI can help you find answers in it. The key is asking **clear, specific questions** and understanding what the data can and cannot tell you.\n\n### Good questions\n\nWeak: \"What does this data say?\"\n\nStronger:\n\n- \"Which five products brought in the most revenue last month?\"\n- \"On which days of the week are sales highest?\"\n- \"Which customers bought in January but not in February?\"\n\nEach question names a measure (revenue, number of sales), a grouping (product, day, customer) and a time period.\n\n**Ways to ask**\n\n- **Upload the file** to an assistant that can analyse spreadsheets and ask your question directly.\n- **Ask for a formula or pivot table steps** to do it yourself in Google Sheets or Excel. A **pivot table** is a tool that groups and totals data, for example total sales per product.\n- **Describe your columns** and ask what questions would be useful for your business.\n\n**Know the limits**\n\nData shows what happened, not always why. If Saturday sales are highest at Wanjiru's Salon, AI might suggest reasons, but those are guesses until you check with staff or customers. Also, small amounts of data can mislead. A pattern from two weeks may just be chance.\n\nAlways ask the AI to **explain how it calculated** an answer, so you can repeat it yourself and confirm it is correct.",
+        "key_points": [
+          "Specific questions name a measure, a grouping and a time period.",
+          "AI can analyse files directly or teach you formulas and pivot tables.",
+          "Data shows what happened; reasons are guesses until checked.",
+          "Ask the AI to explain its method so you can verify it."
+        ],
+        "try_it": "Using your cleaned sheet, write three specific questions that would help a real decision, such as which products to restock. Ask an assistant to answer each and explain its method. Then answer at least one yourself with a pivot table or formula in Google Sheets or Excel and compare.",
+        "quiz": {
+          "q": "AI finds that sales are highest on Saturdays and suggests it is because of payday. How should you treat that reason?",
+          "options": [
+            "As a fact, since the data shows it",
+            "As a possible explanation to check before acting on it",
+            "As something to ignore, since AI cannot analyse data"
+          ],
+          "answer": 1,
+          "why": "The data shows when sales are high, not why. The suggested cause is a guess until you confirm it another way."
+        }
+      },
+      {
+        "title": "Charts that make the point",
+        "minutes": 12,
+        "body": "A good chart helps a busy person understand one thing quickly. A bad chart makes them squint. AI can suggest and build charts, but you decide what the chart needs to say.\n\n### Start with the message\n\nBefore making any chart, write one sentence: \"Sales of cooking oil dropped every week in March.\" The chart's job is to show that sentence clearly. Put the message in the chart title, not just \"Sales data\".\n\n**Pick the right type**\n\n- **Bar chart:** comparing amounts across categories, such as revenue by product.\n- **Line chart:** showing change over time, such as weekly sales.\n- **Avoid pie charts** with many slices; they are hard to read.\n\nYou can ask an assistant: \"I want to show that weekly sales of product X fell in March. Which chart type should I use in Google Sheets, and how do I set it up?\"\n\n**Make it readable**\n\n- **Label axes** with units, for example \"Sales (KES)\".\n- **Sort bars** from largest to smallest.\n- **Use one highlight colour** for the thing that matters, and grey for the rest.\n- **Remove clutter:** extra gridlines, 3D effects, decorative backgrounds.\n- **Check on a phone.** Many people will see your chart on WhatsApp.\n\n**Tools**\n\nGoogle Sheets and Excel handle most business charts. For dashboards that update automatically, Looker Studio connects to Google Sheets. AI can walk you through either, step by step.",
+        "key_points": [
+          "Decide the one message first and put it in the title.",
+          "Bars compare categories; lines show change over time.",
+          "Label units, sort bars and highlight what matters.",
+          "Check that the chart is readable on a phone."
+        ],
+        "try_it": "From your cleaned data, write one sentence you want a manager to understand. Ask an assistant which chart type fits and how to build it in Google Sheets or Excel. Build it, put the message in the title, label the axes, and send it to your own WhatsApp to check readability.",
+        "quiz": {
+          "q": "You want to show how weekly sales changed over three months. Which chart is the best choice?",
+          "options": [
+            "A pie chart",
+            "A table of every transaction",
+            "A line chart"
+          ],
+          "answer": 2,
+          "why": "Line charts are designed to show change over time, making trends easy to see at a glance."
+        }
+      },
+      {
+        "title": "Checking AI's numbers by hand",
+        "minutes": 12,
+        "body": "AI tools can make mistakes with numbers. They may misread a column, skip rows, round strangely, or simply produce a wrong total that looks right. Before you share any figure with your boss, a client or your chama, check it.\n\n### Quick checks anyone can do\n\n- **Recalculate the total** with a simple SUM formula in Google Sheets or Excel.\n- **Count the rows** used. Did the AI include all of them?\n- **Check one example by hand.** Take one product or one day and add it up yourself.\n- **Sense check:** does the number make sense? Say you sell about 40 cups of tea a day at a hypothetical 30 KES each; monthly tea revenue should be somewhere near 36,000 KES. If AI says 360,000, something is wrong.\n- **Check percentages:** do the parts add up to 100?\n\n**Ask AI to show its work**\n\nAsk: \"Show the exact formula or steps you used.\" If it cannot explain, or the steps do not match your data, do not trust the result.\n\n**Spreadsheet formulas beat chat answers**\n\nWhen AI gives you a number in a chat, it may have estimated. When it gives you a **formula** you run yourself, the spreadsheet does the maths reliably. Prefer formulas for anything important.\n\n**Write your finding carefully**\n\nWhen you report results, say what data you used and any limits: \"Based on sales from 1 to 31 March, excluding returns.\" This makes your finding honest and easy for others to check.",
+        "key_points": [
+          "AI can produce wrong totals that look believable.",
+          "Recalculate key figures, count rows and check one case by hand.",
+          "Prefer formulas you run yourself over numbers typed in a chat.",
+          "State the data and limits behind every finding."
+        ],
+        "try_it": "Ask an assistant to calculate a total and an average from your sheet. Then check both with SUM and AVERAGE formulas, count the rows it used, and add up one item by hand. Write a one-sentence finding that states the date range and any exclusions. This completes your data project.",
+        "quiz": {
+          "q": "An AI chat says your monthly revenue was ten times higher than usual. What is the best first step?",
+          "options": [
+            "Recalculate with a SUM formula and check which rows it used",
+            "Celebrate and share the result",
+            "Ask the AI to round the number"
+          ],
+          "answer": 0,
+          "why": "A result that fails a sense check is a warning sign. Recalculating with a formula and checking the rows shows whether the AI made an error."
+        }
+      }
+    ]
+  },
+  "agents": {
+    "summary": "You will be able to set up a custom AI assistant that answers from your own documents, connect it safely to everyday tools and test it before others rely on it.",
+    "lessons": [
+      {
+        "title": "Custom GPTs, Claude Projects and Gemini Gems",
+        "minutes": 12,
+        "body": "Typing the same long instructions into a chatbot every day gets tiring. Several assistants let you save instructions and reference files into a **custom assistant** that remembers how you want it to behave.\n\n- **Custom GPTs** in ChatGPT let you give a name, instructions and files to a tailored assistant.\n- **Claude Projects** let you group chats with shared instructions and documents.\n- **Gemini Gems** let you save a custom set of instructions in Gemini.\n\nExact features and which plans include them change over time, so check each provider's current help pages.\n\n### What a custom assistant is good for\n\n- Answering staff questions from your procedures, such as \"How do we process a refund?\"\n- Drafting customer replies in your shop's tone, using your FAQs.\n- Reviewing documents against a checklist you have written.\n\n**Writing good instructions**\n\nTreat the instructions like a job description for a new employee:\n\n- **Who it is:** \"You are the help assistant for Baraka Hardware staff.\"\n- **What it does and does not do:** \"Answer only from the attached procedures. If the answer is not there, say so and suggest asking the manager.\"\n- **Tone and format:** \"Short answers, bullet points, plain English.\"\n\n**A word on \"agents\"**\n\nAn **AI agent** is an assistant that can take actions, such as searching, filling forms or sending emails, not just chat. Agents can save time, but every extra action is another thing that can go wrong. Start with a simple assistant that answers questions, and add actions only once it has proven reliable.",
+        "key_points": [
+          "Custom assistants save instructions and files so you do not repeat yourself.",
+          "Write instructions like a job description, including what not to do.",
+          "Tell it to say 'I don't know' when the answer is not in your files.",
+          "Agents take actions; add them only after the basics work."
+        ],
+        "try_it": "Choose one repeated question type at work, such as customer FAQs or a staff procedure. Write instructions for a custom assistant: who it is, what it answers from, what it must not do, and the format. Set it up in whichever tool you have access to, and ask it three real questions.",
+        "quiz": {
+          "q": "What instruction most helps prevent a custom assistant from inventing answers?",
+          "options": [
+            "Answer as fully and confidently as possible",
+            "Answer only from the attached documents and say so if the answer is not there",
+            "Use a friendly and professional tone"
+          ],
+          "answer": 1,
+          "why": "Limiting answers to your documents, and allowing 'I don't know', reduces made-up answers far more than tone instructions."
+        }
+      },
+      {
+        "title": "Feeding it your documents safely",
+        "minutes": 12,
+        "body": "A custom assistant is only as good as the documents you give it. It also only stays safe if you choose those documents carefully.\n\n### Prepare good documents\n\n- **Up to date:** remove old price lists and outdated procedures, or the assistant may quote them.\n- **Clear and structured:** short sections with headings work better than one long block of text.\n- **One source of truth:** if two files disagree, the assistant may pick either. Fix the conflict first.\n- **Question-shaped where possible:** an FAQ format (\"How do I pay by M-Pesa? Use till number...\") matches how people ask.\n\n**Keep private data out**\n\nBefore uploading anything, ask: if this file leaked, who would be harmed?\n\n- **Do not upload** customer lists, staff records, ID numbers, payslips, health information or passwords.\n- **Remove names and contacts** from examples and case notes.\n- **Check who can see the assistant.** If you share it with others, they may be able to see or extract what is in its files. Assume anyone with access can read every document you add.\n- **Use your organisation's approved tool and account** for work material.\n\n**Keep a register**\n\nKeep a simple list: which documents are in which assistant, when they were last updated, and who owns them. When a procedure changes, update the file the same day.\n\nFor example, a SACCO help assistant could hold the published membership FAQ and loan application steps, but never any member's account details. Members' personal questions should always go to a human.",
+        "key_points": [
+          "Upload current, clear, non-conflicting documents.",
+          "Never upload personal, financial or confidential records.",
+          "Assume anyone with access can see the assistant's files.",
+          "Keep a register of documents and update them promptly."
+        ],
+        "try_it": "List the documents you would give your custom assistant. For each, mark whether it is current, whether it contains personal or confidential data, and who owns it. Remove or clean anything risky. Rewrite one procedure into a short question-and-answer format and add it to your assistant.",
+        "quiz": {
+          "q": "You plan to share your custom assistant with all staff. Which file should you leave out?",
+          "options": [
+            "The public returns policy",
+            "The current opening hours",
+            "A spreadsheet of customer names and phone numbers"
+          ],
+          "answer": 2,
+          "why": "Anyone with access may be able to see the assistant's files, so personal customer data should never be uploaded."
+        }
+      },
+      {
+        "title": "Connecting AI to forms, email and sheets",
+        "minutes": 12,
+        "body": "The next step is letting AI work with the tools you already use. **Automation tools** like Zapier and Make connect apps together, so that when something happens in one app, an action happens in another. Many now include AI steps.\n\n### Simple examples\n\n- A customer fills in a Google Form. AI sorts the request into \"order\", \"complaint\" or \"question\" and adds it to a Google Sheet.\n- An enquiry email arrives. AI drafts a reply and saves it as a draft for you to review, not send.\n- Each Friday, AI summarises the week's rows in a sales sheet and emails the summary to the manager.\n\n**How to think about it**\n\nEvery automation has three parts:\n\n1. **Trigger:** what starts it (a new form entry, a new email).\n2. **Action:** what AI does (classify, summarise, draft).\n3. **Output:** where the result goes (a sheet, a draft, a message).\n\nSketch these on paper before touching any tool.\n\n**Safety rules**\n\n- **Drafts, not sends,** at first. Keep a human in the loop until you trust it.\n- **Limit access.** Connect only the accounts and folders the automation needs.\n- **Watch personal data.** Information passing through an automation goes to each connected service.\n- **Check costs and limits** on each tool's own pricing page; usage can add up.\n- **Log what happens,** for example a sheet row for each run, so you can spot errors.\n\nStart with one small, low-risk automation, such as sorting form entries, and run it alongside your manual process for a while before relying on it.",
+        "key_points": [
+          "Automations have a trigger, an AI action and an output.",
+          "Zapier and Make can connect forms, email and sheets to AI.",
+          "Start with drafts for human review, not automatic sending.",
+          "Connect only what is needed and log every run."
+        ],
+        "try_it": "On paper, sketch one automation for your work: trigger, AI action, output. Choose something low-risk, like sorting enquiries into a Google Sheet. If you have a Zapier or Make account, build it in test mode and run it on five sample entries with no real personal data. Note any errors.",
+        "quiz": {
+          "q": "Why should a new AI email automation save drafts instead of sending replies?",
+          "options": [
+            "So a person can check replies until the automation proves reliable",
+            "Because automation tools cannot send email",
+            "Because drafts are cheaper than sent emails"
+          ],
+          "answer": 0,
+          "why": "Keeping a human review step catches mistakes before customers see them, while you build trust in the automation."
+        }
+      },
+      {
+        "title": "Testing, limits and human review",
+        "minutes": 12,
+        "body": "Before anyone relies on your assistant, test it properly. A tool that answers nine questions well and the tenth badly can still cause real harm if that tenth answer is about money, safety or a customer's rights.\n\n### Build a test set\n\nCollect around twenty **real questions** people actually ask, taken from WhatsApp chats, emails or your own memory, with private details removed. Include:\n\n- **Easy questions** that are clearly in your documents.\n- **Tricky ones** with unusual wording or Sheng and Kiswahili mixed in.\n- **Out-of-scope questions** that the documents do not cover.\n- **Risky questions**, for example about refunds, complaints or anything legal.\n\nFor each, write the answer you expect.\n\n**Score the results**\n\nRun every question and mark each answer: correct, partly correct, wrong, or correctly said \"I don't know\". Note patterns. Wrong answers usually mean missing or unclear documents, or weak instructions. Fix, then run the whole set again.\n\n**Set limits**\n\nDecide what the assistant must **never** do alone, for example promise refunds, give legal or medical advice, or handle complaints. Write this into its instructions and tell users.\n\n**Human review**\n\n- A named person **owns** the assistant and reviews a sample of real answers regularly.\n- Users have an easy way to **report a bad answer**.\n- Sensitive topics are always **handed to a human**.\n\nRe-run your test set whenever you change the documents or instructions. Testing is not a one-time event.",
+        "key_points": [
+          "Test with about twenty real questions, including tricky and risky ones.",
+          "Score answers and fix documents or instructions before retesting.",
+          "Write clear limits on what the assistant must never do alone.",
+          "Assign an owner and keep humans reviewing answers."
+        ],
+        "try_it": "Write ten real questions your assistant should handle, plus five it should refuse or pass to a human, with expected answers. Run them all and score each as correct, partly correct, wrong or correctly declined. Fix one weakness and run the set again. Grow this to twenty for your project.",
+        "quiz": {
+          "q": "Your assistant scores well on easy questions but gives a confident wrong answer about refunds. What should you do?",
+          "options": [
+            "Launch it, since most answers are correct",
+            "Set a rule that refund questions go to a human, fix the documents and retest",
+            "Remove all the easy questions from the test set"
+          ],
+          "answer": 1,
+          "why": "Risky topics need limits and human handling. Fixing the cause and retesting protects customers before launch."
+        }
+      }
+    ]
+  },
+  "ai-meetings": {
+    "summary": "You will be able to run a meeting routine that records fairly, produces clear notes, decisions and owners, and keeps your team's knowledge easy to find.",
+    "lessons": [
+      {
+        "title": "Recording and consent",
+        "minutes": 10,
+        "body": "Many AI meeting tools work by recording audio and turning it into a **transcript**, a written version of what was said. Tools such as Copilot in Microsoft Teams, Gemini in Google Meet and various note-taking apps can do this. It is convenient, but recording people raises questions of trust and law.\n\n### Ask first, every time\n\nGood practice is simple: **tell everyone before recording starts and ask if they agree.** For example: \"I'd like to record and transcribe this meeting so we get accurate notes. Is everyone comfortable with that?\"\n\n- If someone objects, do not record. Take notes by hand or have someone type them.\n- Announce recording again if new people join.\n- Be extra careful with customers, job candidates and external partners.\n\n**Sensitive meetings**\n\nSome meetings should not be recorded at all, or only with very careful handling: disciplinary hearings, health matters, salary discussions, or anything personal. Ask your manager or HR what your organisation allows.\n\n**Handling recordings**\n\n- **Store** recordings and transcripts in an approved place, not a personal phone or private account.\n- **Limit** who can access them.\n- **Delete** them when no longer needed, following your organisation's policy.\n- **Check** your tool's settings for where data is stored and who can see it.\n\nRecordings and transcripts can contain personal data, which Kenya's Data Protection Act covers. For what this means for your organisation, confirm with your data protection officer or a qualified lawyer.",
+        "key_points": [
+          "Tell people before recording and ask for agreement.",
+          "If anyone objects, do not record.",
+          "Avoid recording sensitive meetings unless your organisation clearly allows it.",
+          "Store, limit and delete recordings according to policy."
+        ],
+        "try_it": "Write a short consent script you will say at the start of meetings, in English and Kiswahili if useful. Then check the meeting tool you use most: find where recordings and transcripts are stored, who can access them and how to delete them. Note any gaps to raise with your manager.",
+        "quiz": {
+          "q": "A partner on a call says they would prefer not to be recorded. What should you do?",
+          "options": [
+            "Record anyway but keep the file private",
+            "Record only the parts where they are not speaking",
+            "Do not record, and take notes another way"
+          ],
+          "answer": 2,
+          "why": "Respecting an objection builds trust and is good practice. Notes can still be taken by hand or typed during the meeting."
+        }
+      },
+      {
+        "title": "Notes, actions and follow-ups",
+        "minutes": 10,
+        "body": "Most meetings fail not in the room but afterwards, when nobody is sure what was decided or who is doing what. AI can help you produce clear notes fast, but you need a consistent format.\n\n### A simple note template\n\nAsk your AI tool, or yourself, to produce notes with these sections:\n\n- **Decisions:** what was agreed.\n- **Actions:** each task with an **owner** (one named person) and a **due date**.\n- **Open questions:** what still needs an answer, and who will find it.\n- **Key points:** a short summary of discussion, only if useful.\n\nA prompt you can save: \"From this transcript, list decisions, actions with owner and due date, and open questions. If an owner or date was not stated, write 'not set' rather than guessing.\"\n\nThat last line matters. AI may otherwise assign tasks to whoever spoke most.\n\n**Review before sharing**\n\nThe meeting lead should read the AI notes within the same day and fix anything wrong. Transcripts can mishear names, especially Kenyan names, and mix up speakers.\n\n**Follow up**\n\n- Send the notes the same day, on email or the team's WhatsApp group.\n- Start the next meeting by checking last time's actions.\n- Track open actions in a shared Google Sheet or task tool.\n\nImagine a chama committee meeting. Clear notes saying \"Treasurer to share contribution summary by Friday\" prevent the usual confusion at the next meeting.",
+        "key_points": [
+          "Notes should list decisions, actions with owners and dates, and open questions.",
+          "Tell AI to write 'not set' instead of guessing owners or dates.",
+          "A human reviews and fixes notes the same day.",
+          "Check last meeting's actions at the start of the next one."
+        ],
+        "try_it": "Save the note template prompt from this lesson in your prompt library. After your next meeting, use it on a transcript or on your own rough notes. Correct any errors, then send the notes the same day. At the next meeting, start by reviewing the action list.",
+        "quiz": {
+          "q": "Why tell the AI to write 'not set' when no owner was named for an action?",
+          "options": [
+            "It avoids the AI guessing and wrongly assigning tasks",
+            "It makes the notes shorter",
+            "It is required by most meeting tools"
+          ],
+          "answer": 0,
+          "why": "If no one agreed to own a task, the AI should not invent an owner. 'Not set' flags it so the team can decide."
+        }
+      },
+      {
+        "title": "Project plans and status updates",
+        "minutes": 10,
+        "body": "AI is a helpful planning partner. It can break a big goal into steps, spot things you forgot and turn messy progress notes into a clear status update.\n\n### Building a plan\n\nGive AI the goal, the deadline, the team and any constraints, then ask for a plan. For example: \"We are a three-person team opening a second branch of Wanjiru's Salon in Kitengela in eight weeks. Budget is limited. List the main tasks by week, with dependencies and risks.\"\n\nA **dependency** is a task that cannot start until another finishes, such as buying chairs only after the lease is signed.\n\nThen question the plan:\n\n- \"What have we missed?\"\n- \"Which tasks are most likely to be late?\"\n- \"What could we drop if time runs short?\"\n\nTreat AI's plan as a first draft. You know your landlord, suppliers and Nairobi traffic; it does not.\n\n**Status updates**\n\nBusy managers want a short answer to three questions: where are we, what is blocked, what do you need from me? Paste your rough notes and ask:\n\n\"Turn these notes into a status update under 120 words with three headings: Progress, Blockers, Help needed. Use plain English.\"\n\nA simple traffic-light label, green, amber or red, helps readers see the situation at a glance.\n\n**Keep it honest**\n\nAI tends to make things sound positive. Check that a delay is clearly stated as a delay. An honest amber today is better than a surprise red next week.",
+        "key_points": [
+          "Give AI the goal, deadline, team and constraints to draft a plan.",
+          "Ask what is missing and what is most likely to slip.",
+          "Status updates answer: progress, blockers, help needed.",
+          "Make sure AI does not soften real problems."
+        ],
+        "try_it": "Pick a real project or task you are working on. Ask an assistant to draft a week-by-week plan with dependencies and risks, then ask what you have missed. Next, turn your latest progress notes into a status update with Progress, Blockers and Help needed, and a traffic-light label.",
+        "quiz": {
+          "q": "Your AI-written status update says the project is 'progressing well', but a key supplier is two weeks late. What should you do?",
+          "options": [
+            "Keep it positive so the manager is not worried",
+            "Rewrite it to state the delay clearly as a blocker",
+            "Remove the update until the supplier delivers"
+          ],
+          "answer": 1,
+          "why": "Status updates are for decisions. Clearly stating the delay gives the manager a chance to help before it becomes worse."
+        }
+      },
+      {
+        "title": "Keeping a team knowledge base",
+        "minutes": 10,
+        "body": "A **knowledge base** is a shared place where your team keeps how-to guides, decisions, templates and answers to common questions. Without one, knowledge lives in people's heads and WhatsApp chats, and it disappears when someone is off sick or leaves.\n\n### What to include\n\n- **How-to guides:** \"How we process an M-Pesa refund\", \"How we open the shop\".\n- **Decisions:** what was decided, when and why.\n- **Templates:** common emails, quotes and the prompt library.\n- **FAQs:** questions new staff always ask.\n\n**Where to keep it**\n\nChoose a tool your team already uses: shared Google Docs or Google Drive folders, Microsoft OneDrive or SharePoint, or a team wiki. Simple and used beats powerful and ignored.\n\n**How AI helps**\n\n- **Turn meeting notes into guides:** \"Rewrite these notes as a step-by-step guide for a new staff member.\"\n- **Tidy and standardise** pages into one format.\n- **Find gaps:** \"Here is our list of guides. What common tasks for a small hardware shop are missing?\"\n- **Answer questions** from the knowledge base using a custom assistant, as covered in the assistants course.\n\n**Keep it alive**\n\n- Give each page an **owner** and a **last reviewed** date.\n- After every meeting, add any new decision or process.\n- Remove outdated pages rather than leaving them to confuse people.\n- Keep personal and confidential data out of shared pages.\n\nAt Baraka Hardware, a new staff member should be able to find how to handle a delivery complaint without asking anyone.",
+        "key_points": [
+          "A knowledge base keeps guides, decisions, templates and FAQs in one place.",
+          "Use a tool your team already uses.",
+          "AI can turn notes into guides and spot missing topics.",
+          "Give pages owners and review dates, and remove outdated ones."
+        ],
+        "try_it": "Create a shared folder or document called 'How we work'. Take notes from one recent meeting or a process you explained to someone, and ask an assistant to turn it into a step-by-step guide. Review it, add an owner and today's date, and share it with one colleague for feedback.",
+        "quiz": {
+          "q": "What most helps keep a knowledge base useful over time?",
+          "options": [
+            "Adding as many pages as possible",
+            "Letting AI write all pages without review",
+            "Giving each page an owner and a last reviewed date"
+          ],
+          "answer": 2,
+          "why": "Owners and review dates ensure pages stay accurate. Outdated or unchecked pages quickly make people stop trusting the knowledge base."
+        }
+      }
+    ]
+  },
+  "ai-lead": {
+    "summary": "You will be able to choose worthwhile AI use cases, decide whether to build or buy, set sensible data protection habits and roll AI out to a team with a clear policy and plan.",
+    "lessons": [
+      {
+        "title": "Where AI pays off: picking use cases",
+        "minutes": 12,
+        "body": "A **use case** is a specific task where AI is applied, such as \"drafting replies to customer enquiries\". Leading AI in an organisation starts with picking the right ones, not with buying tools.\n\n### Good first use cases are\n\n- **Frequent:** done daily or weekly, so small savings add up.\n- **Text-heavy:** writing, summarising, sorting or answering questions.\n- **Low-risk:** a mistake is easy to spot and fix before it reaches a customer.\n- **Measurable:** you can tell whether it helped, for example time per task.\n\n**Poor first use cases**\n\n- Decisions about people, money or credit.\n- Anything legal, medical or safety-related without expert review.\n- Tasks that happen rarely, or where the data is messy and scattered.\n\n**A simple scoring method**\n\nList ten candidate tasks from your team. Score each from 1 to 5 on **value** (time or quality gained) and **ease** (low risk, data available, tools ready). Multiply the two. Start with the top two or three.\n\nFor a hypothetical team at Baraka Hardware, \"drafting WhatsApp replies to common stock questions\" might score high on both. \"Deciding which contractors get credit\" scores low on ease because of the risk, and should stay human.\n\n**Talk to the people doing the work**\n\nThe best ideas usually come from staff who do the task every day. Ask them where they lose time and what frustrates them. Involving them early also makes them more willing to try the new way.",
+        "key_points": [
+          "Start with frequent, text-heavy, low-risk and measurable tasks.",
+          "Keep decisions about people, money and legal matters human-led.",
+          "Score candidates on value and ease, then start with the top few.",
+          "Ask the people doing the work where AI could help."
+        ],
+        "try_it": "List ten tasks your team does regularly. Score each from 1 to 5 for value and for ease, and multiply. Pick the top three and write one sentence each on how you would measure success. Share the list with one colleague who does that work and ask what you have missed.",
+        "quiz": {
+          "q": "Which is the strongest first AI use case for a small team?",
+          "options": [
+            "Drafting replies to frequent customer questions for staff to review",
+            "Deciding which staff to promote",
+            "Automatically approving supplier payments"
+          ],
+          "answer": 0,
+          "why": "It is frequent, text-based, low-risk with review, and easy to measure. The others involve high-stakes decisions about people or money."
+        }
+      },
+      {
+        "title": "Build, buy or wait",
+        "minutes": 12,
+        "body": "Once you have a use case, you face a choice: **build** your own solution, **buy** an existing product, or **wait**.\n\n### Buy\n\nUse a ready-made tool, such as an assistant in Microsoft 365 or Google Workspace, or a specialised product for your industry.\n\n- **Good when:** the task is common, you need results soon, and you lack technical staff.\n- **Watch for:** data terms, where data is stored, ongoing subscription costs and being locked in to one vendor.\n\n**Build**\n\nCreate something tailored, from a simple custom assistant or Zapier workflow up to custom software using AI services.\n\n- **Good when:** the task is specific to your business, off-the-shelf tools do not fit, and you have the skills and time to maintain it.\n- **Watch for:** hidden effort. Someone must fix it, update it and answer questions about it. A \"small\" build often becomes a long-term job.\n\n**Wait**\n\nWaiting is a valid choice, not a failure.\n\n- **Good when:** the tools are changing fast, the benefit is unclear, the risk is high, or your data and processes are not ready.\n- **Use the time** to clean data, document processes and train staff.\n\n**Questions to ask**\n\n1. How unique is this task to us?\n2. What happens if it goes wrong?\n3. Who will own and maintain it?\n4. What is the full cost, including staff time?\n5. Can we test cheaply first?\n\nWhatever you choose, run a **pilot**: a small, time-limited trial with a few users and clear measures, before committing the whole organisation.",
+        "key_points": [
+          "Buy for common tasks when you need speed and lack technical staff.",
+          "Build only for specific needs you can maintain long term.",
+          "Waiting is valid when risk is high or you are not ready.",
+          "Always run a small pilot with clear measures first."
+        ],
+        "try_it": "Take your top use case from the previous lesson. Answer the five questions in this lesson in writing. Then list one buy option and one build option, with the main risk of each. Decide build, buy or wait, and write a two-sentence reason you could share with your manager.",
+        "quiz": {
+          "q": "Your team has no technical staff and needs help with a common task soon. What is usually the best choice?",
+          "options": [
+            "Build custom software",
+            "Buy an existing tool and run a pilot",
+            "Ignore the task completely"
+          ],
+          "answer": 1,
+          "why": "Without technical staff, maintaining a custom build is risky. A tested, existing tool trialled in a pilot gives faster, safer results."
+        }
+      },
+      {
+        "title": "Data protection: Kenya's Data Protection Act in practice",
+        "minutes": 12,
+        "body": "Kenya's **Data Protection Act** sets rules for how organisations collect, use, store and share **personal data**, meaning any information about an identifiable person, such as names, phone numbers, ID numbers, photos and location. When AI tools process personal data, these rules matter.\n\n### Core ideas in plain language\n\n- **Have a valid reason** to use people's data, and tell them how you use it.\n- **Use only what you need** for that purpose.\n- **Keep it accurate** and do not keep it longer than necessary.\n- **Keep it secure** from loss, leaks and unauthorised access.\n- **Respect people's rights**, such as asking what data you hold about them.\n- **Be careful when data leaves the country**, which can happen with many online AI services.\n\n**Good habits with AI**\n\n- **Map your data:** know which AI tools receive personal data and why.\n- **Default to anonymised data** in prompts and uploads.\n- **Use approved business tools** and check their data processing terms.\n- **Limit access** to recordings, transcripts and custom assistants.\n- **Have a plan** for what to do if data is exposed, including who to inform.\n\nSay a SACCO wants AI to summarise member complaints. A safer design removes names and account numbers first, uses an approved tool, and keeps the original records in its existing secure system.\n\nThis lesson covers general concepts only. For your organisation's specific duties, such as registration or notification requirements, confirm with official guidance from the Data Protection Commissioner or a qualified lawyer.",
+        "key_points": [
+          "Personal data is any information that identifies a person.",
+          "Use only what you need, keep it secure and respect people's rights.",
+          "Know which AI tools receive personal data and why.",
+          "Confirm your specific legal duties with official guidance or a lawyer."
+        ],
+        "try_it": "List every AI tool your team uses. For each, note whether personal data goes into it, what kind, and whether it could be anonymised instead. Mark any tool not approved by your organisation. Bring this list to your manager or data protection lead as a starting point for your AI policy.",
+        "quiz": {
+          "q": "A team wants AI to analyse customer complaints. Which approach best follows data protection good practice?",
+          "options": [
+            "Upload all complaints with full names and phone numbers to any free chatbot",
+            "Stop collecting complaints altogether",
+            "Remove identifying details first and use an approved tool"
+          ],
+          "answer": 2,
+          "why": "Using only the data needed and choosing an approved, secure tool reduces risk to customers while still getting useful analysis."
+        }
+      },
+      {
+        "title": "Training, measuring and scaling",
+        "minutes": 12,
+        "body": "Tools alone do not change how a team works. People do. Rolling out AI well means training staff, measuring what changes and scaling carefully.\n\n### Training\n\n- **Start with basics:** what AI can and cannot do, privacy rules, and checking for errors.\n- **Teach with real tasks** from their own jobs, not generic examples.\n- **Share the prompt library** and let people add to it.\n- **Name champions:** one or two enthusiastic staff who help colleagues.\n- **Make it safe to ask questions** and to admit mistakes.\n\n**Measuring**\n\nDecide before the pilot what you will measure and record a starting point. Useful measures:\n\n- **Time** per task, before and after.\n- **Quality:** errors found, rework needed, customer feedback.\n- **Adoption:** how many people actually use it each week.\n- **Staff view:** a short survey on what helps and what does not.\n\nSay drafting a weekly report took a team member two hours before the pilot. If it now takes forty-five minutes with the same quality, that is a clear, honest result to report.\n\n**Scaling**\n\nExpand only when the pilot shows real benefit and risks are under control. Scale step by step: one more team, then another. Update your **AI policy**, a short document covering approved tools, what data is allowed, review rules and who to ask, as you learn.\n\n**A 90-day rhythm**\n\nA simple plan: first month, train and pilot; second month, measure and adjust; third month, decide whether to scale and update the policy.",
+        "key_points": [
+          "Train with real tasks, a shared prompt library and named champions.",
+          "Measure time, quality, adoption and staff views against a starting point.",
+          "Scale step by step only after the pilot proves useful and safe.",
+          "Keep a short AI policy and update it as you learn."
+        ],
+        "try_it": "Draft a one-page 90-day plan for one use case: who you will train, what you will measure and the starting figures, and when you will decide to scale. Then draft a half-page AI policy covering approved tools, forbidden data, review rules and a contact person. Share both with a colleague for comments.",
+        "quiz": {
+          "q": "Why record a starting point before an AI pilot?",
+          "options": [
+            "So you can show honestly whether the pilot changed anything",
+            "Because AI tools require it to work",
+            "So you can skip training"
+          ],
+          "answer": 0,
+          "why": "Without a 'before' measure, you cannot tell whether time or quality improved, so decisions about scaling would be guesswork."
+        }
+      }
+    ]
+  }
+}

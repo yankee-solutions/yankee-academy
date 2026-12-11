@@ -1,0 +1,560 @@
+{
+  "digital": {
+    "summary": "You will be able to manage email, calendar, cloud files, documents and video calls confidently, and share your work in a tidy, organised way.",
+    "lessons": [
+      {
+        "title": "Email, calendar and cloud files",
+        "minutes": 10,
+        "body": "Most office work today runs on three simple tools: email, a calendar and cloud files. \"Cloud\" just means your files live on a company's servers on the internet, not only on your phone or laptop. Google Drive, OneDrive and Dropbox are common examples. If your phone falls in a matatu or your laptop dies, your work is still safe.\n\n**Email that gets answered.** Write a clear subject line, such as \"Quote for 20 chairs - needed by Friday\". Keep the message short, put the request in the first two lines, and end with what you need from the reader.\n\n**A calendar you actually trust.** Put every meeting, deadline and reminder in Google Calendar or Outlook, not in your head. Add the location or video link, and set a reminder 30 minutes before so Nairobi traffic does not catch you out.\n\n### Folders that make sense\nCreate a small set of top-level folders, for example:\n\n- **Clients** (one folder per client)\n- **Money** (invoices, receipts, quotes)\n- **Admin** (ID copies, certificates, contracts)\n- **Archive** (old work you rarely open)\n\nName files so they sort well: \"2026-03 Baraka Hardware quote.pdf\" is far easier to find than \"final final 2.pdf\".\n\n**Sharing set up right.** When you share a file, choose \"Viewer\" if the person only needs to read it, and \"Editor\" only if they must change it. Avoid \"anyone with the link\" for private documents like ID copies or payslips.",
+        "key_points": [
+          "A clear subject line and a request in the first lines get faster replies.",
+          "Put every meeting and deadline in your calendar with a reminder.",
+          "Use a few simple folders and date-first file names.",
+          "Share with the lowest access level the person needs."
+        ],
+        "try_it": "Open Google Drive or OneDrive on your phone or laptop. Create four folders: Clients, Money, Admin and Archive. Move at least ten of your loose files into them and rename three files using the \"year-month description\" pattern. Then check one file you have shared before and change its access to Viewer if the person does not need to edit it.",
+        "quiz": {
+          "q": "You need to send your CV to a recruiter but keep your ID copy private. What is the best way to share from Google Drive?",
+          "options": [
+            "Share the CV with the recruiter's email as Viewer, and keep the ID copy unshared",
+            "Share the whole Admin folder with 'anyone with the link' so they have everything",
+            "Give the recruiter Editor access to all your files so they can pick what they need"
+          ],
+          "answer": 0,
+          "why": "Sharing only the file needed, at Viewer level, gives the recruiter what they need while keeping sensitive documents like your ID private."
+        }
+      },
+      {
+        "title": "Documents, sheets and slides",
+        "minutes": 10,
+        "body": "Three types of file cover most everyday work: documents (Google Docs or Word), spreadsheets (Google Sheets or Excel) and slides (Google Slides or PowerPoint). You do not need to master every button. You need a few habits that make your work look professional and save time.\n\n**Documents.** Use the built-in heading styles (Heading 1, Heading 2) instead of just making text bigger. This keeps the look consistent and lets you add a table of contents in one click. Use bullet lists for steps, and keep paragraphs short so people can read on a phone.\n\n**Spreadsheets.** A spreadsheet is a grid for numbers and lists. Put one type of information per column, with a clear header in the first row: Date, Customer, Item, Amount (KES), Paid. Say you run a small duka and record sales daily. With a simple formula like =SUM(D2:D31) you get the month's total without a calculator. Use filters to see, for example, only unpaid orders.\n\n### Slides that are easy to follow\n- One idea per slide.\n- A short title that says the point, not just the topic.\n- Few words, large text, one clear picture or chart.\n\n**AI can help.** Tools like ChatGPT, Claude, Gemini or Copilot can draft a first version of a letter, suggest a spreadsheet formula, or outline a slide deck. Always read and correct what they produce, and never paste private customer data into them.",
+        "key_points": [
+          "Use heading styles and short paragraphs in documents.",
+          "In spreadsheets, one kind of information per column with a header row.",
+          "Slides work best with one idea and few words each.",
+          "AI can draft and suggest, but you check and correct."
+        ],
+        "try_it": "Open Google Sheets or Excel and create a simple tracker for something real: sales, chama contributions, job applications or expenses. Add the columns Date, Description, Amount (KES) and Status. Enter at least five rows, then use =SUM to total the Amount column and add a filter to show only one Status.",
+        "quiz": {
+          "q": "Your spreadsheet has one column mixing dates, customer names and amounts. Why is this a problem?",
+          "options": [
+            "Spreadsheets cannot store text and numbers in the same file",
+            "It makes the file too large to open on a phone",
+            "You cannot easily total, sort or filter the amounts when different kinds of data share a column"
+          ],
+          "answer": 2,
+          "why": "Formulas, sorting and filters work by column. Keeping one kind of information per column is what makes totals and filters possible."
+        }
+      },
+      {
+        "title": "Video calls that work",
+        "minutes": 10,
+        "body": "Video calls on Google Meet, Zoom or Microsoft Teams are now part of interviews, client meetings and team check-ins. A good call is mostly about preparation, not expensive equipment.\n\n### Before the call\n- **Test early.** Join five minutes before the start. Check that your microphone and camera work and that you have the right link.\n- **Mind your data.** Video uses a lot of mobile data. If your bundle is low, connect to stable Wi-Fi or be ready to switch your camera off and stay on audio.\n- **Light and background.** Sit facing a window or lamp, not with your back to it. A plain wall is better than a busy room.\n- **Sound.** Earphones with a microphone, even basic ones, usually sound clearer than the phone speaker and cut out echo.\n\n### During the call\nMute yourself when you are not speaking, especially if you are in a busy place with traffic or a noisy neighbour. Look at the camera when you talk, not at your own face on screen. If the connection drops, rejoin calmly and say, \"Sorry, my network dropped, could you repeat the last point?\"\n\n**If you are hosting,** send the link and a short agenda in advance, start on time, and end with a quick summary: who will do what, by when. Many tools can record or transcribe the meeting. Always ask everyone's permission before you record.\n\nA short follow-up message on email or WhatsApp after the call shows you are organised and reliable.",
+        "key_points": [
+          "Join early and test your microphone, camera and link.",
+          "Face the light, use earphones and mute when not speaking.",
+          "Hosts should share an agenda and end with clear next steps.",
+          "Ask permission before recording anyone."
+        ],
+        "try_it": "Start a test call on Google Meet or Zoom with just yourself, or with a friend. Check how you look and sound: move so a window or lamp lights your face, try earphones, and test muting. Then write a three-line agenda template you can paste into your next meeting invite.",
+        "quiz": {
+          "q": "Your mobile data is running low just before an important client call. What is the most sensible move?",
+          "options": [
+            "Skip the call and send an apology afterwards",
+            "Join on stable Wi-Fi if possible, or join with the camera off and explain briefly at the start",
+            "Keep your camera on anyway, because clients always expect video"
+          ],
+          "answer": 1,
+          "why": "Staying on the call with audio, or moving to Wi-Fi, keeps the meeting going and a short explanation keeps things professional."
+        }
+      },
+      {
+        "title": "Shortcuts that save an hour a week",
+        "minutes": 10,
+        "body": "Small actions you repeat many times a day add up. A few seconds saved each time can give you back real time over a week. You do not need to learn hundreds of shortcuts. Pick five and use them until they are automatic.\n\n### Keyboard shortcuts worth learning\nOn Windows use **Ctrl**, on a Mac use **Cmd**:\n\n- **Ctrl + C / Ctrl + V**: copy and paste.\n- **Ctrl + Z**: undo your last mistake.\n- **Ctrl + F**: find a word on a page, in a document or a long email thread.\n- **Ctrl + Shift + V**: paste without the messy formatting from a website.\n- **Alt + Tab** (Cmd + Tab on Mac): jump between open apps.\n\n**Text shortcuts on your phone.** Both Android and iPhone let you set text replacements. For example, typing \"mpx\" can expand to your full M-Pesa till or paybill instructions. WhatsApp Business has **quick replies** that work the same way for answers you send again and again, like opening hours or delivery areas.\n\n**Templates.** If you write the same kind of email or quote each week, save a template in Gmail, Outlook or Google Docs. Change only the details each time.\n\n**Let tools do the boring part.** Tools such as Zapier or Make can connect apps, for example saving every email attachment to a Drive folder automatically. Start small with one task you repeat often, and check that it works correctly before you rely on it.",
+        "key_points": [
+          "Pick five shortcuts and practise them until they are automatic.",
+          "Use phone text replacements and WhatsApp Business quick replies.",
+          "Save templates for emails and quotes you repeat.",
+          "Automate one small repeated task at a time, and check it works."
+        ],
+        "try_it": "Write down three things you type or do over and over each week. For one of them, set up a shortcut today: a phone text replacement, a WhatsApp Business quick reply, or a saved email template. Use it at least five times this week and notice how it feels.",
+        "quiz": {
+          "q": "You copy text from a website into a report and it brings strange fonts and colours with it. Which shortcut helps most?",
+          "options": [
+            "Ctrl + Z",
+            "Alt + Tab",
+            "Ctrl + Shift + V"
+          ],
+          "answer": 2,
+          "why": "Ctrl + Shift + V pastes plain text without the original formatting, so your report keeps its own style."
+        }
+      }
+    ]
+  },
+  "safety": {
+    "summary": "You will be able to spot common scams, protect your accounts with strong passwords and two-factor login, and respond calmly if something goes wrong.",
+    "lessons": [
+      {
+        "title": "Phishing and SIM-swap scams",
+        "minutes": 10,
+        "body": "**Phishing** is when a criminal pretends to be someone you trust, such as your bank, a delivery company or even your boss, to trick you into giving away a password, PIN or code. It can come by email, SMS, WhatsApp or a phone call.\n\n### Warning signs\n- **Urgency or fear:** \"Your account will be closed in 2 hours.\"\n- **A prize you did not enter for**, or a job offer that asks you to pay a fee first.\n- **Requests for your PIN, password or a one-time code.** Genuine banks and mobile money providers do not ask for these.\n- **Odd links or senders:** a web address with spelling mistakes, or a personal number claiming to be customer care.\n- **\"I sent money to your number by mistake, please send it back.\"** Check your actual balance in your app before doing anything.\n\n**SIM swap** is when a criminal convinces a mobile network to move your phone number onto a new SIM card they control. Once they have your number, they can receive your login codes and try to reach your mobile money and bank accounts.\n\n### How to protect yourself\n- If your phone suddenly loses network for no clear reason, contact your network provider quickly from another phone.\n- Keep your ID details and date of birth off public social media posts.\n- Never share one-time codes with anyone, even someone who sounds official.\n- Where possible, use an authenticator app instead of SMS codes for important accounts.\n\nWhen in doubt, hang up and call back on the number printed on your card or the official website.",
+        "key_points": [
+          "Scammers use urgency, prizes and fake authority to rush you.",
+          "Never share PINs, passwords or one-time codes with anyone.",
+          "Sudden loss of network can be a sign of SIM swap; act fast.",
+          "Verify by calling back on an official number you found yourself."
+        ],
+        "try_it": "Scroll through your SMS, email and WhatsApp messages from the past month. Find two that could be scams and list the warning signs in each. Then save your network provider's and bank's official customer care numbers in your phone contacts, so you can call them directly if anything looks wrong.",
+        "quiz": {
+          "q": "A caller says he is from your bank and needs the code just sent to your phone to 'stop a fraudulent transaction'. What should you do?",
+          "options": [
+            "Give the code quickly, since he is trying to protect your money",
+            "Hang up and call your bank on the official number on your card or website",
+            "Give only half the code to test whether he is genuine"
+          ],
+          "answer": 1,
+          "why": "Genuine banks do not ask for one-time codes. Calling back on a number you found yourself is the safe way to check."
+        }
+      },
+      {
+        "title": "Passwords and two-factor login",
+        "minutes": 10,
+        "body": "Your email account is the master key to your online life. If someone gets into it, they can reset the passwords for almost everything else. Protecting it, and your other key accounts, comes down to two habits.\n\n### 1. Strong, unique passwords\nA strong password is long and hard to guess. A simple way is a **passphrase**: three or four unrelated words with a number or symbol, such as \"Mango-Kettle-Rain-47\". Avoid names, birthdays, your phone number or \"password123\".\n\nThe bigger rule is **unique**: a different password for every important account. If one website gets hacked and you reused the password, criminals will try it on your email, Facebook and banking.\n\n**A password manager** makes this realistic. It is an app that stores all your passwords in an encrypted vault, locked by one strong master password. Options include Bitwarden, 1Password, Google Password Manager and Apple Passwords. It can create strong passwords for you and fill them in automatically.\n\n### 2. Two-factor login\nTwo-factor authentication (2FA) means logging in needs two things: your password, plus something you have, usually your phone. Even if someone steals your password, they still cannot get in without the second step.\n\n- **Authenticator apps** like Google Authenticator or Microsoft Authenticator are generally safer than SMS codes, because they are not affected by SIM swap.\n- **Save your backup codes** somewhere safe, offline, in case you lose your phone.\n\nStart with your email, then WhatsApp, social media and any money-related accounts.",
+        "key_points": [
+          "Your email is the master key; protect it first.",
+          "Use long, unique passwords for every important account.",
+          "A password manager stores and creates passwords for you.",
+          "Turn on two-factor login, ideally with an authenticator app."
+        ],
+        "try_it": "Today, turn on two-factor login for your main email account, using an authenticator app if offered. Then turn on WhatsApp's two-step verification PIN in Settings, Account. Install a password manager and save your email password in it. Write your backup codes on paper and keep them somewhere safe at home.",
+        "quiz": {
+          "q": "Why is reusing the same password on many websites risky, even if the password is long?",
+          "options": [
+            "If one site is breached, criminals can try that password on your other accounts",
+            "Long passwords are easier for hackers to guess",
+            "Websites can see which other sites you use the password on"
+          ],
+          "answer": 0,
+          "why": "A leak from one site exposes the password everywhere you reused it. Unique passwords limit the damage to one account."
+        }
+      },
+      {
+        "title": "Safe mobile money and banking habits",
+        "minutes": 10,
+        "body": "Mobile money and mobile banking make life easier, from paying a matatu fare to sending chama contributions. Because they are so convenient, scammers target them heavily. A few steady habits go a long way.\n\n### Protect your PIN and phone\n- **Your PIN is yours alone.** Do not share it with family, agents or \"customer care\". Cover the screen when you enter it in public.\n- **Lock your phone** with a PIN, pattern or fingerprint, and set the screen to lock quickly.\n- **Do not save your PIN** in your contacts, notes or messages.\n\n### Check before you send\n- Confirm the name that appears before you complete a payment. If you expected \"Baraka Hardware\" and see a person's name you do not know, stop.\n- For large amounts, call the person on a number you already have to confirm the details. Scammers sometimes hack WhatsApp accounts and message friends asking for urgent money.\n- Be careful with \"reversal\" requests. If someone says they sent money by mistake, check your real balance and statement in the official app, and let the provider handle reversals through their official process.\n\n### Keep an eye on your accounts\n- Read every transaction message, and check your statements regularly.\n- Use the official apps downloaded from the Play Store or App Store, not links sent by SMS.\n- Avoid doing banking on public Wi-Fi or a shared computer.\n\nIf you see a transaction you did not make, contact your provider immediately through their official channels.",
+        "key_points": [
+          "Never share your PIN, and lock your phone.",
+          "Confirm the recipient name before completing any payment.",
+          "Verify urgent money requests by calling a number you already have.",
+          "Use official apps and check your statements regularly."
+        ],
+        "try_it": "Open your mobile money or banking app and look at your last ten transactions. Confirm you recognise each one. Then check your phone's lock settings and make the screen lock after a short time. Finally, agree a simple \"code word\" with close family to verify any urgent money request sent by message.",
+        "quiz": {
+          "q": "A friend's WhatsApp sends you a message asking for KES 5,000 urgently and says not to call because they are in a meeting. What is the best response?",
+          "options": [
+            "Send the money, because it is coming from your friend's real number",
+            "Send half now and the rest after they call",
+            "Contact your friend another way, such as a normal phone call, before sending anything"
+          ],
+          "answer": 2,
+          "why": "Hacked WhatsApp accounts are often used for this trick. Checking through a separate channel confirms whether the request is real."
+        }
+      },
+      {
+        "title": "What to do if you are hacked",
+        "minutes": 10,
+        "body": "Even careful people get hacked. What matters most is acting quickly and calmly. Signs include: you cannot log in, friends receive strange messages from you, you see logins or transactions you did not make, or your phone suddenly loses network.\n\n### Step 1: Secure the most important accounts\n- **Email first.** Use the \"forgot password\" option to reset it. Once in, change the password, turn on two-factor login and check the recovery phone number and email have not been changed.\n- **Mobile money and bank.** If money is involved, contact your provider immediately through official channels so they can block or investigate.\n- **Phone number.** If you suspect SIM swap, contact your network provider from another phone.\n\n### Step 2: Kick the intruder out\nMost services, including Google, Facebook and WhatsApp, have a page showing **active sessions or linked devices**. Log out of every device you do not recognise. On WhatsApp, check Linked Devices and turn on two-step verification.\n\n### Step 3: Warn people\nPost a short status or send a message: \"My account was hacked. Please ignore any request for money from me.\" This protects your friends, customers and chama members.\n\n### Step 4: Clean up and learn\n- Change any password that was the same as the hacked one.\n- Run your phone's built-in security scan and remove apps you do not recognise.\n- Report fraud to your provider and, where money or identity is involved, to the police, and keep a record of what happened.\n\nThen ask: how did they get in? Fix that gap so it does not happen again.",
+        "key_points": [
+          "Act fast: secure email, money accounts and your phone number first.",
+          "Log out unknown devices and turn on two-factor login.",
+          "Warn your contacts so they are not tricked next.",
+          "Change reused passwords and report fraud with clear records."
+        ],
+        "try_it": "Write a one-page \"If I am hacked\" plan on your phone or on paper. List your most important accounts, the official contact numbers for your bank, mobile money provider and network, and where your backup codes are kept. Then open Google or Facebook security settings and review your logged-in devices today.",
+        "quiz": {
+          "q": "You realise your Gmail has been hacked. Why should you secure it before your social media accounts?",
+          "options": [
+            "Email is usually used to reset other passwords, so whoever controls it can take over more accounts",
+            "Gmail accounts are the only ones hackers can sell",
+            "Social media accounts cannot be recovered once hacked, so there is no point"
+          ],
+          "answer": 0,
+          "why": "Email is the recovery route for most other accounts. Taking it back first stops the attacker resetting your other passwords."
+        }
+      }
+    ]
+  },
+  "cv": {
+    "summary": "You will be able to tailor your CV and cover letter to a specific job, practise interviews with AI, and follow up professionally.",
+    "lessons": [
+      {
+        "title": "A CV that matches the job",
+        "minutes": 10,
+        "body": "A CV (curriculum vitae) is a short summary of your skills, experience and education. Many people send the same CV to every job. Recruiters often read quickly, so a CV that clearly matches the advert stands out more than a long, general one.\n\n### Read the advert like a checklist\nCopy the job advert into a document and highlight:\n- **Must-have skills**, such as \"Excel\", \"customer service\" or \"driving licence\".\n- **Tasks** you would do, such as \"manage social media pages\".\n- **Words they repeat.** Use the same words in your CV where they are honestly true for you. Some employers use software to scan CVs for these words.\n\n### Structure that works\n- **Contact details:** phone, professional email, town, and LinkedIn if you have it.\n- **Short profile:** two or three lines on who you are and what you offer for this role.\n- **Experience:** newest first. Under each role, use bullet points that start with an action and show a result where you can. \"Managed the shop's WhatsApp Business orders and replied to customers the same day\" beats \"Responsible for WhatsApp\".\n- **Education and certificates.**\n- **Skills.**\n\nKeep it to one or two pages, in a simple layout, saved as a PDF with a clear name like \"Achieng Otieno CV.pdf\".\n\n### Using AI well\nPaste the advert and your CV into ChatGPT, Claude or Gemini and ask: \"Which requirements does my CV not show clearly?\" Use the answer to improve your own wording. Never let AI invent experience or qualifications you do not have.",
+        "key_points": [
+          "Treat the job advert as a checklist and match it honestly.",
+          "Use action-and-result bullet points, newest role first.",
+          "Keep it to one or two pages, saved as a clearly named PDF.",
+          "Use AI to spot gaps, never to invent experience."
+        ],
+        "try_it": "Pick one real job advert you are interested in. Highlight the top five requirements. Paste the advert and your current CV into an AI tool and ask which requirements are not clearly shown. Rewrite three bullet points in your CV so they start with an action and show a result, using only true information.",
+        "quiz": {
+          "q": "You are applying for a sales role that asks for 'customer follow-up'. Your past job included calling back customers about orders. What should you do?",
+          "options": [
+            "Leave it out, because your old title was not 'sales'",
+            "Add that you were a sales manager to make the match stronger",
+            "Describe the call-backs clearly, using the words 'customer follow-up' since it is honestly what you did"
+          ],
+          "answer": 2,
+          "why": "Using the advert's own words for real experience helps the recruiter see the match, without exaggerating your title."
+        }
+      },
+      {
+        "title": "Cover letters that are not generic",
+        "minutes": 10,
+        "body": "A cover letter is a short letter or email that comes with your CV. Its job is to answer one question for the employer: **why you, for this job, at this organisation?** A generic letter that could be sent anywhere usually gets skimmed and forgotten.\n\n### A simple four-part structure\n1. **Opening:** name the role and one line on why it caught your interest. Skip \"I am writing to apply for...\" and get to the point.\n2. **Why you:** pick two requirements from the advert and give a short, real example for each. For example: \"At Wanjiru's Salon I set up a booking system on WhatsApp Business, so clients could confirm appointments without calling.\"\n3. **Why them:** one or two lines showing you looked into the organisation, such as their services, customers or recent work.\n4. **Close:** say you would welcome a conversation, and thank them.\n\nKeep it under one page, ideally three to four short paragraphs. If you are applying by email, the cover letter can be the email itself, with your CV attached.\n\n### Using AI without sounding like AI\nAI tools can help you draft, but letters written entirely by AI often sound the same: very formal, with phrases like \"I am thrilled to leverage my skills\". A better approach:\n\n- Write your two real examples yourself, in plain words.\n- Ask AI to tidy grammar and shorten it.\n- Read it aloud. If it does not sound like you, change it.\n\nAlways check the company name and job title are correct.",
+        "key_points": [
+          "Answer: why you, for this job, at this organisation.",
+          "Use two real examples tied to the advert's requirements.",
+          "Keep it short, and make sure names and titles are correct.",
+          "Let AI polish your words, not replace them."
+        ],
+        "try_it": "Using the job advert from the last lesson, write a cover letter of no more than four short paragraphs. Include two real examples linked to the advert. Then ask an AI tool to correct grammar and cut it by about a fifth. Read the final version aloud and change anything that does not sound like you.",
+        "quiz": {
+          "q": "Which line would make a cover letter LESS generic?",
+          "options": [
+            "I am a hardworking and passionate team player.",
+            "I reorganised the stock records at Baraka Hardware in Google Sheets, so the owner could see low-stock items each Monday.",
+            "I believe I would be a great fit for your esteemed organisation."
+          ],
+          "answer": 1,
+          "why": "A specific example with a real task and outcome shows what you can do. The other lines could be written by anyone."
+        }
+      },
+      {
+        "title": "Interview practice with AI",
+        "minutes": 10,
+        "body": "Most people feel nervous in interviews because they have not practised saying their answers out loud. AI tools can act as a patient practice partner, any time, for free or at low cost, from your phone.\n\n### Set up a mock interview\nOpen ChatGPT, Claude, Gemini or Copilot and give clear instructions, for example:\n\n\"Act as an interviewer for a customer service role at a mid-sized company in Nairobi. Here is the job advert: [paste]. Ask me one question at a time. After each answer, give me short feedback and a suggestion to improve. Ask eight questions in total.\"\n\nMany apps have a voice mode, so you can speak your answers instead of typing. This is closer to a real interview.\n\n### Answer with STAR\nFor questions like \"Tell me about a time you handled a difficult customer\", use **STAR**:\n- **Situation:** where and when.\n- **Task:** what you needed to do.\n- **Action:** what you did.\n- **Result:** what happened, and what you learned.\n\nPrepare four or five real stories from work, school, volunteering or your own business that you can adapt to different questions.\n\n### Record yourself\nUse your phone's camera to record a few answers. Watch it back and check: Do you look at the camera? Do you ramble? Do you say \"like\" or \"you know\" a lot?\n\nRemember, AI feedback is a guide, not the final word. It does not know the real interviewer. Also, avoid sharing private details such as your ID number in these practice chats.",
+        "key_points": [
+          "AI can play the interviewer and give feedback on each answer.",
+          "Use voice mode to practise speaking, not just typing.",
+          "Structure stories with STAR: Situation, Task, Action, Result.",
+          "Record yourself and review your pace, eye contact and filler words."
+        ],
+        "try_it": "Paste a real job advert into an AI tool and ask it to run a mock interview with five questions, one at a time, with feedback after each. Answer at least two questions using STAR. Record one answer on your phone, watch it back, and write down one thing you will improve.",
+        "quiz": {
+          "q": "An interviewer asks, 'Tell me about a time you solved a problem at work.' Which answer best follows STAR?",
+          "options": [
+            "At my cousin's duka, stock kept running out (situation). I had to fix ordering (task). I started a simple stock list in Google Sheets checked every Friday (action). We ran out less often and customers stopped complaining (result).",
+            "I am very good at solving problems and I work well under pressure.",
+            "I usually ask my manager what to do whenever there is a problem."
+          ],
+          "answer": 0,
+          "why": "It gives a specific situation, task, action and result, which shows the interviewer what you actually did."
+        }
+      },
+      {
+        "title": "Following up after an interview",
+        "minutes": 10,
+        "body": "The interview is over, but your chance to make a good impression is not. A short, polite follow-up shows you are organised and genuinely interested. It will not guarantee an offer, but it helps you stay professional and memorable.\n\n### Send a thank-you message within a day\nKeep it to a few lines, by email, or by WhatsApp only if that is how the recruiter has been talking to you:\n\n- Thank them for their time.\n- Mention one specific thing you discussed, such as a project or challenge they described.\n- Briefly repeat why you are a good fit.\n- Close politely.\n\nFor example: \"Thank you for meeting me today. I enjoyed hearing about plans to grow online orders, and I would be glad to help with the WhatsApp Business setup we discussed. I look forward to hearing from you.\"\n\n### Wait, then check in once\nAt the end of the interview, ask \"When can I expect to hear back?\" If that date passes, send one short, friendly check-in. If you still hear nothing after a reasonable time, it is fine to let it go and focus on other applications.\n\n### Learn from every interview\nRight after each interview, note:\n- Questions you were asked.\n- Answers that went well, and ones that did not.\n- Anything you wish you had known about the organisation.\n\n### If you get a \"no\"\nReply politely, thank them and ask for any feedback. A gracious reply keeps the door open for future roles.",
+        "key_points": [
+          "Send a short, specific thank-you within a day.",
+          "Ask when to expect news, then check in once if that date passes.",
+          "Note questions and answers after every interview to improve.",
+          "Respond graciously to a rejection and ask for feedback."
+        ],
+        "try_it": "Write a thank-you message template you can adapt after any interview, with blanks for the interviewer's name, the role and one specific topic discussed. Then create a simple tracker in Google Sheets with columns for Company, Role, Interview date, Follow-up sent and Notes, and add any recent applications.",
+        "quiz": {
+          "q": "You had an interview ten days ago and were told to expect news within a week. What is the best next step?",
+          "options": [
+            "Call the recruiter every day until they answer",
+            "Assume you failed and say nothing",
+            "Send one short, polite check-in message"
+          ],
+          "answer": 2,
+          "why": "A single polite check-in after the promised date is professional and shows interest without putting pressure on the recruiter."
+        }
+      }
+    ]
+  },
+  "freelance": {
+    "summary": "You will be able to choose a skill to sell, set up a freelance profile, price and get paid for your work, and protect yourself with simple agreements.",
+    "lessons": [
+      {
+        "title": "Choosing a skill to sell",
+        "minutes": 10,
+        "body": "Freelancing means selling your skills to clients on a project or hourly basis, instead of working for one employer full time. Many Kenyans freelance alongside a job, studies or a small business. The first decision is what to offer.\n\n### Start from what you can already do\nMake three short lists:\n- **Skills you have used for real:** writing, graphic design in Canva, bookkeeping in Excel, social media management, data entry, translation into Kiswahili, video editing, customer support.\n- **Things people already ask you for help with.** If friends keep asking you to design their posters or fix their CVs, that is a signal.\n- **Industries you understand,** such as farming, salons, schools, transport or retail.\n\n### Check demand\nSearch for your skill on Upwork, Fiverr and LinkedIn. Look at:\n- Are there clients posting jobs for this?\n- What do the top freelancers show in their profiles?\n- What specific services do they list?\n\n### Narrow it down\n\"I do digital marketing\" is broad and hard to stand out with. \"I set up and manage WhatsApp Business catalogues for small shops\" is specific, easy to understand and easier to sell. You can always widen your offer later.\n\n### Build proof\nClients want to see examples. If you have no paid work yet, create two or three sample pieces: a mock social media plan for an invented business like \"Mama Njeri's Kitchen\", a redesigned menu, or a cleaned-up spreadsheet. Label them clearly as samples.\n\nAI tools can help you brainstorm service ideas, but the skill itself must be real.",
+        "key_points": [
+          "Start with skills you have actually used and people already ask for.",
+          "Check demand on Upwork, Fiverr and LinkedIn before deciding.",
+          "A narrow, specific offer is easier to sell than a broad one.",
+          "Create clearly labelled sample work if you have no clients yet."
+        ],
+        "try_it": "Write your three lists: skills you have used, things people ask you for, and industries you know. Pick one combination and write a one-sentence offer, like \"I help [type of client] with [specific service]\". Search that service on Fiverr or Upwork and note three things the best profiles have in common.",
+        "quiz": {
+          "q": "Which freelance offer is likely to be easiest for a new client to understand and trust?",
+          "options": [
+            "I can do anything online, just ask.",
+            "I design weekly price-list posters in Canva for hardware and agro-vet shops.",
+            "Digital solutions provider for all your business needs."
+          ],
+          "answer": 1,
+          "why": "A specific service for a specific kind of client is clear, easier to show samples for, and easier for the right client to choose."
+        }
+      },
+      {
+        "title": "Upwork, Fiverr and direct clients",
+        "minutes": 10,
+        "body": "There are two main ways to find freelance work: through platforms like Upwork and Fiverr, or directly through your own network. Most freelancers end up using a mix.\n\n### Upwork\nOn Upwork, clients post jobs and freelancers send **proposals**: short applications explaining how they would do the work. A good proposal:\n- Opens by showing you understood the client's specific problem.\n- Explains briefly how you would solve it.\n- Points to one relevant sample.\n- Ends with a simple question or next step.\n\nAvoid copy-pasted proposals. Clients can usually tell.\n\n### Fiverr\nOn Fiverr, you create **gigs**: fixed services that clients buy, such as \"I will design 5 social media posts in Canva\". Clear titles, good sample images, and a description that says exactly what is included and how long it takes all help.\n\nBoth platforms charge fees and have their own rules. Read their current terms yourself, and never take a platform client's payment off the platform if the rules forbid it, because your account can be suspended.\n\n### Direct clients\nDirect clients find you through people you know, LinkedIn, WhatsApp groups, or by walking into local businesses. There is no platform fee, but you handle agreements and payment yourself.\n\nWays to find them:\n- Tell your network clearly what you offer.\n- Post useful tips and samples on LinkedIn.\n- Approach local businesses with a specific idea, for example showing a salon a redesigned price list.\n\n### Watch for scams\nBe careful of \"clients\" who ask you to pay for training, equipment or \"registration\" before you start. Genuine clients pay you, not the other way round.",
+        "key_points": [
+          "Upwork works through proposals; Fiverr through fixed gigs.",
+          "Tailor every proposal to the client's specific problem.",
+          "Follow platform rules on payments, and read their current fees and terms.",
+          "Direct clients come from your network; never pay to get work."
+        ],
+        "try_it": "Create or update one freelance profile on Upwork, Fiverr or LinkedIn today. Write a headline that states your specific service. Then find one real job post and draft a proposal of under 150 words that names the client's problem, explains your approach, and points to one sample.",
+        "quiz": {
+          "q": "A new 'client' on WhatsApp offers you a writing job but asks for a KES 2,000 registration fee first. What should you conclude?",
+          "options": [
+            "It is a warning sign of a scam, because genuine clients pay freelancers, not the other way round",
+            "It is normal, since many clients charge a small fee to filter serious freelancers",
+            "Pay it, but only if they promise a refund"
+          ],
+          "answer": 0,
+          "why": "Asking you to pay before starting work is a common scam pattern. Real clients pay you for your work."
+        }
+      },
+      {
+        "title": "Pricing and getting paid",
+        "minutes": 10,
+        "body": "Pricing is one of the hardest parts of freelancing. Charge too little and you burn out; charge without explaining your value and clients hesitate. There is no single right price, but there is a sensible way to work it out.\n\n### Three ways to price\n- **Hourly:** you charge for time worked. Simple, but clients may worry about the final cost.\n- **Per project:** one price for a defined result, such as a logo or ten social posts. Clients like knowing the total.\n- **Monthly retainer:** a fixed monthly fee for ongoing work, like managing a page.\n\n### Work out your floor\nSay you want to earn KES 60,000 a month and can realistically bill 60 hours, since some time goes to admin and finding clients. That suggests a minimum of about KES 1,000 per billable hour. Use a number like this as your floor, then check what others with similar skill and samples charge on the platforms you use.\n\n### Define the scope\nWrite down exactly what is included: number of designs, revisions, delivery date. \"Extra revisions are charged separately\" saves many arguments.\n\n### Getting paid\n- For new direct clients, ask for a **deposit** before you start, such as half upfront.\n- Send a clear invoice with your name, the client, the work done, the amount and how to pay, for example M-Pesa till, bank transfer or the platform.\n- On platforms, follow their payment and withdrawal process.\n\nKeep a simple record of every payment in Google Sheets. Freelance income may have tax obligations, so confirm with KRA guidance or a qualified accountant what applies to you.",
+        "key_points": [
+          "Choose hourly, per project or retainer pricing depending on the work.",
+          "Work out a minimum rate from your income goal and realistic hours.",
+          "Write down the scope, including revisions and deadlines.",
+          "Take deposits from new direct clients and keep payment records."
+        ],
+        "try_it": "Using your own numbers, work out a floor rate: monthly income goal divided by realistic billable hours. Then write a one-paragraph scope for one service you offer, listing what is included, the number of revisions and delivery time. Finally, create a simple invoice template in Google Docs or Sheets.",
+        "quiz": {
+          "q": "A client asks for 'a few changes' to a finished logo for the fifth time. What would have prevented this problem?",
+          "options": [
+            "Charging a lower price so the client feels happier",
+            "Using hourly pricing for logos instead of per-project pricing",
+            "A written scope stating how many revisions are included and what extra ones cost"
+          ],
+          "answer": 2,
+          "why": "A clear scope sets expectations from the start, so extra revisions become a paid extra instead of an argument."
+        }
+      },
+      {
+        "title": "Contracts and reviews",
+        "minutes": 10,
+        "body": "Clear agreements and good reviews protect both you and your clients. You do not need complicated legal documents to start, but you do need things in writing.\n\n### A simple written agreement\nA contract is a written agreement both sides accept. For small projects, even a clear email the client replies \"I agree\" to beats a verbal deal. Include:\n\n- **Who:** your name and the client's name or business.\n- **What:** the specific work, number of items and revisions.\n- **When:** start date, delivery date, and how quickly each side will respond.\n- **How much:** price, deposit and payment method.\n- **Ownership:** when the client owns the final work, usually after full payment.\n- **Changes and cancellation:** what happens if the scope grows or the project stops.\n\nOn Upwork and Fiverr, the platform's own terms and the job description act as much of the agreement, so make sure the job details are accurate before you start. AI tools can help you draft a simple template, but they are not a lawyer. For larger or higher-risk work, confirm your contract with a qualified lawyer.\n\n### Earning good reviews\nReviews matter a lot on platforms and when sharing work on LinkedIn.\n\n- Deliver what you promised, on time, and communicate early if something changes.\n- At the end, send a short summary of what you delivered.\n- Politely ask: \"If you were happy with the work, would you mind leaving a short review?\"\n\nNever trade discounts for positive reviews or post fake ones; it breaks platform rules. If a review is unfair, reply calmly, since other clients will read it.",
+        "key_points": [
+          "Put every project in writing, even as a simple email agreement.",
+          "Cover what, when, how much, ownership and changes.",
+          "AI can draft templates, but confirm important contracts with a lawyer.",
+          "Earn honest reviews by delivering well and asking politely."
+        ],
+        "try_it": "Draft a one-page agreement template in Google Docs covering who, what, when, how much, ownership, and changes or cancellation. Fill it in for a real or practice project. Then write a short message you can send at the end of every project, summarising the work and politely asking for a review.",
+        "quiz": {
+          "q": "A direct client agrees on a phone call to pay KES 15,000 for a website. What is the most sensible next step?",
+          "options": [
+            "Start immediately, because a verbal agreement is enough between honest people",
+            "Send a short written summary of the work, price, deposit and deadlines, and ask the client to confirm in writing",
+            "Wait until the work is finished to discuss the details"
+          ],
+          "answer": 1,
+          "why": "A written confirmation of scope, price and timings avoids misunderstandings and gives both sides something clear to refer back to."
+        }
+      }
+    ]
+  },
+  "website": {
+    "summary": "You will be able to choose a domain and host, build a simple one-page website with a site builder, and set up Google Business Profile so customers can find and contact you.",
+    "lessons": [
+      {
+        "title": "Domains and hosting, simply",
+        "minutes": 10,
+        "body": "Before you build a website, it helps to understand two words: **domain** and **hosting**.\n\n### Domain: your address\nA domain is the name people type to find your site, like \"barakahardware.co.ke\" or \"wanjirusalon.com\". Think of it as your plot number on the internet. You rent it yearly from a **registrar**, a company licensed to sell domain names. Kenyan domains end in \".ke\", for example \".co.ke\" for businesses, while \".com\" is international.\n\nTips for choosing:\n- Short, easy to spell and easy to say over the phone.\n- Avoid hyphens and numbers that confuse people.\n- Check that matching social media names are available too.\n\n### Hosting: your plot of land\nHosting is the computer that stores your website files and shows them to visitors. Most site builders, such as Google Sites, Wix, Squarespace, WordPress.com and Carrd, include hosting, so you do not have to manage servers.\n\n### Free versus paid\nMany site builders offer a **free plan**. Your site then lives on an address like \"yourname.wixsite.com\" or \"sites.google.com/...\". This is perfect for learning, testing your idea or a first personal page. Paid plans usually let you connect your own domain and remove the builder's adverts. Check each provider's current prices yourself before deciding.\n\n### Keep control\nRegister the domain in **your own name and email**, not a web designer's or a friend's. Keep the login details in your password manager, and turn on auto-renewal or a reminder so the domain does not expire and get taken by someone else.",
+        "key_points": [
+          "A domain is your web address; hosting stores and shows your site.",
+          "Choose a short domain that is easy to say and spell.",
+          "Free site-builder plans are fine for starting and testing.",
+          "Register your domain in your own name and track renewals."
+        ],
+        "try_it": "Write down three possible domain names for yourself or a small business. Check whether each is available using a registrar's search box, and check whether the same name is free on Instagram and Facebook. Then pick one site builder with a free plan and create an account using your own email.",
+        "quiz": {
+          "q": "A web designer offers to register your business domain using their own account 'to make things easier'. What is the main risk?",
+          "options": [
+            "You may lose control of your domain if you fall out or lose contact with them",
+            "The website will load more slowly",
+            "Search engines do not show sites registered by designers"
+          ],
+          "answer": 0,
+          "why": "Whoever owns the registrar account controls the domain. Keeping it in your name means you always keep your web address."
+        }
+      },
+      {
+        "title": "Building with a site builder",
+        "minutes": 10,
+        "body": "A site builder lets you create a website by dragging and dropping blocks, without writing code. Google Sites, Wix, Squarespace, WordPress.com and Carrd are common choices. For a simple one-page site, any of these is enough.\n\n### Plan before you build\nWrite the content first, in a document or on paper. A good one-page site for a small business usually has:\n\n1. **Headline:** what you do and for whom. \"Fresh cakes for birthdays and weddings in Kisumu.\"\n2. **Short intro:** two or three sentences about you.\n3. **Services or products:** a short list with simple descriptions.\n4. **Proof:** photos of your work and a few real customer comments, with their permission.\n5. **How to order or book:** WhatsApp number, phone, location and opening hours.\n\n### Build step by step\n- Pick a simple template close to what you want. Do not spend hours choosing.\n- Replace the sample text with your own words.\n- Use your own photos, taken in good daylight on your phone, or free images that you have permission to use.\n- Keep fonts and colours to two or three, matching your logo or Canva posts.\n\n### Check on a phone\nMost of your visitors will likely come from phones. Use the builder's mobile preview, then open the live site on your own phone. Check that text is readable, buttons are easy to tap and images load.\n\nAI tools can help you write headlines and descriptions. Give them details about your real business, then edit the result so it sounds like you and contains no claims you cannot back up.",
+        "key_points": [
+          "Write your content before you start building.",
+          "A one-page site needs: headline, intro, services, proof and contact.",
+          "Use a simple template and your own clear photos.",
+          "Always check the site on a phone before sharing it."
+        ],
+        "try_it": "In a document, write the five sections for your one-page site: headline, intro, services, proof and contact. Then open your chosen site builder, pick a template and put in at least the headline, intro and contact section. Preview it on your phone and note one thing to improve.",
+        "quiz": {
+          "q": "Why should you write your website content before choosing a template?",
+          "options": [
+            "Site builders charge more if you change text later",
+            "Templates cannot be changed once selected",
+            "Knowing what you need to say helps you pick a layout that fits it, and stops you getting lost in design choices"
+          ],
+          "answer": 2,
+          "why": "Content drives design. When you know your sections and message, choosing and filling a template becomes faster and more focused."
+        }
+      },
+      {
+        "title": "Pages that turn visitors into enquiries",
+        "minutes": 10,
+        "body": "A beautiful website that nobody contacts you from is not doing its job. For most small businesses, the goal of the site is simple: get the right people to send an **enquiry**, such as a WhatsApp message, call, email or booking.\n\n### Make the next step obvious\n- Add a clear **call to action**, a button or line that tells visitors exactly what to do: \"Order on WhatsApp\", \"Book an appointment\", \"Request a quote\".\n- Put it near the top of the page, and repeat it at the bottom.\n- Use a WhatsApp click-to-chat link, so tapping the button opens a chat with your number already filled in. You can add a short pre-filled message like \"Hi, I saw your website and would like a quote.\"\n\n### Answer the questions people have\nVisitors usually want to know:\n- What exactly do you offer?\n- Roughly how much? Even \"from KES 1,500\" helps people decide.\n- Where are you, and do you deliver?\n- Can I trust you? Photos of real work, real reviews and clear contact details help.\n\nA short **FAQ** (frequently asked questions) section can answer these before people need to ask.\n\n### Remove friction\n- Keep forms short: name, phone, and what they need.\n- Make sure your phone number and WhatsApp work and are answered.\n- Make pages load quickly by using reasonably sized photos.\n\n### Measure what works\nTools like GA4 (Google Analytics 4) can show how many people visit and which buttons they tap. Even simpler: ask new customers, \"How did you find us?\" and keep notes.",
+        "key_points": [
+          "The goal is an enquiry: a message, call or booking.",
+          "Use a clear call to action near the top and bottom.",
+          "Answer price, location and trust questions on the page.",
+          "Keep forms short and track how customers found you."
+        ],
+        "try_it": "Create a WhatsApp click-to-chat link for your number with a short pre-filled message, and add it as a button near the top of your site. Then write three FAQ questions and answers that customers often ask you. Test the button on your phone to make sure it opens a chat correctly.",
+        "quiz": {
+          "q": "Your website gets visitors but almost no enquiries. Which change is most likely to help first?",
+          "options": [
+            "Adding more animations and background music",
+            "Adding a clear 'Order on WhatsApp' button near the top and answering common questions like price range and location",
+            "Changing the website's colours every week"
+          ],
+          "answer": 1,
+          "why": "A clear next step and answers to key questions make it easy for interested visitors to get in touch."
+        }
+      },
+      {
+        "title": "Google Business Profile",
+        "minutes": 10,
+        "body": "When people search \"salon near me\" or \"hardware in Ruiru\" on Google or Google Maps, local businesses appear with a map pin, photos, opening hours and reviews. That listing is called a **Google Business Profile**. Setting one up is free and works alongside your website, or even without one.\n\n### Setting it up\n1. Go to Google Business Profile and sign in with a Google account you control.\n2. Enter your business name exactly as customers know it.\n3. Choose the most accurate category, like \"Hair salon\" or \"Hardware store\".\n4. Add your location, or your service area if you visit customers instead of having a shop.\n5. Add your phone number, website and opening hours.\n6. Complete **verification**. Google uses it to confirm the business is real, and the method can vary.\n\n### Make it useful\n- **Photos:** your shopfront, so people can find it, plus your products and work. Clear daylight photos from your phone are fine.\n- **Description:** a few plain sentences about what you offer and where.\n- **Hours:** keep them accurate, including holidays. Few things annoy a customer more than arriving at a closed shop.\n- **Posts:** share offers, new stock or events from time to time.\n\n### Reviews\nAsk happy customers to leave a review, for example by sharing your review link on WhatsApp after a sale. Reply to every review politely, including negative ones. Never post fake reviews or pay for them; it breaks Google's rules and can get your profile restricted.\n\nCheck your profile every couple of weeks to answer questions and update details.",
+        "key_points": [
+          "Google Business Profile shows your business on Search and Maps, free.",
+          "Use accurate name, category, location, phone and hours.",
+          "Add clear photos and keep details, especially hours, up to date.",
+          "Ask for genuine reviews and reply to all of them politely."
+        ],
+        "try_it": "Search for your business, or a business you help, on Google Maps. If there is no profile, start creating one; if there is, claim or update it. Add at least three clear photos and check the opening hours. Then write a short WhatsApp message you can send customers asking for a review.",
+        "quiz": {
+          "q": "A customer leaves an unfair one-star review on your Google Business Profile. What is the best response?",
+          "options": [
+            "Ask friends to post several five-star reviews to bury it",
+            "Ignore it completely so it does not get more attention",
+            "Reply calmly and professionally, acknowledging the concern and offering to resolve it"
+          ],
+          "answer": 2,
+          "why": "A calm, helpful reply shows future customers how you treat people. Fake reviews break Google's rules and can harm your profile."
+        }
+      }
+    ]
+  },
+  "present": {
+    "summary": "You will be able to plan a clear talk around one message, design slides that support you, manage nerves and handle questions with confidence.",
+    "lessons": [
+      {
+        "title": "One message per talk",
+        "minutes": 10,
+        "body": "Many presentations fail not because the speaker is nervous, but because the audience leaves unsure what the point was. The fix is simple: decide your **one message** before you do anything else.\n\n### Find your one message\nAsk yourself: \"If people remember only one sentence from my talk, what should it be?\" Write that sentence down. For example:\n\n- \"Moving our chama records to Google Sheets will save time and reduce disputes.\"\n- \"Our duka should start taking orders on WhatsApp Business this month.\"\n- \"I am the right person for this role because I can run social media and customer service together.\"\n\nIf you cannot say it in one sentence, you are not ready to build slides yet.\n\n### Know your audience\nYour message only works if it fits the people listening. Think about:\n- What do they already know?\n- What do they care about: money, time, risk, their customers?\n- What do you want them to **do** after your talk?\n\n### A simple structure\n1. **Opening:** a short story, question or problem that leads to your message.\n2. **Message:** say it clearly and early.\n3. **Support:** two or three points, each with an example or simple hypothetical numbers.\n4. **Close:** repeat the message and say what you want people to do next.\n\n### Cut what does not serve the message\nInteresting facts that do not support your main point can confuse people. Keep them for another day. AI tools can help you test your message: paste your outline and ask, \"What would a listener think the main point is?\"",
+        "key_points": [
+          "Decide the one sentence you want people to remember.",
+          "Shape the message around what your audience cares about.",
+          "Use opening, message, two or three supports, and a clear close.",
+          "Cut anything that does not support the main message."
+        ],
+        "try_it": "Choose a five-minute talk you might give at work, school, church, a chama or to a client. Write your one-sentence message. Under it, list two or three supporting points with an example for each, and one clear action you want the audience to take. Read the whole outline aloud and time it.",
+        "quiz": {
+          "q": "You have prepared ten interesting points for a five-minute talk. What should you do first?",
+          "options": [
+            "Speak faster so you can fit all ten in",
+            "Put all ten points on one slide so people can read them",
+            "Decide your single main message and keep only the points that support it"
+          ],
+          "answer": 2,
+          "why": "A short talk works best with one clear message. Choosing it first tells you which points to keep and which to cut."
+        }
+      },
+      {
+        "title": "Slides that support you",
+        "minutes": 10,
+        "body": "Slides should support you, not replace you. If the audience can read everything on the slides, they stop listening. Good slides are simple and easy to read from the back of a room or on a phone screen.\n\n### Simple rules\n- **One idea per slide.** If you need to explain two ideas, use two slides.\n- **Headline that says the point.** Instead of \"Sales\", write \"Weekend sales are our strongest\".\n- **Few words.** Short phrases, not full paragraphs. Your speech carries the detail.\n- **Large text.** If you have to shrink the font to fit, you have too much on the slide.\n- **One clear visual:** a photo, a simple chart or an icon.\n\n### Charts that make sense\nShow only the numbers that matter. Say you want to show that sales rose after you started WhatsApp Business. A simple bar chart with two bars, before and after, is clearer than a full table. Highlight the key bar in a strong colour and keep the rest grey.\n\n### Tools\nGoogle Slides, PowerPoint and Canva all work well. Canva has many templates; pick a clean one and stick to two fonts and a few colours. AI features in these tools can suggest layouts or turn your outline into a first draft, but you should edit the result so every slide supports your one message.\n\n### Practise with your slides\nRun through the talk with your slides at least twice, so you talk naturally instead of reading. Have a backup: a PDF copy on your phone and a flash disk or cloud link, in case the projector or laptop fails.",
+        "key_points": [
+          "One idea per slide, with a headline that states the point.",
+          "Few words and large text; you provide the detail.",
+          "Simple charts with the key number highlighted.",
+          "Practise with the slides and keep a backup copy."
+        ],
+        "try_it": "Using your one-message outline, build five to seven slides in Google Slides, PowerPoint or Canva. Give each slide a headline that states its point, and use no more than about 15 words per slide. Then open the slides on your phone to check the text is readable on a small screen.",
+        "quiz": {
+          "q": "Which slide headline best supports a talk?",
+          "options": [
+            "Customers want faster delivery more than lower prices",
+            "Customer feedback",
+            "Slide 4: Results and other information"
+          ],
+          "answer": 0,
+          "why": "A headline that states the point tells the audience what to take away, even if they only glance at the slide."
+        }
+      },
+      {
+        "title": "Voice, pace and nerves",
+        "minutes": 10,
+        "body": "Almost everyone feels nervous before speaking in front of others, even experienced speakers. Nerves are your body getting ready to perform. The goal is not to remove them completely, but to manage them so they do not take over.\n\n### Before you speak\n- **Prepare well.** Knowing your one message and practising out loud is the biggest confidence builder.\n- **Practise like the real thing.** Stand up, use your slides, and time yourself. Record a run-through on your phone and watch it back.\n- **Breathe slowly.** Try breathing in for a count of four, holding briefly, and breathing out for a count of six. Repeat a few times.\n- **Arrive early** to check the room, the projector or the video call link, so there are fewer surprises.\n\n### Voice and pace\n- **Slow down.** Nervous speakers tend to rush. Aim to speak a little slower than feels natural.\n- **Pause.** A short pause after an important point gives people time to think. Silence feels longer to you than to the audience.\n- **Project.** Speak so the person at the back can hear you. On video calls, use earphones with a microphone and stay close to it.\n- **Vary your tone.** A flat voice is hard to follow. Let your voice show when something matters.\n\n### Body language\nStand steady, with your feet apart. Look at different people around the room for a moment each. On video, look at the camera.\n\n### If you lose your place\nPause, look at your slide or notes, take a breath and continue. The audience usually notices far less than you think.",
+        "key_points": [
+          "Nerves are normal; preparation and practice reduce them.",
+          "Use slow breathing before you start.",
+          "Speak slower, pause after key points and project your voice.",
+          "If you lose your place, pause, check your notes and continue."
+        ],
+        "try_it": "Record yourself on your phone giving the first two minutes of your talk. Watch it back and note your pace, pauses, filler words such as \"eh\" or \"like\", and eye contact. Then record it again, deliberately speaking slower and adding at least two pauses. Compare the two recordings.",
+        "quiz": {
+          "q": "You notice you are speaking very fast during your talk. What is the most helpful thing to do?",
+          "options": [
+            "Stop and apologise to the audience for being nervous",
+            "Take a breath, pause briefly and continue at a slower pace",
+            "Skip the remaining slides to finish quickly"
+          ],
+          "answer": 1,
+          "why": "A short pause and a breath reset your pace naturally. The audience usually sees a confident pause, not a problem."
+        }
+      },
+      {
+        "title": "Questions and answers",
+        "minutes": 10,
+        "body": "The question-and-answer session, or Q&A, is often where people decide whether they trust you. It can feel scary because you cannot fully control it, but you can prepare for it.\n\n### Prepare likely questions\nBefore your talk, list the questions people are most likely to ask:\n- What will it cost, in time or money?\n- What are the risks?\n- How will it work in practice?\n- Why now?\n\nWrite short answers. You can also paste your outline into ChatGPT, Claude or Gemini and ask, \"What tough questions might a sceptical audience ask about this?\" Then prepare honest answers.\n\n### Answering well\n1. **Listen to the whole question.** Do not interrupt.\n2. **Repeat or rephrase it** briefly, especially in a large room or on a call, so everyone hears it and you confirm you understood.\n3. **Answer briefly,** then link back to your main message if it fits.\n4. **Check:** \"Does that answer your question?\"\n\n### When you do not know\nIt is fine to say, \"That is a good question. I do not have the answer right now. Let me check and get back to you by Friday.\" Then do follow up. Making up an answer damages trust far more than admitting you need to check.\n\n### Difficult moments\nIf someone is hostile or goes off topic, stay calm and polite. Acknowledge their point, give a short answer, and offer to continue the discussion after the session. Watch the time and close the Q&A clearly, ending by repeating your one message and next step.",
+        "key_points": [
+          "List likely questions in advance and prepare short answers.",
+          "Listen fully, repeat the question, answer briefly, then check.",
+          "If you do not know, say so and follow up as promised.",
+          "Stay calm with hostile questions and end on your main message."
+        ],
+        "try_it": "For your five-minute talk, write down five questions the audience might ask, including at least two difficult ones. Ask an AI tool to suggest three more tough questions. Write a short answer to each, and practise answering two of them out loud while recording yourself on your phone.",
+        "quiz": {
+          "q": "Someone asks a question you cannot answer during your Q&A. What is the best response?",
+          "options": [
+            "Say you do not know right now, and promise to check and follow up by a specific time",
+            "Give your best guess confidently so you do not look unprepared",
+            "Move quickly to the next question and hope nobody notices"
+          ],
+          "answer": 0,
+          "why": "Being honest and following up keeps your credibility. A confident wrong answer can damage trust in everything else you said."
+        }
+      }
+    ]
+  }
+}

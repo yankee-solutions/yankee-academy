@@ -1,0 +1,560 @@
+{
+  "books": {
+    "summary": "Record a month of income and expenses, match it to your bank and M-Pesa statements, and close the month with confidence.",
+    "lessons": [
+      {
+        "title": "Income, expenses and receipts",
+        "minutes": 10,
+        "body": "Bookkeeping simply means writing down every shilling that comes into your business and every shilling that goes out, in a way you can check later. It is not about being good at maths. It is about being consistent.\n\n**Income** is money you earn from selling goods or services. **Expenses** are the costs of running the business: stock, rent, airtime, transport, wages. A **receipt** is the proof that a payment happened, whether it is a paper slip, an M-Pesa confirmation SMS or an emailed invoice.\n\nSay Wanjiru's Salon takes payments by cash and M-Pesa, and buys hair products from a supplier in town. If she only remembers the big numbers, she will never know whether the salon actually made money this month.\n\n### A simple daily habit\n\n- Keep one place for receipts: an envelope, a folder, or a WhatsApp chat with yourself where you forward M-Pesa messages and photos of paper slips.\n- Record each sale and each expense the same day, with the date, amount, what it was for and how it was paid.\n- Keep business and personal money apart. Mixing them is the most common reason small-business books do not make sense.\n\nA plain Google Sheets or Excel file with columns for date, description, category, money in and money out is enough to start. You can move to accounting software later. The point is that every entry is backed by a receipt you can find again.",
+        "key_points": [
+          "Bookkeeping is recording every shilling in and out, consistently.",
+          "Every entry should have a receipt you can find again.",
+          "Record transactions the same day, not at month end.",
+          "Keep business and personal money separate."
+        ],
+        "try_it": "Open Google Sheets or Excel and create a sheet with columns: Date, Description, Category, Money In, Money Out, Paid By, Receipt Ref. Enter every business transaction from the last three days, using your M-Pesa messages and any paper slips. Note any entry you cannot find a receipt for.",
+        "quiz": {
+          "q": "Why does mixing personal and business money cause problems in your books?",
+          "options": [
+            "It makes it hard to tell what the business really earned and spent",
+            "It is the only thing that makes bookkeeping software stop working",
+            "It means you have to record transactions in two currencies"
+          ],
+          "answer": 0,
+          "why": "When personal spending sits in the same records, you cannot see the business's true income and costs. Separation keeps the picture clear."
+        }
+      },
+      {
+        "title": "Cash book and bank reconciliation",
+        "minutes": 10,
+        "body": "A **cash book** is a running list of all money going in and out, with a balance after each entry. Think of it as your own version of a bank statement, kept by you. Many small businesses keep one for physical cash and one for each account, such as the bank and the M-Pesa till.\n\n**Bank reconciliation** means comparing your cash book with the official statement and explaining every difference. If your records say you should have KES 48,000 in the bank but the statement shows KES 45,500, something is missing or wrong. Reconciliation is how you find it.\n\n### Common reasons the numbers differ\n\n- Bank charges or M-Pesa transaction costs you forgot to record.\n- A cheque or transfer you recorded that has not cleared yet.\n- A customer paid directly into the account and you never noted it.\n- A typing mistake, like 5,400 entered as 4,500.\n\nHere is the routine. Get the statement for the period. Tick off each line that matches an entry in your cash book. Anything left unticked on either side needs a reason. Fix genuine mistakes, add missing items, and note timing differences that will clear next month.\n\nBaraka Hardware does this every Friday. It takes about twenty minutes, and small problems never get the chance to grow into a month of confusion. Doing it weekly is easier than doing it once a quarter, because the details are still fresh in your mind.",
+        "key_points": [
+          "A cash book is your own running record of money in and out, with a balance.",
+          "Reconciliation means explaining every difference between your records and the statement.",
+          "Charges, timing and typing errors cause most differences.",
+          "Reconciling weekly is easier than reconciling quarterly."
+        ],
+        "try_it": "Download last week's bank or M-Pesa statement. Put it next to your own records and tick off each matching line on both. List every unticked item and write one sentence explaining it: a charge, a timing difference, a missing entry or a mistake. Correct your records where needed.",
+        "quiz": {
+          "q": "Your cash book shows more money than the bank statement. Which is the most sensible first step?",
+          "options": [
+            "Change your cash book balance to match the bank",
+            "Tick off matching lines and look for charges or entries you missed",
+            "Wait until the end of the year when the accountant checks"
+          ],
+          "answer": 1,
+          "why": "Reconciliation is about finding the reason for each difference. Forcing the balance to match hides the problem instead of fixing it."
+        }
+      },
+      {
+        "title": "Choosing accounting software",
+        "minutes": 10,
+        "body": "Once a spreadsheet starts to feel crowded, accounting software can save time. It can produce invoices, track who owes you money, connect to bank feeds in some cases, and create reports such as a profit and loss statement (a summary of income minus expenses over a period).\n\nThere are many options, from cloud tools you pay for monthly to free or local products. Rather than chasing the most popular name, decide what you actually need.\n\n### Questions to ask before you choose\n\n- **Does it handle how you get paid?** If most sales come through M-Pesa, check how easily you can import or record those transactions.\n- **Can you use it on your phone?** If you are in the shop all day, a good mobile app matters.\n- **Does it support the invoicing your business needs?** If you deal with tax-registered customers, ask how it fits with electronic invoicing requirements, and confirm with your accountant.\n- **Who else needs access?** An accountant or a business partner may need their own login.\n- **What does it really cost?** Check the current price on the provider's own site, including any add-ons.\n- **Can you export your data?** You should be able to leave without losing your records.\n\nMost tools offer a free trial. Use it with one real week of your own transactions, not sample data. If entering a week feels painful, it will not get easier in month six. A simple tool you actually use is better than a powerful one you avoid.",
+        "key_points": [
+          "Software helps once a spreadsheet gets crowded, but is not required to start.",
+          "Choose based on how you get paid, where you work and who needs access.",
+          "Always check you can export your data.",
+          "Test with a real week of your own transactions."
+        ],
+        "try_it": "Pick two accounting tools you have heard of. On each provider's site, check: M-Pesa or bank import, a mobile app, invoicing, user access and data export. Write the answers in a short table in your notes. If a free trial exists, enter three real transactions and note how long it took.",
+        "quiz": {
+          "q": "What is the best way to test accounting software before committing?",
+          "options": [
+            "Read reviews and pick the one with the most features",
+            "Choose the most expensive one because it will be the best",
+            "Enter a real week of your own transactions during a free trial"
+          ],
+          "answer": 2,
+          "why": "Using your own real transactions shows whether the tool fits how your business actually works, which features and reviews cannot tell you."
+        }
+      },
+      {
+        "title": "A monthly close in an hour",
+        "minutes": 10,
+        "body": "A **monthly close** is a short routine at the end of each month where you check your books are complete and correct, then lock them so you can trust the numbers. Big companies take days. A small business can do it in about an hour if the daily habits are in place.\n\nBlock one hour in your calendar for the first working day of each month. Then follow the same checklist every time.\n\n### The one-hour checklist\n\n1. **Collect** all receipts and statements for the month: bank, M-Pesa, cash.\n2. **Record** anything still missing from your cash book.\n3. **Reconcile** each account so your balance matches the statement, with every difference explained.\n4. **Review** who owes you money and whom you owe. Chase anything overdue.\n5. **Summarise** total income, total expenses and the difference. Compare with last month.\n6. **Back up** your file and note anything unusual for next month.\n\nSay Njeri's Tailoring sees expenses jump compared with last month. The close is when she notices that fabric costs rose, rather than discovering it months later.\n\nYou can use an AI assistant like ChatGPT, Claude or Gemini to help: paste a summary of the month's totals (without customer names or private details) and ask it to point out unusual changes or questions to look into. Treat its answer as prompts for your own checking, not as final figures.\n\nThe value of the close is not the hour itself. It is starting every month with numbers you trust.",
+        "key_points": [
+          "A monthly close confirms your books are complete and correct.",
+          "Use the same checklist every month: collect, record, reconcile, review, summarise, back up.",
+          "Comparing with last month helps you spot changes early.",
+          "AI can suggest questions, but you check the figures."
+        ],
+        "try_it": "Create a recurring calendar event called Monthly Close for the first working day of next month. Paste the six-step checklist into the event notes. Then do a practice run on last month: collect statements, reconcile one account and write down your total income, total expenses and one thing that surprised you.",
+        "quiz": {
+          "q": "What is the main purpose of a monthly close?",
+          "options": [
+            "To start each month with books you have checked and can trust",
+            "To prepare the exact figures you must file with the tax authority",
+            "To replace the need for daily record keeping"
+          ],
+          "answer": 0,
+          "why": "The close confirms the month's records are complete and reconciled. It builds on daily habits rather than replacing them, and filing decisions belong with your accountant."
+        }
+      }
+    ]
+  },
+  "mpesa": {
+    "summary": "Choose the right M-Pesa business option, reconcile your statements, handle reversals safely and feed M-Pesa data into your books.",
+    "lessons": [
+      {
+        "title": "Till, paybill or Pochi la Biashara",
+        "minutes": 10,
+        "body": "M-Pesa gives businesses several ways to receive money. Picking the right one makes your records cleaner and your customers' lives easier.\n\n**Buy Goods Till.** The customer pays to a till number, usually face to face in a shop, salon or kiosk. It suits a duka or a market stall where people pay at the counter.\n\n**Paybill.** The customer enters a business number and an account number. That account number is useful: it can be an invoice number, a house number or a student ID, so you know exactly who paid for what. It suits rent, school fees, service subscriptions and businesses that invoice.\n\n**Pochi la Biashara.** This lets a sole trader receive business payments on their personal line while keeping them separate from personal money. It can suit a fundi, a mama mboga or someone selling on WhatsApp who is just starting out.\n\n### How to decide\n\n- Do customers mostly pay in person? A till is usually simplest.\n- Do you need to match each payment to an invoice or customer account? A paybill helps.\n- Are you a one-person business just starting out? Pochi la Biashara may be enough for now.\n\nEach option has its own requirements, charges and settlement rules, and these change over time. Check the current details on the official M-Pesa business channels before you sign up. Whatever you choose, the golden rule from bookkeeping still applies: keep business payments away from your personal money.",
+        "key_points": [
+          "Till suits in-person payments at a counter.",
+          "Paybill account numbers help you match payments to customers or invoices.",
+          "Pochi la Biashara can suit sole traders who are starting out.",
+          "Check current requirements and charges on official channels."
+        ],
+        "try_it": "List how your customers paid you over the last two weeks: in person, after an invoice, or remotely on WhatsApp. Count roughly how many of each. Based on your list, write two sentences on which M-Pesa option fits best and why. Then check the current sign-up requirements for that option.",
+        "quiz": {
+          "q": "A small school wants to know exactly which parent paid for which pupil. Which option helps most?",
+          "options": [
+            "A Buy Goods Till, because it is the fastest at the counter",
+            "Pochi la Biashara, because it uses the owner's personal line",
+            "A Paybill, because parents can enter the pupil's ID as the account number"
+          ],
+          "answer": 2,
+          "why": "A paybill's account number field lets each payment carry a reference, such as a pupil ID, which makes matching payments much easier."
+        }
+      },
+      {
+        "title": "Statements and reconciliation",
+        "minutes": 10,
+        "body": "Every M-Pesa business account produces a **statement**: a full list of payments in, payments out, charges and the balance. You can usually download it as a PDF or a spreadsheet file from the business portal or app. The exact steps depend on your account type, so check the official guidance for yours.\n\n**Reconciliation** here means checking that what you think you were paid matches what the statement shows, and that each payment is linked to the right sale.\n\n### A simple weekly routine\n\n1. Download the statement for the week.\n2. Open it in Google Sheets or Excel.\n3. Next to each incoming payment, note what it was for: which order, invoice or customer.\n4. Check that every sale you recorded has a matching payment.\n5. Flag anything odd: a payment you cannot explain, a sale with no payment, or a charge you did not expect.\n\nSay Achieng's Bakery recorded 30 orders this week but the statement shows 28 payments. Two customers either paid in cash, paid to a different number, or have not paid. Reconciliation is how she finds out before she forgets who ordered what.\n\nStatements can be long. An AI tool like ChatGPT, Claude or Copilot can help you sort and total a spreadsheet, or suggest formulas. Remove phone numbers and names before pasting anything, to protect your customers' privacy.\n\nDo this weekly. M-Pesa moves fast, and a week of payments is much easier to match than a month.",
+        "key_points": [
+          "Download your M-Pesa statement regularly as a spreadsheet or PDF.",
+          "Link each incoming payment to a specific sale or invoice.",
+          "Investigate payments without sales and sales without payments.",
+          "Remove customer details before using AI tools on statements."
+        ],
+        "try_it": "Download your last seven days of M-Pesa business statements. Open them in Google Sheets or Excel. Add a column called What For and fill it in for every incoming payment. Highlight any payment you cannot explain and any recorded sale with no matching payment. Follow up on one of them today.",
+        "quiz": {
+          "q": "You recorded 30 sales this week but your M-Pesa statement shows 28 payments. What does that tell you?",
+          "options": [
+            "M-Pesa definitely made an error",
+            "Two sales need checking: cash, another number, or still unpaid",
+            "Your sales records are always less reliable than the statement"
+          ],
+          "answer": 1,
+          "why": "A gap means something needs explaining. The cause could be on either side, so check each unmatched sale before drawing conclusions."
+        }
+      },
+      {
+        "title": "Refunds, reversals and fraud signs",
+        "minutes": 10,
+        "body": "Money sent by mistake, customers who want refunds, and people trying to trick you are all part of running a business on M-Pesa. Knowing the safe way to handle each one protects your cash.\n\n**Refunds** happen when a customer returns goods or cancels a service. Record every refund in your books as money out, with a note of the original sale. Pay it back from the business account, not your personal line.\n\n**Reversals** are for genuine mistakes, like paying the wrong number. The official process is to request a reversal through M-Pesa's own channels. Never agree to \"reverse\" money yourself because someone calls and asks you to.\n\n### Common fraud signs to watch for\n\n- A message that looks like an M-Pesa confirmation but did not come from the official sender. Always check your actual balance or statement before releasing goods.\n- A caller claiming they sent money by mistake and asking you to send it back to a different number.\n- Someone pressuring you to act fast, or claiming to be from customer care and asking for your PIN. Genuine staff will never ask for your PIN.\n- Overpayments followed by a request to refund the difference.\n\n### Good defensive habits\n\n- Confirm payment in your app or statement, never from an SMS alone.\n- Train staff to check before handing over goods.\n- Keep your PIN private and change it if you suspect anyone knows it.\n- Report suspected fraud through official channels.\n\nCalm checking beats quick reactions every time.",
+        "key_points": [
+          "Record every refund as money out, linked to the original sale.",
+          "Use official channels for reversals; never send money back on a caller's request.",
+          "Confirm payments in your app or statement, not from an SMS.",
+          "Nobody genuine will ask for your PIN."
+        ],
+        "try_it": "Write a short payment-check rule for your business, for example: confirm every payment in the app before releasing goods. Add three fraud warning signs from this lesson. Share it with anyone who handles payments for you, on WhatsApp or printed by the till, and ask them to read it back to you.",
+        "quiz": {
+          "q": "A customer shows you an SMS confirming payment, but your balance has not changed. What should you do?",
+          "options": [
+            "Release the goods since the SMS has the right amount",
+            "Hold the goods and check your statement or app first",
+            "Ask the customer to forward the SMS to you as proof"
+          ],
+          "answer": 1,
+          "why": "Fake confirmation messages are a common trick. Only your own app or statement confirms that the money actually arrived."
+        }
+      },
+      {
+        "title": "Linking M-Pesa to your books",
+        "minutes": 10,
+        "body": "For many Kenyan small businesses, M-Pesa is effectively the main bank account. If those transactions never reach your books, your books are incomplete.\n\nThere are three common ways to connect the two, from simple to more automated.\n\n**1. Manual entry.** Each day, copy M-Pesa payments into your cash book or spreadsheet. Slow, but fine for a handful of transactions.\n\n**2. Statement import.** Download the statement as a spreadsheet each week and paste it into a dedicated tab in Google Sheets or Excel. Add columns for category (sales, stock, transport, charges) and a reference to the matching invoice. Then summarise the tab into your main records. Some accounting software can import a statement file directly.\n\n**3. Integrations.** Some accounting and point-of-sale tools offer M-Pesa connections, and automation tools like Zapier or Make can move data between apps. These save time but need careful setup and testing. Check what your software supports and what it costs before relying on it.\n\n### Rules that keep it clean\n\n- Record M-Pesa **charges** as a separate expense, not hidden inside sales.\n- Treat transfers between M-Pesa and your bank as moves, not as income or expenses.\n- Keep the transaction code in your records so any entry can be traced back.\n\nSay Kamau's Auto Spares imports his statement every Monday. Within a few weeks he can see his real sales, his charges, and exactly where every shilling came from.",
+        "key_points": [
+          "M-Pesa transactions must reach your books or your records are incomplete.",
+          "Start with manual entry or weekly statement import before automating.",
+          "Record charges separately and treat transfers as moves, not income.",
+          "Keep transaction codes so every entry can be traced."
+        ],
+        "try_it": "Create a tab called M-Pesa in your bookkeeping spreadsheet. Paste in last week's statement. Add Category and Invoice Ref columns and fill them in. Total the charges separately. Mark any transfers to or from your bank as Transfer, so they are not counted as sales or expenses.",
+        "quiz": {
+          "q": "You move KES 20,000 from your M-Pesa till to your business bank account. How should it appear in your books?",
+          "options": [
+            "As a transfer between your own accounts, not income or expense",
+            "As KES 20,000 of new income in the bank account",
+            "As a KES 20,000 expense from the M-Pesa account"
+          ],
+          "answer": 0,
+          "why": "Moving money between your own accounts does not change what the business earned or spent. Recording it as income or expense would distort your figures."
+        }
+      }
+    ]
+  },
+  "etims": {
+    "summary": "Explain what eTIMS is, issue and check electronic invoices with good habits, and build a simple invoice checklist for your team.",
+    "lessons": [
+      {
+        "title": "What eTIMS is and who it touches",
+        "minutes": 10,
+        "body": "**eTIMS** stands for electronic Tax Invoice Management System. It is the Kenya Revenue Authority's (KRA) system for issuing and recording invoices electronically, so that sales and purchases can be checked against what businesses report.\n\nIn plain terms: instead of a handwritten or ordinary printed invoice, a business generates an invoice through an approved eTIMS method, and that invoice is transmitted to KRA. The invoice carries details that let it be verified.\n\n### Who it touches\n\nIt is not only about the seller. eTIMS can affect:\n\n- **Businesses that sell** goods or services and need to issue compliant invoices.\n- **Businesses that buy**, because whether an expense is supported by a valid electronic invoice can matter for how it is treated in tax records.\n- **Employees who spend** on behalf of an employer, such as staff buying supplies or travelling for work, who may need to collect proper invoices.\n- **Accountants and bookkeepers**, who match invoices to records.\n\nThere are different ways to use eTIMS, from online portals and mobile options to integrations with larger business systems. Which one suits a business depends on its size and setup.\n\nThe rules about who must register, which transactions are covered and what happens if invoices are missing are set by KRA and can change. This lesson explains the concept only.\n\n**Always confirm how eTIMS applies to your business with current KRA guidance or a qualified accountant.**",
+        "key_points": [
+          "eTIMS is KRA's system for issuing and recording invoices electronically.",
+          "It affects sellers, buyers, staff who spend for work and bookkeepers.",
+          "There are several ways to access it, suited to different business sizes.",
+          "Confirm how it applies to you with KRA guidance or an accountant."
+        ],
+        "try_it": "Write down every role in your business that touches invoices: who sells, who buys, who travels or spends on behalf of the business, and who does the books. Next to each, note one question about eTIMS you are unsure of. Take this list to your accountant or check it against KRA's official guidance.",
+        "quiz": {
+          "q": "Why might a business that only buys supplies still care about eTIMS?",
+          "options": [
+            "It does not need to; eTIMS only affects sellers",
+            "Because buyers must issue invoices to their suppliers",
+            "Because valid electronic invoices can matter for how its expenses are treated"
+          ],
+          "answer": 2,
+          "why": "eTIMS is not only for sellers. Whether purchases are backed by valid electronic invoices can affect the buyer's records, so buyers should understand it too."
+        }
+      },
+      {
+        "title": "Issuing and checking electronic invoices",
+        "minutes": 10,
+        "body": "Whether you issue invoices or receive them, a few good habits keep your records reliable. This lesson covers general practice only, not exact filing rules.\n\n### When you issue an invoice\n\n- **Get customer details right.** Many errors come from a misspelt name or a wrong PIN (Personal Identification Number, the tax number KRA assigns). Ask business customers to send their details in writing, for example on WhatsApp, rather than reading them aloud.\n- **Describe items clearly.** \"Supplies\" tells nobody anything. \"20 bags cement, 50kg\" does.\n- **Issue at the time of sale**, not days later from memory.\n- **Keep a copy** linked to the sale in your books.\n\n### When you receive an invoice\n\n- Check that your business name and PIN are correct.\n- Check that the items and amounts match what you ordered and paid.\n- Use the verification options KRA provides to confirm an invoice is genuine where you are unsure.\n- Store it where your bookkeeper can find it: a shared folder in Google Drive works well, with a clear file name like date, supplier and amount.\n\n### Fixing mistakes\n\nMistakes happen. Do not simply edit or tear up a wrong invoice. The correct way to cancel or correct an electronic invoice depends on the system, so learn the proper process from KRA guidance or your accountant.\n\nSay Otieno Builders checks every supplier invoice on the day it arrives. Errors get fixed while the supplier still remembers the sale.\n\n**Confirm specific requirements with KRA guidance or a qualified accountant.**",
+        "key_points": [
+          "Collect customer details in writing to avoid PIN and name errors.",
+          "Describe items clearly and issue invoices at the time of sale.",
+          "Check every invoice you receive for your correct details and amounts.",
+          "Use the proper correction process for mistakes; ask your accountant."
+        ],
+        "try_it": "Gather five invoices your business issued or received in the last month. Check each one: correct business name, correct PIN, clear item descriptions, amounts that match payment records. Note any problem. Create a Google Drive folder with one sub-folder per month and save the invoices there with a consistent file name.",
+        "quiz": {
+          "q": "You notice an electronic invoice you issued has the wrong amount. What is the right approach?",
+          "options": [
+            "Use the proper cancellation or correction process and ask your accountant if unsure",
+            "Delete your copy and issue a new invoice with the right amount",
+            "Leave it, since the customer paid the right amount anyway"
+          ],
+          "answer": 0,
+          "why": "Electronic invoices are recorded in the system, so they need to be corrected through the proper process. Simply deleting or ignoring them leaves the records wrong."
+        }
+      },
+      {
+        "title": "Getting supplier invoices on the road",
+        "minutes": 10,
+        "body": "Some of the hardest invoices to collect are the ones staff need while travelling or buying small items: fuel, a hotel night in Nakuru, a meal with a client, printing at a cyber cafe in Kisumu. If the right invoice is not collected at the time, it is often impossible to get later.\n\nThe fix is a simple, shared routine.\n\n### Before the trip\n\n- Give staff a short checklist: what to ask for, which business name and PIN to give, and what a valid invoice should show.\n- Save the business name and PIN as a phone contact or note so nobody has to remember them.\n- Where possible, use suppliers you already know can issue proper invoices.\n\n### During the trip\n\n- Ask for the invoice **before** paying, not after. Something like: \"Please issue the invoice to Baraka Hardware, here is our PIN.\"\n- Check the details on the spot.\n- Take a clear photo of every invoice and receipt straight away.\n\n### After the trip\n\n- Send photos to a dedicated WhatsApp group or shared Google Drive folder on the same day.\n- Submit an expense list with each line matched to an invoice.\n- Flag any purchase where no proper invoice was available, with a short reason.\n\nThis routine helps the bookkeeper, protects the employee when they claim money back, and keeps records complete.\n\nHow a missing invoice affects tax treatment is a question for your accountant. **Confirm the rules for your business with KRA guidance or a qualified accountant.**",
+        "key_points": [
+          "Invoices missed on the road are hard to collect later.",
+          "Give staff a checklist and the business PIN before they travel.",
+          "Ask for the invoice before paying and check details on the spot.",
+          "Photograph and submit invoices the same day."
+        ],
+        "try_it": "Write a one-page travel and purchases checklist for your team: business name, PIN, what to ask suppliers, what to check on the invoice and where to send photos. Save it as a Google Doc or a pinned WhatsApp message. Ask one colleague to read it and tell you what is unclear, then fix it.",
+        "quiz": {
+          "q": "When is the best time for a travelling employee to ask a supplier for a proper invoice?",
+          "options": [
+            "After returning to the office, by calling the supplier",
+            "Before paying, while still at the supplier",
+            "At month end, when the bookkeeper asks for it"
+          ],
+          "answer": 1,
+          "why": "Asking before paying gives the supplier the details they need and lets the employee check the invoice on the spot. Later requests often fail."
+        }
+      },
+      {
+        "title": "When to ask your tax adviser",
+        "minutes": 10,
+        "body": "Good habits handle most day-to-day invoicing. But some situations need a qualified accountant or tax adviser, and knowing when to ask is a skill in itself.\n\nA **tax adviser** is a qualified professional who understands current tax law and how it applies to your specific situation. Social media posts, friends and AI chatbots can help you understand ideas, but they cannot take responsibility for your filings.\n\n### Situations to raise with an adviser\n\n- You are not sure whether your business needs to register for or use eTIMS, or which method suits you.\n- You start selling a new type of product or service.\n- You have large or unusual purchases, imports or exports.\n- A supplier cannot or will not issue a proper invoice for something significant.\n- You find mistakes in past invoices or records.\n- You receive any letter, notice or message from KRA you do not fully understand.\n- Your business grows, adds branches or takes on staff who spend on its behalf.\n\n### Make the meeting count\n\nAdvisers are more useful, and the meeting shorter, when you come prepared:\n\n- A one-page summary of what your business does and how it gets paid.\n- Your questions written down in advance.\n- Relevant invoices, statements and records organised by month.\n\nYou can use ChatGPT, Claude or Gemini to help turn rough notes into clear questions. Do not paste PINs, customer names or financial details into them.\n\n**This course does not replace professional advice. Confirm your obligations with KRA guidance or a qualified accountant.**",
+        "key_points": [
+          "Some situations need a qualified adviser, not general guidance.",
+          "New products, big purchases, missing invoices and KRA notices are triggers to ask.",
+          "Prepare a summary, written questions and organised records.",
+          "AI can help phrase questions, but keep sensitive details out."
+        ],
+        "try_it": "Write down three questions about invoicing or eTIMS that you cannot confidently answer for your business. Next to each, list the documents an adviser would need to see. Use an AI assistant to help make the questions clearer, leaving out any names or PINs. Save the list for your next adviser conversation.",
+        "quiz": {
+          "q": "Your business receives a KRA notice you do not fully understand. What is the sensible step?",
+          "options": [
+            "Ask an AI chatbot what to pay and follow its answer",
+            "Ignore it until the next annual filing",
+            "Gather your records and take it to a qualified accountant or tax adviser"
+          ],
+          "answer": 2,
+          "why": "Official notices need a qualified professional who can look at your actual records. Chatbots and guesswork cannot take responsibility for the outcome."
+        }
+      }
+    ]
+  },
+  "cash": {
+    "summary": "Build and maintain a 13-week cash-flow forecast, manage late payers and deposits, and test how your business would cope with a slow month or a big order.",
+    "lessons": [
+      {
+        "title": "Cash is not profit",
+        "minutes": 10,
+        "body": "A business can be profitable on paper and still run out of money. This catches many owners by surprise.\n\n**Profit** is what is left when you subtract costs from sales over a period. **Cash flow** is the actual movement of money in and out of your accounts, and when it happens. The difference is timing.\n\nSay Mwangi's Printing wins a job worth KES 100,000, with materials and labour costing KES 60,000. On paper that is KES 40,000 profit. But Mwangi must pay for paper and ink this week, while the client pays in 60 days. For two months, he is KES 60,000 out of pocket. If rent is due in the meantime, he has a problem, even though the job is profitable.\n\n### Where cash gets stuck\n\n- **Customers who pay later** (money owed to you is called receivables).\n- **Stock** sitting on shelves: you paid for it, but it has not sold.\n- **Big one-off payments** like equipment or annual licences.\n- **Loan repayments**, which use cash but are not an expense in the profit calculation.\n\n### Where cash can come from early\n\n- Deposits from customers.\n- Supplier terms that let you pay a little later.\n- Selling slow-moving stock.\n\nThe lesson is simple: watch your cash balance week by week, not only your monthly profit. A business closes when it cannot pay its bills, not when its spreadsheet says it is unprofitable.",
+        "key_points": [
+          "Profit is sales minus costs; cash flow is when money actually moves.",
+          "A profitable business can still run out of cash.",
+          "Late payers, stock and big one-off payments tie up cash.",
+          "Watch your cash balance weekly, not just monthly profit."
+        ],
+        "try_it": "Look at your last three months. List every customer who paid more than two weeks after you delivered, and every large payment you made before the related sale came in. For each, estimate how many days the cash was tied up. Note which one caused the most pressure on your balance.",
+        "quiz": {
+          "q": "Mwangi's job is profitable, but he struggles to pay rent. What is the most likely reason?",
+          "options": [
+            "He made a mistake calculating his profit",
+            "He paid his costs before the client paid him",
+            "Profitable jobs always cause rent problems"
+          ],
+          "answer": 1,
+          "why": "The job makes a profit, but the timing is wrong: cash went out for materials weeks before the client's payment came in."
+        }
+      },
+      {
+        "title": "Building a 13-week forecast",
+        "minutes": 10,
+        "body": "A **13-week cash-flow forecast** looks ahead about three months, one week at a time. It shows how much cash you expect to come in, go out, and what your balance will be at the end of each week. Thirteen weeks is long enough to see trouble coming, and short enough to estimate with reasonable confidence.\n\n### How to set it up\n\nOpen Google Sheets or Excel. Put the weeks across the top, Week 1 to Week 13. Then add rows:\n\n1. **Opening balance**: cash at the start of the week, across all accounts including M-Pesa.\n2. **Cash in**: customer payments, deposits, other income. Put each in the week you expect it to arrive, not the week you invoiced.\n3. **Cash out**: rent, salaries, stock, supplier payments, loan repayments, transport, airtime, chama contributions from the business if any.\n4. **Net movement**: cash in minus cash out.\n5. **Closing balance**: opening balance plus net movement. This becomes next week's opening balance.\n\n### Make it useful\n\n- Be honest, even pessimistic, about when customers really pay.\n- Add a **minimum balance** line, the lowest you are comfortable going. Highlight any week that drops below it.\n- Update it every week: replace the forecast with actual figures for the week just ended, and add a new Week 13.\n\nYou can ask an AI assistant like Claude, ChatGPT or Copilot to help write spreadsheet formulas. Check that each formula adds up correctly with a few manual sums.\n\nThe forecast's job is not to be perfect. It is to warn you early enough to act.",
+        "key_points": [
+          "A 13-week forecast shows weekly cash in, cash out and closing balance.",
+          "Record income in the week it will arrive, not the week you invoice.",
+          "Set a minimum balance and highlight weeks that fall below it.",
+          "Update it every week with actual figures."
+        ],
+        "try_it": "Create a sheet with Weeks 1 to 13 across the top and rows for opening balance, cash in, cash out, net movement and closing balance. Enter your real current balance and your best estimates for the next four weeks. Set a minimum balance and use conditional formatting to colour any week below it.",
+        "quiz": {
+          "q": "A customer will be invoiced in Week 2 but usually pays 30 days later. Where should that money go in your forecast?",
+          "options": [
+            "In the week you realistically expect the payment to arrive",
+            "In Week 2, when the invoice is sent",
+            "Leave it out completely until it is paid"
+          ],
+          "answer": 0,
+          "why": "A cash forecast tracks when money actually moves. Putting it in the invoice week would make your balance look healthier than it really is."
+        }
+      },
+      {
+        "title": "Late payers and deposits",
+        "minutes": 10,
+        "body": "Late payments are one of the biggest pressures on small-business cash. You cannot control every customer, but you can make paying on time the easy, expected thing.\n\n### Before the work starts\n\n- **Agree payment terms in writing.** A WhatsApp message counts. Say when payment is due, how to pay and what happens if it is late.\n- **Ask for a deposit.** A deposit is a part-payment upfront. For custom work such as tailoring, furniture, events or printing, a deposit covers your materials and shows the customer is serious. The percentage is your business decision.\n- **Check new customers.** For large orders from people you do not know, consider a bigger deposit or payment in stages.\n\n### When the invoice goes out\n\n- Send it promptly, with clear payment details: paybill and account number, or till.\n- Include the due date in the message itself, not only in an attachment.\n\n### When payment is late\n\n- Send a polite reminder on the due date or just after.\n- Follow up again a few days later, and then call.\n- Keep a simple list of who owes what and for how long. This is sometimes called an **aged receivables** list.\n- Pause new work for customers with long overdue balances.\n\nSay Halima's Catering asks for a deposit at booking and the balance before the event. She no longer waits weeks after the party to be paid.\n\nA polite, consistent system protects relationships far better than awkward chasing done in frustration.",
+        "key_points": [
+          "Agree payment terms in writing before work starts.",
+          "Deposits protect your cash on custom or large orders.",
+          "Send invoices promptly with the due date in the message.",
+          "Track who owes what and follow up consistently."
+        ],
+        "try_it": "List every customer who owes you money today, the amount and how many days it is overdue. Draft a short, polite WhatsApp reminder template with your payment details. Send it to the oldest overdue customer. Then write one sentence describing your deposit rule for future custom orders.",
+        "quiz": {
+          "q": "Why does a deposit help on custom orders?",
+          "options": [
+            "It guarantees the customer will be happy with the final product",
+            "It covers some of your upfront costs and shows the customer is committed",
+            "It means you no longer need written payment terms"
+          ],
+          "answer": 1,
+          "why": "A deposit brings cash in before you spend on materials, reducing the gap between paying costs and being paid. It does not replace clear terms."
+        }
+      },
+      {
+        "title": "Scenarios: a slow month, a big order",
+        "minutes": 10,
+        "body": "A forecast shows what you expect. A **scenario** asks, \"What if something different happens?\" Testing a few scenarios helps you prepare instead of panic.\n\nMake a copy of your 13-week forecast for each scenario, so your main forecast stays clean.\n\n### Scenario 1: a slow month\n\nSay sales drop sharply for four weeks: maybe a long rainy season, a school holiday or road works keep customers away. In your copy, reduce cash in for those weeks and see what happens to your closing balance.\n\nThen ask:\n- Which week falls below your minimum balance?\n- Which costs could be delayed or cut?\n- Could you collect overdue payments faster or sell slow stock?\n\n### Scenario 2: a big order\n\nGood news can cause cash trouble too. Say Baraka Hardware is offered an order three times its usual size. It must buy stock now, but the customer pays in 45 days. In the copy, add the extra stock costs up front and the payment later.\n\nThen ask:\n- Can you afford the gap?\n- Could you ask for a deposit or payment in stages?\n- Could the supplier give you better terms?\n\n### Turn it into a plan\n\nFor each scenario, write two or three actions you would take and the trigger for taking them, for example: \"If the balance is forecast to fall below our minimum within three weeks, pause non-urgent spending.\"\n\nAny funding option should be explored carefully with a qualified adviser. This lesson is about planning, not financial advice.",
+        "key_points": [
+          "Scenarios test what happens if things do not go as expected.",
+          "Use copies so your main forecast stays clean.",
+          "A big order can strain cash as much as a slow month.",
+          "Write actions and clear triggers for each scenario."
+        ],
+        "try_it": "Copy your 13-week forecast twice. In one copy, cut cash in by half for four weeks. In the other, add a large order with costs up front and payment six weeks later. Note the lowest balance in each. Write two actions and one trigger for each scenario.",
+        "quiz": {
+          "q": "Why might a very large order cause a cash problem?",
+          "options": [
+            "Large orders always lose money",
+            "Customers never pay for large orders",
+            "You may pay for stock long before the customer pays you"
+          ],
+          "answer": 2,
+          "why": "The timing gap between buying stock and receiving payment can drain cash, even when the order is profitable."
+        }
+      }
+    ]
+  },
+  "pricing": {
+    "summary": "Work out your real costs, set prices based on value, build simple packages and raise prices with care.",
+    "lessons": [
+      {
+        "title": "Costing your product or service",
+        "minutes": 10,
+        "body": "You cannot price well until you know what each sale really costs you. Many small businesses copy a competitor's price or guess, then wonder why they are busy but never have money.\n\n### Two types of cost\n\n**Direct costs** (also called variable costs) rise with each sale: ingredients, materials, packaging, delivery, M-Pesa charges.\n\n**Overheads** (also called fixed costs) stay roughly the same whatever you sell: rent, salaries, internet, software subscriptions, licences.\n\n### A worked example\n\nSay Akinyi's Juice Bar sells fresh juice. Per cup, fruit, cup, straw and lid cost KES 60. Her monthly overheads, including rent, a helper's wage and electricity, are KES 45,000. She sells about 40 cups a day, 25 days a month, which is 1,000 cups.\n\nOverhead per cup: 45,000 divided by 1,000 = KES 45.\nFull cost per cup: 60 + 45 = KES 105.\n\nIf she charges KES 100, she loses money on every cup, even though it feels like a fair price. These numbers are invented, but the method is the same for any business.\n\n### For services\n\nYour direct cost is mostly your time. Work out how many hours you can realistically bill each month (not all your working hours, since admin and travel take time), and divide your monthly costs plus what you need to live on by those hours.\n\nA spreadsheet in Google Sheets or Excel makes this easy to update when costs change.",
+        "key_points": [
+          "Direct costs rise with each sale; overheads stay roughly fixed.",
+          "Spread overheads across your expected sales to find full cost per unit.",
+          "For services, divide costs by realistic billable hours, not total hours.",
+          "Update your costing whenever costs change."
+        ],
+        "try_it": "Pick your best-selling product or service. In a spreadsheet, list every direct cost for one unit. List your monthly overheads and total them. Estimate units sold per month. Calculate overhead per unit and full cost per unit. Compare with your current price and note the gap.",
+        "quiz": {
+          "q": "Akinyi's full cost per cup is KES 105 and she charges KES 100. What is happening?",
+          "options": [
+            "She is losing money on each cup once overheads are included",
+            "She is making a small profit because ingredients cost only KES 60",
+            "She is breaking even, since prices and costs are close"
+          ],
+          "answer": 0,
+          "why": "Once a share of overheads is included, each cup costs more than its price, so every sale loses money even though ingredients alone look cheap."
+        }
+      },
+      {
+        "title": "Pricing on value",
+        "minutes": 10,
+        "body": "Cost tells you the lowest price you can survive on. **Value** tells you what a customer is willing to pay. Value-based pricing means setting your price according to the benefit the customer gets, not only according to your costs.\n\nThink about a plumber fixing a burst pipe at night. The parts might be cheap, but the value is a dry house and peace of mind. Or a web designer who builds a booking page that saves a clinic hours of phone calls every week. The customer is paying for the result.\n\n### How to find the value\n\nAsk customers and listen:\n- What problem were you trying to solve?\n- What would happen if it stayed unsolved?\n- What else did you consider, and why did you choose us?\n\nLook for **savings** (time, money, stress), **gains** (more sales, better image) and **risk reduction** (fewer mistakes, reliability).\n\n### Putting it into practice\n\n- Make sure your price is above your full cost first.\n- Describe your offer in terms of the result, not just the task. \"Get bookings on WhatsApp without answering every call\" says more than \"WhatsApp Business setup\".\n- Different customers value the same thing differently. A busy business owner may value speed more than a student does.\n\nYou can use ChatGPT, Claude or Gemini to help brainstorm how to describe your offer's value. Base the claims on what real customers have actually told you, not on what sounds impressive.\n\nValue pricing is not about charging as much as possible. It is about charging fairly for what you deliver.",
+        "key_points": [
+          "Cost sets your floor; value guides what customers will pay.",
+          "Customers pay for results: savings, gains and reduced risk.",
+          "Ask customers what problem you solved and what the alternative was.",
+          "Describe your offer by the result it delivers."
+        ],
+        "try_it": "Message three recent customers on WhatsApp and ask: what problem did we help you solve, and what would you have done otherwise? Write down their exact words. Use them to rewrite your main offer description in one sentence that focuses on the result. Check that your price is above your full cost.",
+        "quiz": {
+          "q": "What is the main idea behind value-based pricing?",
+          "options": [
+            "Always charge less than competitors to win customers",
+            "Set the price according to the benefit the customer receives",
+            "Add a fixed percentage on top of your costs"
+          ],
+          "answer": 1,
+          "why": "Value pricing starts from what the customer gains, while still making sure the price covers your full cost."
+        }
+      },
+      {
+        "title": "Packages and tiers",
+        "minutes": 10,
+        "body": "A **package** bundles products or services together at one price. **Tiers** are two or three packages at different levels, often called something like Basic, Standard and Premium. Offering tiers helps customers choose instead of only asking \"how much?\"\n\n### Why tiers help\n\n- Customers with smaller budgets still have an option.\n- Customers who want more can get it without a long negotiation.\n- Many people choose the middle option, so you can design it to be your best value.\n\n### How to design three tiers\n\nSay Imani Digital offers social media help to small shops.\n\n- **Starter:** set up a WhatsApp Business profile and catalogue, with a short training call.\n- **Growth:** Starter plus a Google Business Profile and a month of post designs made in Canva.\n- **Full support:** Growth plus weekly content and a monthly results review.\n\nEach tier should:\n- Have a clear, different outcome.\n- Cover its full cost plus a healthy margin. **Margin** is the share of the price left after costs.\n- Be easy to explain in one sentence.\n\n### A simple discount rule\n\nDiscounts without rules eat your margin. Decide in advance, for example: a set discount for paying the full amount upfront, or for a long commitment, and no discounts on the lowest tier. The size of any discount is your decision; check it against your costing first.\n\nWrite your tiers on a one-page price sheet you can share as a PDF or image on WhatsApp.",
+        "key_points": [
+          "Tiers give customers clear choices at different budgets.",
+          "Each tier needs a distinct outcome and a healthy margin.",
+          "Design the middle tier as your best value.",
+          "Set discount rules in advance to protect your margin."
+        ],
+        "try_it": "Draft three tiers for your main offer. For each, write the name, what is included, the outcome in one sentence, the price and the margin based on your costing. Write one discount rule. Put it all on a one-page price sheet in Canva or Google Docs and show it to a trusted customer for feedback.",
+        "quiz": {
+          "q": "Why should you decide your discount rules in advance?",
+          "options": [
+            "Because discounts are not allowed on packages",
+            "Because customers expect a discount on every tier",
+            "So discounts are given for clear reasons and do not quietly erase your margin"
+          ],
+          "answer": 2,
+          "why": "Pre-set rules stop you from making ad hoc discounts under pressure, which can wipe out the profit on a sale."
+        }
+      },
+      {
+        "title": "Raising prices without losing customers",
+        "minutes": 10,
+        "body": "Costs rise: rent, transport, materials, data bundles. If your prices never move, your margin shrinks every year. Raising prices feels risky, but doing it carefully protects both your business and your customer relationships.\n\n### Before you raise\n\n- **Check your numbers.** Redo your costing. How much has your full cost moved since you last set prices?\n- **Look at your value.** Have you improved quality, speed or service? Customers accept increases more easily when they see what they get.\n- **Decide the scope.** Will the increase apply to everyone, only new customers, or certain products?\n\n### How to communicate it\n\n- **Give notice.** Tell regular customers ahead of time, for example a few weeks before the change.\n- **Be honest and brief.** Explain that costs have gone up and that you want to keep the same quality. You do not need to apologise at length.\n- **Offer a choice.** A smaller package at a lower price, or a chance to prepay at the old price for a limited time, can help price-sensitive customers stay.\n\nHere is a sample WhatsApp message for Baraka Hardware: \"Dear customer, from 1st of next month some of our prices will change because supplier costs have risen. We will keep the same quality and fast delivery. Thank you for being with us.\"\n\n### After the change\n\nWatch your sales and customer messages for a few weeks. Some customers may leave. That is a real risk, and nobody can promise otherwise. The goal is a price that keeps your business healthy while treating customers with respect.",
+        "key_points": [
+          "Rising costs shrink margins if prices never change.",
+          "Recheck your costing and value before raising prices.",
+          "Give notice, be honest and offer a choice.",
+          "Watch the results after the change and adjust if needed."
+        ],
+        "try_it": "Redo the costing for your top product or service and compare it with the cost when you last set the price. If your margin has shrunk, draft a short, honest price-change message with a notice period and one option for price-sensitive customers. Ask a trusted customer or friend to read it before you send it.",
+        "quiz": {
+          "q": "What usually makes a price increase easier for regular customers to accept?",
+          "options": [
+            "Advance notice, an honest reason and a choice of options",
+            "Raising prices without telling anyone so they do not notice",
+            "Raising prices only for loyal customers who will not leave"
+          ],
+          "answer": 0,
+          "why": "Respectful notice, a clear reason and options help customers adjust. Hidden or unfair increases damage trust."
+        }
+      }
+    ]
+  },
+  "funding": {
+    "summary": "Choose the right type of funding for your situation, find open calls, write a scorable proposal and prepare a budget you can report against.",
+    "lessons": [
+      {
+        "title": "Loans, investors or grants: which fits",
+        "minutes": 10,
+        "body": "Not all money is the same. Each type of funding comes with different costs, expectations and risks. Choosing well starts with understanding them.\n\n**Loans** are money you borrow and must repay, usually with interest. Sources include banks, SACCOs (savings and credit cooperatives), microfinance institutions, digital lenders and sometimes your chama. A loan keeps full ownership with you, but you must repay whether the business does well or not.\n\n**Investors** give money in exchange for a share of your business, called **equity**. They usually want a business that can grow fast. You give up part of the ownership and some control, and investors expect a say and regular updates.\n\n**Grants** are money given for a specific purpose, often by foundations, development programmes or government schemes. Usually you do not repay a grant, but you must use it as agreed and report on results. Competition is often strong, and applications take time.\n\n### Questions to help you decide\n\n- What exactly is the money for, and how much is truly needed?\n- Can the business make regular repayments from its cash flow?\n- Do you want to share ownership and decisions?\n- Does your work match a grant's purpose, such as youth employment, agriculture or climate?\n\nSay Wambui's Poultry needs new cages. A small loan from her SACCO might fit if her cash flow can carry the repayments. A grant might fit if her project matches a specific programme.\n\nThis lesson explains options, not financial advice. **Discuss any borrowing or investment decision with a qualified financial adviser.**",
+        "key_points": [
+          "Loans must be repaid; investors take ownership; grants require agreed use and reporting.",
+          "Match the funding type to what the money is for.",
+          "Check whether cash flow can support repayments before borrowing.",
+          "Get qualified advice before borrowing or taking investment."
+        ],
+        "try_it": "Write one sentence on what you need funding for and roughly how much. Then make a three-column table: Loan, Investor, Grant. In each column, list one advantage and one drawback for your situation. Use your 13-week cash-flow forecast to check whether you could manage regular repayments. Note which option you want to explore first.",
+        "quiz": {
+          "q": "What is a key difference between a grant and a loan?",
+          "options": [
+            "A grant always has a higher interest rate than a loan",
+            "A grant usually does not need repaying but must be used and reported as agreed",
+            "A grant gives the funder a share of your business"
+          ],
+          "answer": 1,
+          "why": "Grants are typically not repaid, but they come with conditions on use and reporting. Equity is what investors take, not grant funders."
+        }
+      },
+      {
+        "title": "Finding open calls",
+        "minutes": 10,
+        "body": "An **open call** is an invitation from a funder for organisations or individuals to apply for funding, usually with a deadline and clear rules on who can apply. Finding the right calls, and ignoring the wrong ones, saves you a lot of time.\n\n### Where to look\n\n- Websites and newsletters of foundations, development agencies and county or national government programmes.\n- Business associations, chambers of commerce and incubators, which often share calls with members.\n- LinkedIn: follow funders and programmes relevant to your sector.\n- Your network: other founders, chama members, SACCO staff and past grant winners.\n\nYou can also use ChatGPT, Claude or Gemini to help you think of search terms for your sector and location. Always confirm any call on the funder's official website, since AI tools can give outdated or wrong information.\n\n### Check eligibility first\n\nBefore reading every detail, confirm:\n- Are you the right type of applicant (registered business, NGO, individual, youth, women-led)?\n- Is your location covered?\n- Does your project match the funder's purpose?\n- Can you meet the deadline and any co-funding requirement?\n\nIf the answer to any of these is no, move on.\n\n### Stay safe\n\nReal funders do not ask you to pay a fee to receive a grant. Be wary of messages promising guaranteed funding, asking for upfront payments or pushing you to act immediately. Verify the funder independently.\n\nKeep a simple tracker in Google Sheets with the call name, funder, deadline, eligibility notes and status.",
+        "key_points": [
+          "An open call is a funder's invitation to apply, with rules and a deadline.",
+          "Look on funder sites, associations, LinkedIn and your network.",
+          "Check eligibility before investing time in an application.",
+          "Real funders do not charge fees to award grants; verify every call."
+        ],
+        "try_it": "Create a Google Sheet with columns: Call, Funder, Link source, Deadline, Eligible (Yes/No), Fit notes, Status. Spend 30 minutes finding three open calls relevant to your work, verifying each on the funder's official site. Fill in the sheet and mark which one you would apply to first.",
+        "quiz": {
+          "q": "A message says you have been selected for a grant but must first pay a processing fee. What should you do?",
+          "options": [
+            "Treat it as a likely scam and verify the funder independently",
+            "Pay quickly so you do not lose the opportunity",
+            "Ask the sender to reduce the fee"
+          ],
+          "answer": 0,
+          "why": "Genuine funders do not charge fees to award grants. Pressure and upfront payments are classic warning signs."
+        }
+      },
+      {
+        "title": "Writing a proposal reviewers can score",
+        "minutes": 10,
+        "body": "Reviewers often read many proposals and score each one against set criteria. Your job is to make it easy for them to find what they are looking for and give you marks.\n\n### Start with the scoring criteria\n\nMost calls publish their criteria or guidance, such as relevance, impact, feasibility, team and value for money. Read them closely. Use the same headings in your proposal, in the same order, so reviewers do not have to search.\n\n### Core sections\n\n- **Problem:** what issue you are addressing, for whom, and how you know. Use evidence you can actually back up.\n- **Solution:** what you will do, step by step.\n- **Outcomes:** what will change and how you will measure it. Be realistic, not inflated.\n- **Team:** why you are the right people to deliver.\n- **Budget:** what the money pays for. (Covered in the next lesson.)\n\n### Write for a busy reader\n\n- Short paragraphs and clear headings.\n- Plain language. If you use jargon, explain it.\n- Specific details instead of vague claims. \"Train 30 market traders in Kisumu to record sales in a spreadsheet\" is better than \"empower communities\".\n\n### Using AI wisely\n\nClaude, ChatGPT or Gemini can help you outline, check clarity, or compare your draft against the criteria. Do not let them invent facts, numbers or results. Every claim must be true and verifiable. Check whether the funder has rules about AI use.\n\nBefore submitting, ask someone outside your project to score your draft against the criteria. Their questions show you what is still unclear.",
+        "key_points": [
+          "Reviewers score against set criteria; mirror them in your headings.",
+          "Cover problem, solution, outcomes, team and budget.",
+          "Be specific and realistic; avoid vague or inflated claims.",
+          "AI can help with structure and clarity, but every claim must be true."
+        ],
+        "try_it": "Take the scoring criteria from a real open call. Turn each criterion into a heading in a Google Doc. Under each, write three bullet points of evidence or detail from your own work. Then ask an AI assistant to point out where your bullets are vague, without adding new facts.",
+        "quiz": {
+          "q": "What is the most effective way to structure a grant proposal?",
+          "options": [
+            "Use your own creative structure so it stands out",
+            "Put the budget first since funders care most about money",
+            "Mirror the funder's scoring criteria in your headings and order"
+          ],
+          "answer": 2,
+          "why": "Matching the criteria makes it easy for reviewers to find what they need and score you fairly."
+        }
+      },
+      {
+        "title": "Budgets and reporting",
+        "minutes": 10,
+        "body": "A proposal budget shows what the money will pay for. Reporting shows how it was actually spent and what it achieved. Funders look closely at both, and a careful budget makes reporting much easier later.\n\n### Building the budget\n\n- **List every activity** from your proposal and the costs each one needs: staff time, materials, transport, venue, equipment, data and airtime.\n- **Use realistic unit costs.** Get quotes where you can, and show your workings: for example, number of trainees multiplied by an estimated cost per training kit.\n- **Include indirect costs** only if the funder allows them. These are shared running costs like rent or accounting. Many calls set specific rules.\n- **Match the funder's template and rules** exactly, including what counts as an eligible cost.\n- **Do not inflate.** Experienced reviewers recognise padded budgets.\n\n### Planning for reporting from day one\n\n- Open a separate account or cost centre for grant money where possible, so spending is easy to trace.\n- Keep every invoice and receipt, filed by budget line. The bookkeeping habits from earlier courses apply directly.\n- Track actual spending against the budget monthly in Google Sheets or Excel.\n- Record your results as you go: attendance lists, photos with consent, short participant feedback.\n\n### When things change\n\nPlans change. If you need to move money between budget lines or change an activity, ask the funder before you do it, in writing. Surprises at report time damage trust.\n\nFor any tax or legal questions about receiving grant funds, **confirm with a qualified accountant or lawyer.**",
+        "key_points": [
+          "Build the budget from activities, with realistic, explained unit costs.",
+          "Follow the funder's template and eligible-cost rules.",
+          "Set up tracking and receipt filing from day one.",
+          "Ask the funder in writing before changing how money is used."
+        ],
+        "try_it": "Take one activity from your proposal draft. In a spreadsheet, list every cost it needs, with quantity, unit cost and a note on where the unit cost came from. Total it. Then add a second sheet with columns for Budget, Actual and Difference, ready to track spending if funded.",
+        "quiz": {
+          "q": "Halfway through a funded project you need to move money from one budget line to another. What should you do?",
+          "options": [
+            "Move it quietly and explain in the final report",
+            "Ask the funder in writing before making the change",
+            "Spend it as planned even if the activity no longer makes sense"
+          ],
+          "answer": 1,
+          "why": "Funders expect to approve changes in advance. Asking first protects trust and keeps your reporting clean."
+        }
+      }
+    ]
+  }
+}

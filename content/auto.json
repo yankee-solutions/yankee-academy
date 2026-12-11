@@ -1,0 +1,560 @@
+{
+  "process": {
+    "summary": "Map one real process from start to finish, spot the steps worth automating, and write it down so anyone can follow it.",
+    "lessons": [
+      {
+        "title": "Writing down how work really happens",
+        "minutes": 10,
+        "body": "Before you automate anything, you need to see the work clearly. Most businesses run on habits that live in people's heads. Ask three staff how an order is handled and you may get three different answers.\n\nA **process map** is simply a written list of the steps that turn a request into a finished result. It does not need special software. A notebook, a Google Doc or a sheet of paper works fine.\n\n### Start from a real example\n\nPick one process you do often, such as taking a WhatsApp order at Wanjiru's Salon or issuing a quote at Baraka Hardware. Then follow one real job from the first message to the final payment. Write down each step as it actually happened, not as it should happen.\n\nFor each step, note:\n\n- **Who** does it\n- **What tool** they use (phone, M-Pesa, Excel, a paper book)\n- **What information** they need and where it comes from\n- **Where it waits**, for example waiting for a customer to confirm\n\nTalk to the person who does the work every day. They know the shortcuts, the workarounds and the parts that break when it is busy.\n\nKeep the map honest. If someone copies numbers from WhatsApp into a notebook and then into Excel, write all three steps. Those messy bits are exactly where automation and better habits help most. A map that hides the mess will lead you to automate the wrong thing.",
+        "key_points": [
+          "Map the process as it really happens, not as it should happen.",
+          "Follow one real job from first request to final payment.",
+          "Record who, what tool, what information and where work waits for each step.",
+          "Ask the person who does the work every day."
+        ],
+        "try_it": "Choose one task you or your team repeat every week, such as handling an order or sending an invoice. Follow the last real example you did and write every step in a Google Doc or notebook. For each step, note who did it, which tool they used and where it waited. Aim for at least eight steps.",
+        "quiz": {
+          "q": "Why should you map a process as it really happens rather than as the official procedure says?",
+          "options": [
+            "Because the official procedure is always wrong",
+            "Because mapping the real process takes less time",
+            "Because the real steps, workarounds and delays are where problems and automation chances hide"
+          ],
+          "answer": 2,
+          "why": "Automation built on an idealised process misses the copying, waiting and workarounds that actually cost time. Mapping reality shows you what to fix."
+        }
+      },
+      {
+        "title": "Finding the repeat steps",
+        "minutes": 10,
+        "body": "Once your process is on paper, the next job is to find the steps that are worth improving. Not every step should be automated. Some need a human touch, like calming an unhappy customer or deciding on a discount.\n\nLook for steps that are:\n\n- **Repeated often**, every order, every day or every week\n- **Rule-based**, meaning the same input always leads to the same action\n- **Copy-and-paste work**, moving the same details from one place to another\n- **Reminder work**, like chasing a payment or confirming an appointment\n- **Error-prone**, where typos or forgotten steps cause trouble\n\n### A simple scoring method\n\nNext to each step, give a score from 1 to 3 for how often it happens and how much time it takes. Multiply the two. A step that happens daily (3) and takes a long time (3) scores 9. These high scores are your best candidates.\n\nSay Achieng runs a small catering business. Every booking, she copies the client's name, date and menu from WhatsApp into a notebook, then into Excel, then types a confirmation message. Those three steps repeat for every booking and follow clear rules. A form that writes directly into a sheet and sends a confirmation could remove most of that copying.\n\nMark the strong candidates on your map with a star or a colour. Also mark steps that need judgement, so nobody tries to automate them by mistake. Your goal is a short list of two or three steps to work on first, not a plan to automate everything at once.",
+        "key_points": [
+          "Good automation candidates are repeated, rule-based and error-prone.",
+          "Steps that need judgement or empathy should stay with people.",
+          "Score each step on frequency and time to rank your options.",
+          "Start with two or three steps, not the whole process."
+        ],
+        "try_it": "Take the process map from the last lesson. Next to each step, score how often it happens (1 to 3) and how long it takes (1 to 3), then multiply. Highlight the top three scores. For each, write one sentence on why it is rule-based or why it needs a person.",
+        "quiz": {
+          "q": "Which step is the weakest candidate for automation?",
+          "options": [
+            "Deciding whether to give a long-time customer a special discount",
+            "Copying booking details from a form into a sheet",
+            "Sending the same payment reminder every Friday"
+          ],
+          "answer": 0,
+          "why": "Giving a discount to a loyal customer needs judgement about the relationship. The other two are repetitive and rule-based, which suits automation."
+        }
+      },
+      {
+        "title": "Writing a procedure people follow",
+        "minutes": 10,
+        "body": "A **standard operating procedure**, often shortened to SOP, is a short written guide to doing a task the same way every time. A good SOP lets a new staff member, or a relief worker covering a sick day, do the job without calling you.\n\nMany SOPs fail because they are long, vague or stored somewhere nobody looks. Keep yours short and practical.\n\n### What a useful SOP includes\n\n- **A clear name**, such as \"Taking a delivery order\"\n- **When to use it**, the trigger that starts the task\n- **Numbered steps**, each starting with a verb: \"Open\", \"Check\", \"Send\"\n- **Examples**, like a sample WhatsApp reply or a filled-in invoice\n- **What to do if something goes wrong**, such as an M-Pesa payment that has not arrived\n- **Who owns it**, the person to ask and who updates it\n\nWrite in the words your team actually uses. If everyone says \"the green book\", write \"the green book\".\n\nTest it. Hand your draft to someone who has never done the task and watch them follow it without help. Every time they stop or ask a question, you have found a gap to fix.\n\nAI tools like ChatGPT, Claude or Gemini can help. Paste in your rough notes and ask for a numbered procedure in plain English. Always check the result carefully, because the AI does not know your business and may fill gaps with guesses.\n\nStore SOPs where people already work, such as a pinned message in a staff WhatsApp group or a shared Google Drive folder.",
+        "key_points": [
+          "An SOP is a short, step-by-step guide to doing a task the same way every time.",
+          "Use numbered steps that start with a verb, plus real examples.",
+          "Test the SOP with someone who has never done the task.",
+          "Keep it where the team already works, and name an owner."
+        ],
+        "try_it": "Pick one task from your process map. Paste your rough notes into ChatGPT, Claude or Gemini and ask for a numbered procedure in plain English. Edit it to match how your team really talks, add one example and one \"if something goes wrong\" step. Then ask a colleague or friend to follow it and note where they get stuck.",
+        "quiz": {
+          "q": "What is the best way to find gaps in a new SOP?",
+          "options": [
+            "Make it longer so it covers every possible case",
+            "Ask someone who has never done the task to follow it while you watch",
+            "Have the most experienced staff member review it alone"
+          ],
+          "answer": 1,
+          "why": "An experienced person fills gaps from memory without noticing. A newcomer stops exactly where the instructions are unclear."
+        }
+      },
+      {
+        "title": "Measuring time saved",
+        "minutes": 10,
+        "body": "If you change a process, you want to know whether it actually helped. Measuring time saved keeps you honest and helps you decide what to improve next.\n\n### Measure before you change\n\nThe most common mistake is changing a process and only then wondering how long it used to take. Before you change anything, time the current process for a few days. A phone stopwatch and a simple Google Sheet are enough. Record:\n\n- The task name\n- How long each instance took, in minutes\n- How many times it happened that day\n\nThen work out a simple weekly figure. Say confirming bookings takes about 6 minutes each and you handle 30 bookings a week. That is 180 minutes, or three hours, a week. These are hypothetical numbers; use your own.\n\n**Measure after you change**\n\nOnce the new way is running, time the same task again for a similar period. If confirmations now take 1 minute each, the weekly time drops to 30 minutes, saving about two and a half hours a week.\n\nRemember to count **setup and upkeep time** too. If an automation took a day to build and needs half an hour a month to check, include that. Also watch quality, not just speed: fewer mistakes, fewer missed messages and happier customers matter as much as minutes.\n\nWrite your results in one line at the bottom of your process map: before, after, and what changed. This becomes your evidence when deciding where to spend effort next.",
+        "key_points": [
+          "Time the current process before you change anything.",
+          "Weekly time equals minutes per task times how often it happens.",
+          "Count setup and maintenance time, not just the savings.",
+          "Track quality, such as fewer mistakes, alongside speed."
+        ],
+        "try_it": "Pick one repeated task from your process map. For the next three working days, time it with your phone stopwatch each time you do it and log the minutes in a Google Sheet. At the end, calculate a weekly total. Keep this as your baseline for comparing after you make a change.",
+        "quiz": {
+          "q": "Why is it important to time a task before you change the process?",
+          "options": [
+            "Because without a baseline you cannot tell how much the change actually saved",
+            "So you can prove to customers that you are fast",
+            "Because automation tools require it before setup"
+          ],
+          "answer": 0,
+          "why": "Time saved is a comparison between before and after. Without measuring before, any figure you give afterwards is a guess."
+        }
+      }
+    ]
+  },
+  "forms": {
+    "summary": "Build an enquiry form that saves every reply in a sheet, sends a confirmation email and is shared safely with the right people.",
+    "lessons": [
+      {
+        "title": "Google Forms and Microsoft Forms",
+        "minutes": 10,
+        "body": "An online form is one of the simplest automation tools you can use. Instead of customers sending scattered WhatsApp messages, they fill in the same questions every time, and you get clean, organised answers.\n\nThe two most common free options are **Google Forms** (with a Google account) and **Microsoft Forms** (with a Microsoft account). Both work well on a phone, both let you share a link, and both collect answers automatically.\n\n### Choosing between them\n\n- If your business already uses Gmail and Google Sheets, Google Forms fits naturally.\n- If your office runs on Outlook, Excel and Teams, Microsoft Forms is the easier choice.\n\n**Designing a good enquiry form**\n\nSay Baraka Hardware wants to collect quote requests. A good form might ask for:\n\n- Name and phone number\n- What they need, chosen from a list (cement, roofing sheets, plumbing)\n- Quantity\n- Delivery area, chosen from a list of estates or towns\n- Preferred contact method\n\nKeep it short. Every extra question means some people give up. Use **multiple choice** or **dropdown** questions where you can, because they produce tidy data that is easy to sort later. Mark only the truly essential questions as **required**.\n\nAdd a short line at the top explaining what happens next, for example \"We reply within one working day.\" Only promise what you can keep.\n\nBefore sharing the link, fill in the form yourself on your phone. Check it reads well on a small screen and that every question makes sense.",
+        "key_points": [
+          "Forms give you the same clean information from every customer.",
+          "Pick the form tool that matches the email and spreadsheet tools you already use.",
+          "Use dropdowns and multiple choice for tidy data.",
+          "Keep forms short and test them on a phone."
+        ],
+        "try_it": "Open Google Forms or Microsoft Forms and build a five-question enquiry form for your work or a business you know. Use at least two dropdown or multiple-choice questions. Add a one-line note at the top on what happens next. Submit a test response from your phone and fix anything confusing.",
+        "quiz": {
+          "q": "Why is a dropdown usually better than a free-text box for a 'delivery area' question?",
+          "options": [
+            "It looks more professional on a laptop",
+            "It stops customers from submitting the form",
+            "It gives consistent answers that are easy to sort and count"
+          ],
+          "answer": 2,
+          "why": "Free text produces many spellings of the same place. A dropdown gives one consistent value, which keeps your sheet clean."
+        }
+      },
+      {
+        "title": "A sheet as a simple database",
+        "minutes": 10,
+        "body": "A **database** is just an organised store of information. For a small business, a well-kept spreadsheet can do this job for a long time. Google Forms can send every reply straight into Google Sheets, and Microsoft Forms can send replies to Excel.\n\n### Connect the form to a sheet\n\nIn Google Forms, open the **Responses** tab and choose to link to a spreadsheet. Each new reply then appears as a new row automatically, with a timestamp. Microsoft Forms offers a similar option to open or sync results in Excel.\n\n**Rules that keep a sheet healthy**\n\n- **One row per record.** Each enquiry, order or customer gets one row.\n- **One column per piece of information.** Keep name, phone and area in separate columns.\n- **Headers in row one only.** No merged cells, no blank rows in the middle.\n- **Consistent formats.** Dates as dates, phone numbers in one style, amounts as numbers without \"KES\" typed in.\n- **Do not edit the form's response columns by hand.** Add your own columns to the right instead, such as \"Status\", \"Assigned to\" and \"Follow-up date\".\n\nThat last rule matters. Say a customer enquiry arrives and you want to track it. Add a Status column with values like New, Quoted, Paid and Closed. Now you can filter to see everything still marked New.\n\nThink of the form columns as raw facts and your extra columns as your team's working notes. Keeping them separate means the form can keep adding rows without disturbing your work.",
+        "key_points": [
+          "Link your form so every reply lands as a new row automatically.",
+          "Keep one row per record and one column per piece of information.",
+          "Avoid merged cells, blank rows and mixed formats.",
+          "Add your own tracking columns beside the form's columns."
+        ],
+        "try_it": "Link the form you built to a new Google Sheet or Excel file. Submit three test replies. Then add three columns to the right of the response columns: Status, Assigned to and Follow-up date. Fill them in for your test rows and try filtering by Status.",
+        "quiz": {
+          "q": "Where should you add a 'Status' column in a sheet that receives form responses?",
+          "options": [
+            "In the middle of the response columns, next to the name",
+            "In a separate column to the right of the form's response columns",
+            "In the form itself as a required question"
+          ],
+          "answer": 1,
+          "why": "Adding your own columns to the right keeps the form's incoming data undisturbed while letting your team track progress."
+        }
+      },
+      {
+        "title": "Auto-replies and notifications",
+        "minutes": 10,
+        "body": "Once replies land in a sheet, the next step is letting people know. There are two directions:\n\n- **Confirmation to the customer**, so they know you received their request.\n- **Notification to your team**, so nobody misses a new enquiry.\n\n### Built-in options\n\nGoogle Forms can collect email addresses and send respondents a copy of their answers. It can also email you when a new response arrives (look for notification settings in the Responses tab). Microsoft Forms has similar settings for receiving response notifications. These are a good start but the messages are plain and you cannot write your own wording.\n\n**Custom confirmations**\n\nFor a friendlier message, you can use an add-on or an automation tool. **Zapier** and **Make** can watch your sheet for new rows and send an email in your own words, such as:\n\n\"Hi Amina, thanks for asking about roofing sheets. Baraka Hardware will call you on the number you gave within one working day.\"\n\nMicrosoft users can do something similar with **Power Automate**. You will learn Zapier and Make in more depth in a later course.\n\n**Good habits**\n\n- Put the customer's name and request in the message so it feels personal.\n- Say clearly what happens next and when, and only promise what you can deliver.\n- Send the team notification to a shared inbox or group, not one person's private email.\n- Test with your own email first, including the spam folder.\n\nA fast confirmation builds trust, and a reliable team alert means enquiries stop slipping through.",
+        "key_points": [
+          "Send a confirmation to the customer and an alert to your team.",
+          "Built-in form settings are a quick start; Zapier, Make or Power Automate allow custom messages.",
+          "Personalise messages and say clearly what happens next.",
+          "Test every message with your own email before going live."
+        ],
+        "try_it": "In your form's settings, turn on email notifications for new responses. If your tool allows, also turn on a copy of answers for respondents. Submit a test entry with your own email address and check both your inbox and spam folder. Write a short custom confirmation you would like to send later.",
+        "quiz": {
+          "q": "Why send new-enquiry alerts to a shared inbox or group rather than one person's email?",
+          "options": [
+            "Shared inboxes are always faster",
+            "Because form tools cannot email individuals",
+            "So enquiries are not missed when that one person is busy, off sick or leaves"
+          ],
+          "answer": 2,
+          "why": "Relying on one person's inbox creates a single point of failure. A shared destination keeps the team covered."
+        }
+      },
+      {
+        "title": "Sharing and permissions",
+        "minutes": 10,
+        "body": "Your form and sheet now hold customer names, phone numbers and maybe addresses. That information needs protecting. Permissions decide who can see, edit or share your files.\n\n### The three common levels\n\n- **Viewer**: can see but not change anything.\n- **Commenter**: can see and leave comments.\n- **Editor**: can change content, and often share it with others.\n\nGive each person the **lowest level they need**. A delivery rider might only need to view today's orders. Only one or two trusted people should be editors of the main sheet.\n\n**Link sharing**\n\nBoth Google and Microsoft let you share \"anyone with the link\". This is convenient but risky. Links get forwarded in WhatsApp groups and end up with people you never intended. For sheets with customer data, share with named accounts instead.\n\nThe form link itself is meant to be public. The responses sheet is not. Do not mix them up.\n\n**Habits worth building**\n\n- Review who has access every month and remove people who have left.\n- Use a business account that more than one owner can recover, not a staff member's personal Gmail.\n- Turn on two-step verification for accounts that hold customer data.\n- Only collect information you actually need.\n\nKenya's Data Protection Act sets out duties for anyone handling personal data. This lesson covers general good practice only; confirm your specific obligations with the Office of the Data Protection Commissioner's guidance or a qualified lawyer.",
+        "key_points": [
+          "Give each person the lowest access level they need.",
+          "Avoid 'anyone with the link' sharing for sheets with customer data.",
+          "The form link is public; the response sheet should not be.",
+          "Review access regularly and protect accounts with two-step verification."
+        ],
+        "try_it": "Open the sheet linked to your form and check its sharing settings. List everyone who has access and their level. Change any 'anyone with the link' setting to named people only, and lower anyone who does not need editor rights. Then check that two-step verification is on for your account.",
+        "quiz": {
+          "q": "A delivery rider needs to see today's orders in the sheet. What access should they get?",
+          "options": [
+            "Viewer, since they only need to read the orders",
+            "Editor, so they can fix mistakes",
+            "Anyone with the link, so it is easy to open"
+          ],
+          "answer": 0,
+          "why": "Least access is safest. The rider only needs to read, so viewer access is enough and protects the data from accidental changes or resharing."
+        }
+      }
+    ]
+  },
+  "sheets": {
+    "summary": "Build a live spreadsheet tracker with reliable formulas, lookups, dropdowns, protected ranges and a one-tab summary.",
+    "lessons": [
+      {
+        "title": "Formulas you will use every week",
+        "minutes": 12,
+        "body": "A **formula** is an instruction that tells a spreadsheet to calculate something. In both Google Sheets and Excel, formulas start with an equals sign. Learn a handful well and you will cover most everyday work.\n\n### The core set\n\n- **SUM** adds a range: =SUM(C2:C50) totals sales in column C.\n- **AVERAGE** finds the mean: useful for average order size.\n- **COUNT** and **COUNTA** count numbers or filled cells.\n- **IF** makes a decision: =IF(D2=\"Paid\",\"Done\",\"Chase\") labels each order.\n- **SUMIF** and **COUNTIF** add or count only rows that match a condition: =SUMIF(B:B,\"Mombasa\",C:C) totals sales for Mombasa.\n- **TODAY** returns today's date, handy for working out overdue invoices.\n\n**A worked example**\n\nSay Njeri runs a small cake business and records each order in a sheet: date, customer, area, amount and payment status. With a few formulas she can see total sales this month, how many orders are unpaid, and which areas order most. No calculator, no notebook.\n\n**Habits that prevent errors**\n\n- Keep raw numbers in cells, not typed into formulas. Put a delivery fee in its own cell and refer to it.\n- Use **absolute references** with dollar signs, like $F$1, when every row should point to the same cell.\n- Never type over a formula with a number. If a figure looks wrong, fix the inputs.\n\nAI assistants like ChatGPT, Copilot or Gemini can explain or write a formula if you describe your columns clearly. Test it on a few rows you can check by hand.",
+        "key_points": [
+          "Formulas start with = and update automatically when data changes.",
+          "SUM, IF, SUMIF and COUNTIF cover a lot of daily work.",
+          "Keep inputs in their own cells and use $ for fixed references.",
+          "Check AI-written formulas against rows you can verify by hand."
+        ],
+        "try_it": "Open Google Sheets or Excel and enter ten rows of real or made-up orders with columns for date, customer, area, amount and status. Add formulas for total sales, number of unpaid orders using COUNTIF, and sales for one area using SUMIF. Check one result by hand.",
+        "quiz": {
+          "q": "Which formula would total only the sales where the area column says 'Kisumu'?",
+          "options": [
+            "=SUM(C:C)",
+            "=SUMIF(B:B,\"Kisumu\",C:C)",
+            "=COUNTIF(B:B,\"Kisumu\")"
+          ],
+          "answer": 1,
+          "why": "SUMIF adds values in one column only where another column meets a condition. COUNTIF would count the rows rather than total their amounts."
+        }
+      },
+      {
+        "title": "XLOOKUP, FILTER and pivot tables",
+        "minutes": 12,
+        "body": "Once your data grows, you need ways to pull out exactly what you want. Three tools do most of the heavy lifting.\n\n### XLOOKUP: find a matching value\n\n**XLOOKUP** searches one column for a value and returns the matching item from another column. Say you have a Products tab with item codes and prices. On your Orders tab, =XLOOKUP(B2,Products!A:A,Products!C:C) finds the code in B2 and brings back its price. If the price changes, you update it once in Products and every order picks it up.\n\nXLOOKUP works in current versions of Excel and in Google Sheets. In older Excel versions you may need **VLOOKUP** or **INDEX with MATCH** instead.\n\n**FILTER: show only matching rows**\n\n**FILTER** returns every row that meets a condition. For example, =FILTER(Orders!A:E,Orders!E:E=\"Unpaid\") lists all unpaid orders on a separate tab, updating as new orders arrive. It is perfect for a \"to chase\" list.\n\n**Pivot tables: summarise without formulas**\n\nA **pivot table** groups and totals data in a few clicks. Select your data, insert a pivot table, then drag fields into rows and values. In seconds you can see total sales by area, by month or by product.\n\nImagine Otieno's Electronics, with hundreds of sales rows. A pivot table instantly shows which product category sold most each month. No manual counting.\n\n**Keep your source data clean**\n\nAll three tools depend on tidy data: one header row, no merged cells, and consistent spelling. \"Nairobi\" and \"nairobi \" with a trailing space can be treated as different values.",
+        "key_points": [
+          "XLOOKUP finds a value in one column and returns a match from another.",
+          "FILTER lists all rows that meet a condition and updates automatically.",
+          "Pivot tables summarise large data in a few clicks.",
+          "All three need clean, consistently spelled source data."
+        ],
+        "try_it": "In your practice sheet, create a Products tab with codes and prices. On your Orders tab, use XLOOKUP to fetch each price by code. Then build a new tab using FILTER to list only unpaid orders. Finally, insert a pivot table showing total sales by area.",
+        "quiz": {
+          "q": "You want a tab that always lists every unpaid order, updating as new orders are added. Which tool fits best?",
+          "options": [
+            "FILTER",
+            "XLOOKUP",
+            "SUM"
+          ],
+          "answer": 0,
+          "why": "FILTER returns all rows matching a condition and refreshes automatically. XLOOKUP returns a single match, and SUM only adds numbers."
+        }
+      },
+      {
+        "title": "Dropdowns and protected ranges",
+        "minutes": 10,
+        "body": "A shared spreadsheet breaks quickly when people type whatever they like. One person writes \"Paid\", another \"paid\", another \"PAID via mpesa\". Your formulas and pivot tables then miss rows. Two features prevent this.\n\n### Dropdowns\n\nA **dropdown**, set up through **data validation**, limits a cell to a list of allowed values. In Google Sheets, select the cells and choose Data, then Data validation. In Excel, use the Data tab and Data Validation. Add your options, such as New, Quoted, Paid and Delivered.\n\nGood places for dropdowns:\n\n- Order or job status\n- Staff member assigned\n- Payment method (M-Pesa, cash, bank transfer)\n- Area or branch\n\nIt is best to keep the list of options on a separate \"Lists\" tab and point the dropdown at that range. When you add a new branch, you update one list and every dropdown follows.\n\n**Protected ranges**\n\n**Protection** stops people editing cells they should not touch, such as formulas, prices or headers. In Google Sheets, use Protect sheets and ranges. In Excel, lock the cells and then protect the sheet.\n\nSay Mama Pendo's Grocers lets three shop attendants update stock counts. She protects the price column and the formula columns, leaving only the count column open. Attendants can do their job, and the calculations stay safe.\n\nProtection is about preventing accidents, not strong security. Anyone you share the file with can still see the data, so still share carefully.",
+        "key_points": [
+          "Dropdowns keep entries consistent so formulas and reports work.",
+          "Store dropdown options on a separate Lists tab.",
+          "Protect formulas, prices and headers from accidental edits.",
+          "Protection prevents mistakes; it does not hide data."
+        ],
+        "try_it": "In your practice tracker, add a Lists tab with your status options and staff names. Create dropdowns in the Status and Assigned columns that point to those lists. Then protect the header row and any formula columns. Ask a friend to try editing a protected cell to confirm it works.",
+        "quiz": {
+          "q": "Why is it better to point a dropdown at a list on a separate tab rather than typing options into each dropdown?",
+          "options": [
+            "Separate tabs make the file load faster",
+            "Dropdowns cannot contain typed options",
+            "You can update the options in one place and every dropdown follows"
+          ],
+          "answer": 2,
+          "why": "Keeping options in one list means a single change updates every dropdown that uses it, which saves time and avoids inconsistencies."
+        }
+      },
+      {
+        "title": "A dashboard on one tab",
+        "minutes": 12,
+        "body": "A **dashboard** is a single screen that answers the questions you ask most often. Instead of scrolling through hundreds of rows, you open one tab and see what matters.\n\n### Start with questions, not charts\n\nWrite down three to five questions you or your manager ask every week. For example:\n\n- How much did we sell this week and this month?\n- How many orders are unpaid?\n- Which area or product is doing best?\n- What needs action today?\n\nEach question becomes one block on your dashboard.\n\n**Build the blocks**\n\n- **Headline numbers** at the top, using SUMIFS and COUNTIFS with date conditions, such as this month's total.\n- **A small table** from a pivot table or QUERY in Google Sheets, such as sales by area.\n- **One or two simple charts**, like a column chart of weekly sales. Keep charts clean: clear titles, no 3D effects.\n- **An action list** using FILTER, such as orders overdue for delivery.\n\n**Keep it trustworthy**\n\n- Never type numbers into the dashboard. Every figure should come from a formula pointing at the data tabs.\n- Show the date range clearly, for example \"This month to date\".\n- Protect the dashboard tab so nobody overwrites formulas.\n- Design for a phone screen if your team checks it on the go: put the most important numbers top left.\n\nSay Kamau's Car Wash tracks daily washes. A dashboard showing this week's count, unpaid accounts and the busiest day lets him plan staff in a minute.",
+        "key_points": [
+          "Start with the three to five questions you ask most often.",
+          "Every dashboard number should come from a formula, never typed in.",
+          "Combine headline numbers, a small table, a chart and an action list.",
+          "Label date ranges and protect the dashboard tab."
+        ],
+        "try_it": "Write down three questions you ask about your work every week. In your practice tracker, add a Dashboard tab that answers each one with a formula, a pivot table or a FILTER list. Add one simple chart. Check it on your phone and move the most important number to the top left.",
+        "quiz": {
+          "q": "What is the main reason to avoid typing numbers directly into a dashboard?",
+          "options": [
+            "Spreadsheets cannot display typed numbers in charts",
+            "Typed numbers do not update when the data changes, so the dashboard becomes wrong",
+            "Typed numbers make the file too large"
+          ],
+          "answer": 1,
+          "why": "A dashboard is only useful if it reflects the latest data. Formulas update automatically; typed figures go stale and mislead."
+        }
+      }
+    ]
+  },
+  "nocode": {
+    "summary": "Build, test and maintain reliable automations in Zapier or Make that move data between your email, sheets and CRM.",
+    "lessons": [
+      {
+        "title": "Triggers, actions and filters",
+        "minutes": 12,
+        "body": "**Zapier** and **Make** are no-code automation tools. They connect apps you already use and move information between them without you copying and pasting. Zapier calls each automation a \"Zap\". Make calls it a \"scenario\". The building blocks are the same.\n\n### Triggers\n\nA **trigger** is the event that starts the automation. Examples:\n\n- A new row is added to a Google Sheet\n- A new form response arrives\n- A new email lands in a specific Gmail label\n\n**Actions**\n\nAn **action** is what the tool does next. One trigger can lead to several actions:\n\n- Send an email or a Slack message\n- Create a row in another sheet\n- Add a contact to a CRM, a customer relationship management tool that stores your customer details and history\n\n**Filters**\n\nA **filter** is a condition that decides whether the automation continues. Say Wambui's Tailoring gets enquiries through a form. She only wants a team alert when the order is urgent. A filter checks \"Urgency equals Urgent\" and stops everything else.\n\nMake also uses **routers**, which send data down different paths depending on conditions. Zapier offers a similar feature called Paths on some plans.\n\n**Plan on paper first**\n\nBefore opening either tool, write it as a sentence: \"When **this** happens, if **this condition** is true, then do **this** and **this**.\" If you cannot write the sentence clearly, the automation will be confusing too. Use the steps you starred on your process map as your starting point.",
+        "key_points": [
+          "A trigger starts the automation; actions are what happens next.",
+          "Filters stop the automation unless a condition is met.",
+          "Zapier calls automations Zaps; Make calls them scenarios.",
+          "Write the automation as one plain sentence before you build it."
+        ],
+        "try_it": "Pick one repeated task from your work. Write it as a sentence: \"When X happens, if Y is true, then do A and B.\" Then sign up for a free Zapier or Make account and find the trigger and action apps you would need. Do not build it yet; just confirm the pieces exist.",
+        "quiz": {
+          "q": "In the automation 'When a form reply arrives, if the area is Nakuru, email the Nakuru branch', what is the filter?",
+          "options": [
+            "A form reply arrives",
+            "Email the Nakuru branch",
+            "The area is Nakuru"
+          ],
+          "answer": 2,
+          "why": "The trigger is the new reply, the action is the email, and the filter is the condition that the area must be Nakuru."
+        }
+      },
+      {
+        "title": "Connecting email, sheets and a CRM",
+        "minutes": 12,
+        "body": "Most small teams juggle three places: an inbox, a spreadsheet and some kind of customer list. Connecting them saves hours of copying.\n\n### A typical flow\n\nSay Kilimo Supplies receives enquiries by form. A useful automation could:\n\n1. **Trigger**: new row in the enquiries Google Sheet.\n2. **Action**: create or update a contact in the CRM, such as HubSpot, Zoho CRM or a simple Airtable base.\n3. **Action**: send the customer a confirmation email from Gmail or Outlook.\n4. **Action**: post an alert to the sales team.\n\n**Mapping fields**\n\nWhen you set up each action, you **map fields**, meaning you tell the tool which piece of incoming data goes where. \"Name\" from the sheet goes into \"First name\" in the CRM. \"Phone\" goes into \"Mobile\". Take care here: most automation errors come from wrong or empty mappings.\n\n**Connecting accounts safely**\n\nEach app asks you to log in and allow access. Use a shared business account where possible, not a staff member's personal email. If that person leaves, the automation should not die with their account.\n\n**Test with real-looking data**\n\nBoth tools let you run a test with sample data. Use a test record with a fake name like \"Test Customer\" and your own phone and email. Check every destination: did the CRM contact appear, did the email arrive, is the formatting right? Check how phone numbers look, since a leading zero or a +254 country code can get lost or changed along the way.\n\nOnly switch the automation on once every step looks correct.",
+        "key_points": [
+          "Mapping fields means telling the tool which data goes where.",
+          "Most errors come from wrong or empty field mappings.",
+          "Connect apps using shared business accounts, not personal ones.",
+          "Test end to end with a clearly labelled test record before switching on."
+        ],
+        "try_it": "In Zapier or Make, build a simple flow: when a new row appears in a Google Sheet, send yourself an email containing the name and phone from that row. Add a test row named \"Test Customer\" and run it. Check how the phone number looks in the email and fix the mapping if needed.",
+        "quiz": {
+          "q": "Why should automations be connected using a shared business account rather than a staff member's personal account?",
+          "options": [
+            "So the automation keeps working if that person leaves or loses access",
+            "Personal accounts cannot connect to Zapier or Make",
+            "Shared accounts make automations run faster"
+          ],
+          "answer": 0,
+          "why": "If the automation depends on one person's login, it can break when they leave. A business account keeps control with the business."
+        }
+      },
+      {
+        "title": "Handling errors and duplicates",
+        "minutes": 12,
+        "body": "Every automation will fail sometimes. An app changes, a password expires, or a customer leaves a required field blank. Good automations are built expecting this.\n\n### Know when something breaks\n\n- Turn on **error notifications** in Zapier or Make so you get an email when a run fails.\n- Check the **history** or **run log** weekly. It shows every run, what data passed through and where it stopped.\n- Send failure alerts to a shared inbox, not just one person.\n\n**Common causes**\n\n- **Empty fields**: a missing email address means the \"send email\" step fails. Add a filter that skips rows without one, or a default value.\n- **Wrong formats**: dates and phone numbers arriving in an unexpected style.\n- **Expired connections**: an app logs out and needs reconnecting.\n\n**Duplicates**\n\nDuplicates happen when the same record is processed twice, for example when someone edits a row and the trigger fires again, or a customer submits a form twice. Ways to reduce them:\n\n- Use **\"find or create\"** actions, which look for an existing contact by email or phone before creating a new one.\n- Add a \"Processed\" column in your sheet and have the automation mark each row when done, with a filter that skips marked rows.\n- Choose triggers carefully: \"new row\" behaves differently from \"new or updated row\".\n\nSay Faraja Events finds three copies of the same client in their CRM. Switching to a find-or-create step using the phone number fixes it going forward.\n\nFinally, note what each automation does and who fixes it.",
+        "key_points": [
+          "Turn on error alerts and check the run history regularly.",
+          "Handle empty fields and odd formats with filters or default values.",
+          "Use find-or-create steps to avoid duplicate records.",
+          "Document each automation and who looks after it."
+        ],
+        "try_it": "Open the automation you built earlier. Turn on error notifications. Then test it with a row that has an empty email or phone field and see what happens. Add a filter or default value so the run handles it cleanly. Finally, write a three-line note on what it does and who fixes it.",
+        "quiz": {
+          "q": "Your CRM keeps getting duplicate contacts from a form automation. What is the most effective fix?",
+          "options": [
+            "Run the automation less often",
+            "Use a find-or-create step that checks for an existing contact first",
+            "Delete the duplicates by hand every week"
+          ],
+          "answer": 1,
+          "why": "Find-or-create checks for an existing record before adding a new one, preventing duplicates at the source instead of cleaning up afterwards."
+        }
+      },
+      {
+        "title": "Running costs, and when to stop",
+        "minutes": 10,
+        "body": "No-code tools usually have a free tier and paid plans. What you pay depends on how much you use them, and both Zapier and Make measure usage in their own way. Zapier counts **tasks**, roughly each action that runs. Make counts **operations**, roughly each module that runs. Pricing changes, so always check each tool's current pricing page rather than relying on old figures.\n\n### Estimate your usage\n\nWork it out from your process map. Say you expect 200 enquiries a month and each one triggers four steps. That is about 800 steps a month. These are hypothetical numbers; the sum shows which plan level fits. Remember that tests and failed runs may also count.\n\n**Compare against time saved**\n\nUse the measurement habit from earlier. If an automation saves a few hours of staff time a month, compare that value against the monthly cost plus your time spent maintaining it. If the numbers do not add up, a simpler approach may be better.\n\n**Ways to keep costs down**\n\n- Put filters early, so unwanted runs stop before using many steps.\n- Combine steps where possible.\n- Use built-in features first, such as Google Forms notifications.\n\n**When to stop**\n\nAn automation is no longer worth keeping when:\n\n- The process it supports has changed or ended.\n- It breaks often and nobody trusts it.\n- It costs more than the time it saves.\n- Nobody on the team understands it any more.\n\nReview your automations every few months. Switching off ones you no longer need is good housekeeping, not failure.",
+        "key_points": [
+          "Zapier counts tasks and Make counts operations; check current pricing pages.",
+          "Estimate monthly usage from volume times steps per run.",
+          "Compare cost plus maintenance against time actually saved.",
+          "Retire automations that no longer earn their keep."
+        ],
+        "try_it": "List every automation you run or plan to run. For each, estimate monthly runs and steps per run, then multiply. Look up the current pricing page of the tool you use to see which plan fits. Note one automation you could simplify, combine or switch off.",
+        "quiz": {
+          "q": "Why is it useful to place filters early in an automation?",
+          "options": [
+            "Runs that should not continue stop before using up extra tasks or operations",
+            "Filters early make the automation look neater",
+            "Filters are only allowed as the first step"
+          ],
+          "answer": 0,
+          "why": "Usage is counted per step. Stopping unwanted runs early avoids paying for steps that would have been wasted."
+        }
+      }
+    ]
+  },
+  "whatsapp": {
+    "summary": "Set up WhatsApp Business with a catalogue, labels, quick replies and a simple FAQ bot that hands over to a person, while respecting customer consent and privacy.",
+    "lessons": [
+      {
+        "title": "WhatsApp Business app or API",
+        "minutes": 10,
+        "body": "Many Kenyan customers prefer to ask questions and order on WhatsApp. There are two main ways for a business to use it, and choosing the right one saves money and frustration.\n\n### The WhatsApp Business app\n\nThe **WhatsApp Business app** is a free app for Android and iPhone. It works much like ordinary WhatsApp but adds business tools: a business profile with hours and location, a product catalogue, labels, quick replies, a greeting message and an away message. You can link a small number of extra devices so more than one person can reply.\n\nIt suits most small businesses, such as a duka, a salon or a freelance photographer, where a few people handle chats by hand.\n\n**The WhatsApp Business Platform (API)**\n\nThe **API**, short for application programming interface, is a way for software to connect to WhatsApp directly. You usually access it through a provider, often called a Business Solution Provider, or through Meta's own cloud service. The API allows:\n\n- Many staff answering from a shared inbox tool\n- Chatbots and automated replies at scale\n- Connections to your CRM or order system\n- Approved message templates for notifications\n\nThe API involves setup, business verification and per-conversation charges set by Meta and your provider. Check their current pricing directly.\n\n**How to decide**\n\nStart with the app unless you have a clear reason not to: high chat volumes, a team that needs a shared inbox, or a need to connect WhatsApp to other systems. Many businesses run happily on the app for years.",
+        "key_points": [
+          "The WhatsApp Business app is free and suits most small businesses.",
+          "The API connects WhatsApp to software, shared inboxes and bots at scale.",
+          "The API needs setup, verification and usage charges; check current pricing.",
+          "Start with the app unless volume or integration needs push you further."
+        ],
+        "try_it": "Write down roughly how many WhatsApp customer chats you or your business handle in a typical day, how many people reply, and whether you need to connect chats to other systems. Based on this lesson, decide whether the app or the API fits, and write one sentence explaining why.",
+        "quiz": {
+          "q": "A small salon with two staff gets a modest number of WhatsApp messages a day. What is the sensible starting point?",
+          "options": [
+            "The WhatsApp Business API with a chatbot",
+            "A personal WhatsApp account",
+            "The free WhatsApp Business app"
+          ],
+          "answer": 2,
+          "why": "The Business app gives a professional profile and useful tools at no cost, which fits a small team handling chats by hand."
+        }
+      },
+      {
+        "title": "Catalogue, labels and quick replies",
+        "minutes": 10,
+        "body": "Three features in the WhatsApp Business app can make you faster and more organised straight away.\n\n### Catalogue\n\nThe **catalogue** is a menu of your products or services inside WhatsApp. Each item can have a photo, name, price, description and code. Customers can browse it and send you an item directly in a chat, so there is no confusion about which product they mean.\n\nTips:\n\n- Use clear, well-lit photos taken on your phone against a plain background.\n- Write short descriptions with sizes, colours or what is included.\n- Keep prices current. A wrong price causes awkward conversations.\n\n**Labels**\n\n**Labels** are coloured tags you add to chats or contacts, such as New customer, Pending payment, Paid, To deliver and Follow up. Say Zawadi's Boutique gets dozens of chats on a Saturday. With labels, she can filter to see only \"Pending payment\" and follow up before close of business.\n\nKeep your label list short and agree with your team what each one means.\n\n**Quick replies**\n\n**Quick replies** are saved messages you trigger with a shortcut. Type \"/\" and choose one, such as:\n\n- /hours for your opening hours and location\n- /pay for your M-Pesa till or paybill details\n- /delivery for delivery areas and how it works\n\nWrite them in a warm, natural tone and add the customer's name when you send. Also set a **greeting message** for first-time chats and an **away message** for after hours, so customers always get a quick response.",
+        "key_points": [
+          "A catalogue lets customers browse and send you exact items.",
+          "Labels help you filter chats by stage, such as pending payment.",
+          "Quick replies save time on questions you answer every day.",
+          "Set greeting and away messages so nobody waits in silence."
+        ],
+        "try_it": "Open WhatsApp Business on your phone, or install it on a spare number. Add three items to the catalogue with photos and prices. Create four labels that match your sales stages. Then write three quick replies for your most common questions and test each one in a chat with a friend.",
+        "quiz": {
+          "q": "What is the main benefit of using labels in WhatsApp Business?",
+          "options": [
+            "They make your profile look more professional to customers",
+            "They let you sort and filter chats by status so follow-ups are not missed",
+            "They automatically reply to customers"
+          ],
+          "answer": 1,
+          "why": "Labels are internal tags. Customers do not see them, but they let you filter chats by stage and keep track of what needs action."
+        }
+      },
+      {
+        "title": "Chatbots with a human hand-off",
+        "minutes": 12,
+        "body": "A **chatbot** is software that replies to messages automatically. A good WhatsApp bot answers the common questions instantly and passes everything else to a real person. A bad one traps customers in loops.\n\n### What a bot can do well\n\n- Share opening hours, location and delivery areas\n- Show a menu of options, such as 1 for prices, 2 for orders, 3 to speak to someone\n- Collect basic details before a staff member takes over\n- Give order status if it is connected to your system\n\nBots need the WhatsApp Business API, usually through a provider's chatbot builder.\n\n**Design the hand-off first**\n\nThe **hand-off** is when the bot passes the chat to a person. Plan it carefully:\n\n- Offer \"talk to a person\" in every menu, not just at the end.\n- Hand off automatically if the bot fails to understand twice, or if the customer seems upset.\n- Pass the conversation history to the staff member so the customer does not repeat themselves.\n- Be honest about timing outside working hours: \"Our team will reply when we open at 8am.\"\n\n**Write and test the FAQ**\n\nList the ten questions customers ask most, using your quick replies and chat history. Write a clear answer for each. Say Amani Pharmacy's bot handles opening hours and branch locations but always hands medicine questions to a pharmacist.\n\nTest the bot yourself with real-style messages, including spelling mistakes and Sheng. Review chats weekly and improve the answers where people got stuck.",
+        "key_points": [
+          "A good bot answers common questions and hands everything else to a person.",
+          "Offer a way to reach a human at every step.",
+          "Hand off automatically when the bot fails or the customer is upset.",
+          "Build from your real top questions and review chats every week."
+        ],
+        "try_it": "Scroll through your recent WhatsApp chats or emails and list the ten questions customers ask most. Write a short answer for each. Then sketch a simple bot menu on paper with three or four options, making sure one option is \"talk to a person\" and noting when the bot should hand off.",
+        "quiz": {
+          "q": "A customer has typed two messages the bot did not understand. What should a well-designed bot do?",
+          "options": [
+            "Repeat the main menu until the customer picks a number",
+            "End the conversation politely",
+            "Hand the chat to a person and let the customer know"
+          ],
+          "answer": 2,
+          "why": "Repeated misunderstanding is a clear sign the bot cannot help. Handing off to a person avoids frustrating loops and keeps the customer."
+        }
+      },
+      {
+        "title": "Opt-in, privacy and spam rules",
+        "minutes": 10,
+        "body": "WhatsApp feels personal, which is why customers trust it. Messaging people who did not ask to hear from you quickly breaks that trust and can get your number restricted or banned by WhatsApp.\n\n### Opt-in means permission\n\n**Opt-in** means the customer has clearly agreed to receive messages from you. Good ways to get it:\n\n- A tick box on your order form: \"Send me order updates and offers on WhatsApp\"\n- The customer messaging you first, for example from a sign in your shop\n- Asking at checkout and recording the answer\n\nKeep a simple record in your sheet of who opted in, when and how. Make it easy to **opt out**: tell customers they can reply STOP, and honour it promptly.\n\n**Avoid spam behaviour**\n\n- Do not add people to broadcast lists or groups without permission.\n- Do not buy or borrow contact lists.\n- Send offers that are relevant and not too frequent.\n- Use **broadcast lists** rather than groups for announcements, so customers do not see each other's numbers.\n\nWhatsApp's own Business and Commerce policies set rules on what you may send and sell. Read them before running promotions.\n\n**Protect customer data**\n\nCustomer names, numbers and order details are personal data. Collect only what you need, limit who can see chats, and avoid sharing customer screenshots in staff groups. Kenya's Data Protection Act applies to how businesses handle personal data.\n\nThis lesson gives general good practice only. Confirm your specific obligations with the Office of the Data Protection Commissioner's guidance or a qualified lawyer.",
+        "key_points": [
+          "Only message customers who have clearly agreed to hear from you.",
+          "Record opt-ins and make opting out easy.",
+          "Never buy contact lists or add people to groups without permission.",
+          "Treat chats as personal data and limit who can see them."
+        ],
+        "try_it": "Look at how your business currently collects WhatsApp numbers. Write one opt-in sentence you could add to an order form or shop sign, and one opt-out line for your broadcast messages. Then add an \"Opted in\" column with a date to your customer sheet and fill it for the customers you know agreed.",
+        "quiz": {
+          "q": "Which is the best way to send a promotion to customers who have opted in?",
+          "options": [
+            "Use a broadcast list so each person receives it privately",
+            "Add them all to a WhatsApp group so they can chat with each other",
+            "Send it to every number in your phone contacts"
+          ],
+          "answer": 0,
+          "why": "A broadcast list delivers privately to people who saved your number, without exposing customers' numbers to each other or messaging people who never agreed."
+        }
+      }
+    ]
+  },
+  "apps": {
+    "summary": "Plan, build and hand over a small no-code app your team can use for requests, approvals or stock.",
+    "lessons": [
+      {
+        "title": "Choosing a no-code builder",
+        "minutes": 12,
+        "body": "A **no-code builder** lets you create a working app, with screens, buttons and forms, without writing programming code. For internal tools such as leave requests, purchase approvals or stock counts, these can replace messy WhatsApp threads and paper books.\n\n### Common options\n\n- **Google AppSheet**: builds apps on top of Google Sheets or other data. A natural fit if your team already lives in Google Workspace.\n- **Microsoft Power Apps**: works closely with Excel, SharePoint and Teams. Often available to organisations already on Microsoft 365.\n- **Glide**: turns a spreadsheet into a clean mobile-friendly app quickly.\n- **Airtable**: a spreadsheet-database hybrid with forms, views and simple interfaces.\n\nEach changes its features and pricing over time, so check current details on their websites.\n\n**Questions to ask before choosing**\n\n- **Where does your data live today?** Choose a tool that connects easily to it.\n- **Who will use it, and on what device?** Field staff on phones need a mobile-first app.\n- **How many users?** Many tools charge per user, which adds up as the team grows.\n- **Does it work with poor connectivity?** Some apps support offline use and sync later, which helps staff in areas with weak network.\n- **Who will maintain it?** Pick something a colleague can learn too.\n\n**Start small**\n\nSay Tumaini Distributors wants a stock app for three branches. Rather than designing everything, they pick one job, recording stock received, and build that first. Try two tools with a free trial on the same small task, then choose the one your team finds easiest.",
+        "key_points": [
+          "No-code builders create real apps with screens and forms, no programming needed.",
+          "Choose based on where your data lives and the devices your team uses.",
+          "Check per-user costs, offline support and who will maintain it.",
+          "Trial two tools on one small task before committing."
+        ],
+        "try_it": "Pick one internal task your team handles on paper or WhatsApp, such as leave requests or stock received. Answer the five questions in this lesson for that task. Then open free trials of two builders, for example AppSheet and Glide, and note which connects most easily to your existing data.",
+        "quiz": {
+          "q": "Your field team works mostly on phones in areas with weak network. What should weigh heavily in your choice?",
+          "options": [
+            "Whether the builder has the most features",
+            "Mobile-friendly design and offline support with later syncing",
+            "Whether the builder offers 3D charts"
+          ],
+          "answer": 1,
+          "why": "If staff are on phones with patchy network, an app that works offline and syncs later is more useful than a long feature list."
+        }
+      },
+      {
+        "title": "Data, screens and roles",
+        "minutes": 12,
+        "body": "Every internal app has three parts: the **data** it stores, the **screens** people use, and the **roles** that decide who can do what. Get these right on paper first and building becomes much easier.\n\n### Data\n\nThink in **tables**, each like a tab in a spreadsheet. A simple request app might have:\n\n- **Requests**: ID, date, requester, item, quantity, reason, status\n- **Staff**: name, email, branch, role\n- **Items**: code, name, unit, current stock\n\nLink tables using IDs or emails rather than retyping names. A request then points to a staff member, and the app can look up their branch automatically. This is the same idea as XLOOKUP in a spreadsheet.\n\n**Screens**\n\nDesign only the screens people really need:\n\n- A **form** to submit a new request\n- A **list** of \"my requests\" with their status\n- A **detail** view to see one request in full\n- For managers, a list filtered to \"waiting for my approval\"\n\nSketch them on paper or in a notes app first. Keep each screen focused on one job, with big buttons that are easy to tap on a phone.\n\n**Roles**\n\nA **role** is a group of users with the same permissions. Typical roles are staff, manager and admin. Staff see and create their own requests; managers see their branch; admins see everything and can change settings.\n\nSay Upendo Clinic's nurses request supplies, the head nurse approves, and only the store manager can mark items issued. Writing those roles down before building avoids people seeing or changing things they should not.",
+        "key_points": [
+          "Plan the tables your app will store and link them with IDs or emails.",
+          "Build only the screens people need, each focused on one job.",
+          "Roles decide who can see, create, approve or change records.",
+          "Sketch data, screens and roles on paper before building."
+        ],
+        "try_it": "For the task you chose earlier, write down the tables you need and the columns in each. Sketch three screens on paper: a form, a list and a detail view. Then list the roles involved and, for each role, what they can see and do. Share the sketch with one future user for feedback.",
+        "quiz": {
+          "q": "Why link a request to a staff member by email or ID instead of typing their name each time?",
+          "options": [
+            "So the app can look up details like branch reliably and avoid spelling mismatches",
+            "Emails look more professional than names",
+            "Because no-code builders cannot store names"
+          ],
+          "answer": 0,
+          "why": "A unique ID or email connects records reliably and lets the app pull related details automatically, while typed names drift in spelling."
+        }
+      },
+      {
+        "title": "Approvals and notifications",
+        "minutes": 12,
+        "body": "Approvals are where internal tools often save the most time. Instead of a request sitting in someone's WhatsApp, the app moves it clearly from one person to the next.\n\n### Design the approval flow\n\nUse a **status** column to track each stage, for example:\n\n1. Submitted\n2. Approved or Rejected by the manager\n3. Issued or Purchased\n4. Closed\n\nDecide the rules in plain words. \"Requests below a set amount go to the branch manager. Larger ones also need the finance lead.\" The amount is your decision; write it down so everyone knows. Only certain roles should be able to change each status.\n\n**Notifications**\n\nPeople need a nudge when something needs their attention:\n\n- When a request is submitted, notify the approver.\n- When it is approved or rejected, notify the requester, with the reason if rejected.\n- When it has waited too long, send a reminder.\n\nMost builders can send emails or push notifications on their own. AppSheet has automation features, Power Apps works with **Power Automate**, and tools like Zapier or Make can connect other builders to email, Slack or Teams.\n\n**Keep a record**\n\nStore who approved, when, and any comment. This **audit trail** helps when questions come up later, such as why a purchase went ahead.\n\nSay Neema's Bakery uses an app for ingredient purchases. The supervisor approves on her phone between deliveries, and the buyer gets an alert instantly instead of waiting for a call stuck in traffic. Test the full flow with real people before launch, including a rejection.",
+        "key_points": [
+          "Track each request with a clear status column.",
+          "Write approval rules in plain words before building them.",
+          "Notify the next person at each stage and remind on delays.",
+          "Record who approved, when and why as an audit trail."
+        ],
+        "try_it": "Write the approval rules for your chosen task in three or four plain sentences. List each status a request moves through and who can change it. Then note which notification each person should get and when. If you have a builder trial open, set up one notification and test it.",
+        "quiz": {
+          "q": "Why should an approval app record who approved each request and when?",
+          "options": [
+            "To make the app look busy",
+            "Because notifications cannot be sent without it",
+            "So there is an audit trail to answer questions about decisions later"
+          ],
+          "answer": 2,
+          "why": "An audit trail shows who decided what and when, which resolves disputes and supports accountability without relying on memory."
+        }
+      },
+      {
+        "title": "Handing it over and keeping it running",
+        "minutes": 10,
+        "body": "An app that only its builder understands is fragile. If you go on leave or change jobs, it can quickly stop working. Plan the handover from day one.\n\n### Launch carefully\n\n- **Pilot first**: start with a small group, such as one branch, for a couple of weeks.\n- **Train in short sessions**: show people how to do their one or two main tasks on their own phones.\n- **Write a one-page guide** with screenshots, using the SOP habits from the first course.\n- **Collect feedback**: a simple form or a chat where users report problems and ideas.\n\n**Ownership**\n\nName a **primary owner** and a **backup** who both have admin access and know how the app works. Make sure the app and its data sit in a business account, not anyone's personal one.\n\n**Keeping it running**\n\nSet a short monthly check:\n\n- Remove users who have left and adjust roles for people who changed jobs.\n- Look for errors in automations and notifications.\n- Back up the data, for example by exporting the main tables.\n- Review whether costs still match the number of users.\n\nKeep a simple **change log**, a dated list of what was changed and why. Before making big changes, test them in a copy of the app rather than the live version.\n\nSay Pamoja SACCO's original app builder moves on. The backup owner, guide and change log keep the app running smoothly. That is the real sign of a successful internal tool: it outlives the person who built it.",
+        "key_points": [
+          "Pilot with a small group and train people on their main tasks.",
+          "Name a primary owner and a backup, using business accounts.",
+          "Run a monthly check on users, errors, backups and costs.",
+          "Keep a change log and test big changes in a copy first."
+        ],
+        "try_it": "Write a one-page handover note for an app, automation or spreadsheet you look after. Include what it does, where the data lives, who the owner and backup are, how to add or remove users, and a short monthly checklist. Share it with your backup person and ask them to try one task using only the note.",
+        "quiz": {
+          "q": "What is the best sign that an internal app has been handed over well?",
+          "options": [
+            "It has the most features of any app in the company",
+            "It keeps running smoothly when the original builder is away or leaves",
+            "Only the builder is allowed to change it"
+          ],
+          "answer": 1,
+          "why": "A well-handed-over app has a trained backup owner, documentation and routines, so it does not depend on one person."
+        }
+      }
+    ]
+  }
+}

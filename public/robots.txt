@@ -1,0 +1,10 @@
+User-agent: *
+Allow: /
+Disallow: /home
+Disallow: /account
+Disallow: /trainer
+Disallow: /admin
+Disallow: /certificate/
+Disallow: /reset-password
+
+Sitemap: https://learn.yankee-solutions.com/sitemap.xml

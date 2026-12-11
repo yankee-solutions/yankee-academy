@@ -1,0 +1,560 @@
+{
+  "brand": {
+    "summary": "You will be able to write a clear brand promise and voice, pick simple colours and type, and apply them consistently on a one-page brand sheet.",
+    "lessons": [
+      {
+        "title": "What a brand is, and is not",
+        "minutes": 10,
+        "body": "Many people think a brand is a logo. A logo is only a small part. Your **brand** is what people expect and feel when they hear your name. It is the memory customers carry after dealing with you.\n\nThink of two dukas on the same street. Both sell bread, milk and airtime. One owner greets you by name, keeps the shop clean and always has change for M-Pesa. The other is often closed and sometimes overcharges. Neither has a fancy logo, but each already has a brand in the minds of the neighbours.\n\n### What a brand is not\n\n- **Not just a logo or colours.** These are tools that help people recognise you.\n- **Not a slogan you invent and forget.** If your words say \"fast service\" but customers wait an hour, the waiting becomes your brand.\n- **Not only for big companies.** A boda rider, a tutor or a freelance designer has a brand too.\n\nA brand is built from three things working together: what you **promise**, how you **behave** every day, and how you **look and sound**. When these match, people trust you faster and recommend you more easily.\n\nSo the real question is not \"What should my logo look like?\" It is \"What do I want people to say about me when I am not in the room?\" Answer that first. The design work in the next lessons will follow from it.",
+        "key_points": [
+          "A brand is what people expect and feel about you, not just your logo.",
+          "Behaviour shapes your brand more than design does.",
+          "Small businesses and individuals have brands too.",
+          "Start with what you want people to say about you."
+        ],
+        "try_it": "Send a short WhatsApp message to three customers or friends asking: \"What three words come to mind when you think of my business (or me at work)?\" Write their answers down. Compare them with the three words you would like people to use. Note where they match and where they differ. This gap is your starting point for the brand sheet.",
+        "quiz": {
+          "q": "A salon has a beautiful new logo, but clients often wait long past their booking time. What is most likely shaping the salon's brand right now?",
+          "options": [
+            "The new logo, because it is the first thing people see",
+            "The long waiting times, because experience shapes what people remember",
+            "The salon's colours, because they appear on every sign"
+          ],
+          "answer": 1,
+          "why": "A brand lives in people's memory of their experience. Repeated waiting will shape what clients say far more than a logo can."
+        }
+      },
+      {
+        "title": "Your promise and your voice",
+        "minutes": 10,
+        "body": "Once you know what you want people to say about you, turn it into two short tools: a **brand promise** and a **brand voice**.\n\nA **brand promise** is one sentence that tells customers what they can always count on from you. It should be simple, true and something you can keep every single day. For example, Wanjiru's Salon might promise: \"Neat, long-lasting braids, finished on the time we agree.\" Notice it is specific. \"Quality service\" is not a promise, because everyone says it.\n\nA good promise passes three tests:\n\n- **Is it true today?** Do not promise what you cannot deliver.\n- **Does the customer care?** It should solve a real worry, like lateness or poor quality.\n- **Is it different?** It should help someone choose you over the shop next door.\n\n### Finding your voice\n\nYour **voice** is the personality in your words: in WhatsApp replies, captions, signs and invoices. Describe it with three adjectives, then add what each one does *not* mean. For example: \"Friendly, but not silly. Confident, but not boastful. Clear, but not cold.\"\n\nVoice also covers practical choices. Do you write in English, Kiswahili, Sheng or a mix? Do you use customers' first names? Do you use emojis in replies? Decide once, write it down, and anyone who answers your phone can sound like you.\n\nYou can ask ChatGPT, Claude or Gemini to suggest promise options, but test every suggestion against the three questions above.",
+        "key_points": [
+          "A brand promise is one specific sentence you can keep every day.",
+          "Test your promise: true, valued by customers, and different.",
+          "Describe your voice with three adjectives and what each does not mean.",
+          "Write the voice down so others can use it."
+        ],
+        "try_it": "Write three versions of your brand promise in one sentence each. Test each against the three questions: true, cared about, different. Keep the strongest. Then pick three voice adjectives and add a \"but not\" for each. Rewrite one recent WhatsApp reply to a customer using that voice and compare the two versions.",
+        "quiz": {
+          "q": "Which of these is the strongest brand promise for a small hardware shop?",
+          "options": [
+            "\"We offer quality products and great service.\"",
+            "\"The best hardware shop in Kenya.\"",
+            "\"If we do not have the part, we will tell you where to find it the same day.\""
+          ],
+          "answer": 2,
+          "why": "It is specific, it solves a real customer worry and the shop can keep it. The other two are vague claims every competitor could make."
+        }
+      },
+      {
+        "title": "Colours, type and a simple logo",
+        "minutes": 10,
+        "body": "Now you can give your brand a look. Keep it simple. A small business needs a few choices made well, not a big design system.\n\n### Colours\n\nPick **one main colour**, **one accent colour** and a **neutral** (such as white, off-white or dark grey). The main colour does most of the work on signs, posts and your WhatsApp Business profile. The accent highlights important things like prices or a \"Book now\" button.\n\nChoose colours that suit your promise. A calm spa might lean towards soft greens; a busy phone repair stall might use a strong, bright colour that stands out from across the street. Check that text is easy to read on your colours, especially on a phone screen in sunlight.\n\nWrite down the exact colour codes (called **hex codes**, like #1F6F5C) so every printer and designer uses the same shade.\n\n### Type\n\n**Type** means the fonts you use. Pick two at most: one for headings and one for body text. Free options in Canva and Google Fonts are enough. Choose fonts that are easy to read on small screens.\n\n### A simple logo\n\nA good small-business logo is your name in your chosen font and colour, perhaps with one simple shape. It should still be readable when shrunk to a WhatsApp profile picture. Avoid fine details and many colours.\n\nCanva has logo templates, and AI image tools can give you ideas, but simplify whatever you get. Before you print anything, look at your logo tiny, in black and white, and on a dark background.",
+        "key_points": [
+          "Use one main colour, one accent and a neutral.",
+          "Record exact hex codes so every use matches.",
+          "Two fonts at most, chosen for easy reading on phones.",
+          "A logo must still work tiny, in one colour."
+        ],
+        "try_it": "Open Canva on your phone or laptop. Choose your main, accent and neutral colours and note their hex codes. Pick a heading font and a body font. Make a simple text logo with your business name, then shrink it to WhatsApp profile size and check it in black and white. Save it as a draft.",
+        "quiz": {
+          "q": "Why should you test your logo at a very small size?",
+          "options": [
+            "Because it will often appear small, such as on a WhatsApp profile picture or a receipt",
+            "Because small logos cost less to print",
+            "Because larger logos are not allowed on social media"
+          ],
+          "answer": 0,
+          "why": "Much of your logo's life will be at small sizes on phones and receipts. If it cannot be read there, it will not do its job."
+        }
+      },
+      {
+        "title": "Using it the same way everywhere",
+        "minutes": 10,
+        "body": "A brand only works if people meet the same thing every time. This is called **consistency**. If your signboard is blue, your Instagram is pink and your receipts use a different name, customers struggle to recognise you, and you look less trustworthy.\n\n### Make a one-page brand sheet\n\nPut everything from this course on one page:\n\n- Your brand promise in one sentence\n- Your three voice words, each with its \"but not\"\n- Your colours with hex codes\n- Your two fonts\n- Your logo, plus a one-colour version\n- Two or three \"do and don't\" examples, like \"Do greet customers by name. Don't use all capital letters.\"\n\nSave it as a PDF and keep it in your phone. Share it with anyone who designs for you, prints for you or answers your customers.\n\n### List every touchpoint\n\nA **touchpoint** is any place a customer meets your brand. For a small business, this often includes your WhatsApp Business profile and catalogue, Google Business Profile, social media pages, shop sign, price lists, receipts, delivery bags, and even how staff answer the phone.\n\nGo through each one and ask: does this match the brand sheet? Fix the easy things first, like profile pictures, business descriptions and your name spelled the same way everywhere.\n\nConsistency does not mean being boring. Your posts can change every day. What stays the same is the promise, the voice, and the look that makes people say, \"Ah, that is Baraka Hardware.\"",
+        "key_points": [
+          "Consistency helps people recognise and trust you.",
+          "Keep a one-page brand sheet and share it with helpers.",
+          "List every touchpoint and check it against the sheet.",
+          "Fix quick wins first: name, profile picture, description."
+        ],
+        "try_it": "Build your one-page brand sheet in Canva or Google Docs using the list in this lesson. Then list at least six touchpoints where customers meet your business. Check each against the sheet and fix one inconsistency today, such as updating your WhatsApp Business profile picture or description.",
+        "quiz": {
+          "q": "Your business name is spelled differently on your Google Business Profile, your sign and your WhatsApp profile. What is the main risk?",
+          "options": [
+            "Your posts will automatically get less reach",
+            "Customers may struggle to find and recognise you, which weakens trust",
+            "You will be blocked from running ads"
+          ],
+          "answer": 1,
+          "why": "Inconsistent names confuse customers and make you harder to find and trust. Consistency is about recognition, not about platform rules."
+        }
+      }
+    ]
+  },
+  "social": {
+    "summary": "You will be able to plan, write and schedule a month of social media posts using content pillars, batching, strong hooks and free scheduling tools.",
+    "lessons": [
+      {
+        "title": "Content pillars and formats",
+        "minutes": 10,
+        "body": "Many business owners open Instagram or Facebook, stare at the screen and think, \"What do I post today?\" A **content system** removes that daily stress. It starts with **content pillars**.\n\nA content pillar is a theme you return to again and again. Most small businesses do well with three to five. For a bakery called Mama Njeri's Bakes, the pillars might be:\n\n- **Show the product:** fresh cakes, new flavours, close-ups\n- **Behind the scenes:** early morning baking, packing orders\n- **Teach something:** how to store a cake, choosing a cake size\n- **Customer stories:** happy birthdays, reviews (with permission)\n- **Offers and how to buy:** prices, ordering on WhatsApp, delivery areas\n\nPillars keep you balanced. If every post is \"Buy now,\" people stop paying attention. If nothing ever tells them how to buy, they enjoy your posts but never order.\n\n### Choose your formats\n\nA **format** is the shape a post takes. Common ones are a single photo, a carousel (several slides people swipe), a short video or Reel, a Status update on WhatsApp, a text post, and a poll or question.\n\nMatch formats to pillars. Behind-the-scenes works well as short video. Teaching often suits a carousel. Offers can be a clear photo with the price.\n\nStart with formats you can produce comfortably on your phone. A simple post you publish is worth more than a perfect one stuck in your head.",
+        "key_points": [
+          "Content pillars are three to five themes you return to.",
+          "Balance selling posts with useful and human posts.",
+          "A format is the shape of a post: photo, carousel, video, poll.",
+          "Start with formats you can actually make on your phone."
+        ],
+        "try_it": "Write down four content pillars for your business or personal brand. Under each, list three post ideas. Next to each idea, note a format: photo, carousel, short video, Status or poll. You now have twelve ideas, which is exactly what you need for this course project.",
+        "quiz": {
+          "q": "Why do content pillars help a small business post more consistently?",
+          "options": [
+            "They guarantee more followers each month",
+            "They replace the need to talk about prices",
+            "They give you ready themes, so you are not starting from zero each day"
+          ],
+          "answer": 2,
+          "why": "Pillars are a planning tool. They remove the blank-page problem, though they do not guarantee any particular result."
+        }
+      },
+      {
+        "title": "Batching a month in a day",
+        "minutes": 10,
+        "body": "**Batching** means doing similar tasks together in one block of time instead of scattering them across the month. It is how busy people keep posting without it eating every evening.\n\nThink of a matatu stage. It is faster to fill a vehicle and go than to leave each time one passenger arrives. Content works the same way: once your camera, lighting and ideas are ready, making ten posts is not ten times harder than making one.\n\n### A simple batching day\n\n1. **Plan (1 hour).** Open a Google Sheet with columns: date, pillar, format, idea, caption, status. Fill in the month using your pillars.\n2. **Shoot (2 hours).** Take all your photos and short clips together. Change outfits, backgrounds or products between shots so they do not all look the same.\n3. **Write (1 to 2 hours).** Draft every caption. AI tools like ChatGPT, Claude or Gemini can help you start, but edit everything into your own voice and check facts and prices.\n4. **Design (1 hour).** Make any graphics in Canva using your brand colours and fonts.\n5. **Schedule (30 minutes).** Load posts into a scheduling tool, which we cover later in this course.\n\nThese times are only a guide. Your first batching day will be slower, and that is normal.\n\n### Leave room for real life\n\nKeep a few open slots each week for timely posts: a customer's great review, a new stock arrival, or a public holiday. Batching gives you a base, not a cage.",
+        "key_points": [
+          "Batching means doing similar tasks together in one block.",
+          "Plan, shoot, write, design, then schedule.",
+          "Track the month in a simple Google Sheet calendar.",
+          "Leave open slots for timely, real-life posts."
+        ],
+        "try_it": "Create a Google Sheet with columns for date, pillar, format, idea, caption and status. Fill in the next 30 days with posting days you can realistically manage, such as three a week. Put your twelve ideas from the last lesson into the slots. Then block a half-day in your calendar this week for shooting.",
+        "quiz": {
+          "q": "What is the main benefit of batching your content?",
+          "options": [
+            "You save time and energy by setting up once and producing many posts",
+            "Platforms show batched posts to more people",
+            "You no longer need to reply to comments"
+          ],
+          "answer": 0,
+          "why": "Setting up, getting into the right mindset and gathering materials takes effort. Batching means you pay that cost once for many posts."
+        }
+      },
+      {
+        "title": "Hooks and captions",
+        "minutes": 10,
+        "body": "People scroll fast. The first line of your caption, or the first second of your video, decides whether they stop. That opening is called the **hook**.\n\n### Hooks that work\n\nA good hook makes the reader curious or speaks to a problem they already have. Some patterns:\n\n- **A question:** \"Does your cake sink in the middle?\"\n- **A bold, honest statement:** \"Most people order the wrong cake size.\"\n- **A number:** \"Three things to check before you buy a second-hand phone.\"\n- **A quick story:** \"A customer walked in at 7am with a cracked screen and an interview at 9.\"\n\nAvoid hooks that trick people. If the post does not deliver what the hook promised, people learn not to trust you.\n\n### Writing the rest of the caption\n\nAfter the hook, give the value: the tip, the story or the product details. Keep paragraphs short, because most people read on a phone. Use your brand voice.\n\nEnd with a clear **call to action (CTA)**, which tells people what to do next: \"Send us a WhatsApp to order,\" \"Save this for later,\" or \"Tell us your favourite flavour in the comments.\" One CTA per post is usually enough.\n\n### Using AI for captions\n\nPaste your idea into ChatGPT, Claude or Gemini and ask for five hook options in your voice. Pick the best and edit it. Always check that prices, dates and claims are correct, and make sure it sounds like you, not like a robot.",
+        "key_points": [
+          "The hook is the first line or second that makes people stop.",
+          "Hooks can be questions, honest bold statements, numbers or stories.",
+          "Short paragraphs, then one clear call to action.",
+          "Use AI for options, then edit for accuracy and voice."
+        ],
+        "try_it": "Take three post ideas from your calendar. For each, write three different hooks using the patterns in this lesson. Ask an AI tool for three more if you are stuck. Choose the best hook, then write the full caption with one clear call to action. Read each out loud to check it sounds like you.",
+        "quiz": {
+          "q": "A post's hook promises \"the secret to free delivery,\" but the post only advertises a paid delivery service. What is the likely effect over time?",
+          "options": [
+            "More sales, because people clicked",
+            "People learn your hooks cannot be trusted and stop paying attention",
+            "No effect, because people forget hooks quickly"
+          ],
+          "answer": 1,
+          "why": "Misleading hooks may get a click once, but they damage trust. Honest hooks protect your brand and keep people reading."
+        }
+      },
+      {
+        "title": "Scheduling tools",
+        "minutes": 10,
+        "body": "A **scheduling tool** lets you prepare posts in advance and set the date and time they go live. Once your batching day is done, scheduling means your posts keep going out even when you are busy in the shop, stuck in Nairobi traffic or travelling upcountry.\n\n### Common options\n\n- **Meta Business Suite** (free from Meta) schedules posts and stories to Facebook and Instagram. It is a natural starting point for most small businesses.\n- **LinkedIn** lets you schedule posts directly when you create them.\n- **Other tools** such as Buffer, Later or Hootsuite manage several platforms in one place. Check their current plans and features yourself before choosing.\n- **WhatsApp Status** cannot be fully scheduled in the normal app, so plan those in your sheet and post them by hand.\n\n### Good scheduling habits\n\n- **Post when your audience is active.** Instagram and Facebook give insights on when your followers are online. Use your own data rather than general advice.\n- **Double-check before you schedule.** Look at spelling, prices, links and image cropping on a phone preview.\n- **Do not set and forget.** Scheduled posts still need you. Reply to comments and messages, especially questions about price or ordering.\n- **Watch the news.** If something serious happens in the country, pause cheerful scheduled posts.\n\nAt the end of the month, look at which posts got the most saves, shares, comments and enquiries. Keep what works in next month's plan and drop what does not.",
+        "key_points": [
+          "Scheduling tools publish your posts at set times.",
+          "Meta Business Suite covers Facebook and Instagram for free.",
+          "Check every post on a phone preview before scheduling.",
+          "Scheduled posts still need you to reply and review results."
+        ],
+        "try_it": "Open Meta Business Suite (or the scheduling feature of your main platform). Check your insights to see when your followers are most active. Schedule three posts from your calendar for this week at those times. Then set a daily phone reminder to spend ten minutes replying to comments and messages.",
+        "quiz": {
+          "q": "You have scheduled a week of cheerful promotional posts, and a serious national tragedy happens. What should you do?",
+          "options": [
+            "Leave them, since they were planned in advance",
+            "Delete your account until things calm down",
+            "Pause or reschedule them and review the tone before they go out"
+          ],
+          "answer": 2,
+          "why": "Scheduled posts do not know what is happening around them. Pausing shows care and protects your brand from seeming careless."
+        }
+      }
+    ]
+  },
+  "video": {
+    "summary": "You will be able to plan, shoot, edit and caption short vertical videos on your phone that look clear, sound clean and get to the point.",
+    "lessons": [
+      {
+        "title": "Framing, light and sound",
+        "minutes": 10,
+        "body": "You do not need an expensive camera to make good short videos. A modern phone is enough if you get three basics right: **framing**, **light** and **sound**.\n\n### Framing\n\nMost short video today is **vertical** (9:16), filling the phone screen. Hold your phone upright. Wipe the lens with a soft cloth first; a smudged lens is the most common cause of blurry videos.\n\nUse the **rule of thirds**: turn on the grid in your camera settings and place your eyes or your product on the top third line rather than dead centre. Keep your head near the top of the frame, leaving room at the bottom for captions. Hold the phone steady by resting it on a stack of books, a shelf or a cheap tripod.\n\n### Light\n\nLight matters more than the phone. Face a window so daylight falls on your face or product. Avoid standing with a bright window behind you, or you will become a dark shadow. Midday sun outside can be harsh, so look for open shade, like under a verandah.\n\n### Sound\n\nPeople will forgive average pictures but not bad sound. Record in a quiet room, away from traffic, generators and echoing walls. Soft things like curtains, sofas and clothes reduce echo. Keep the phone close to your mouth, or use a simple clip-on microphone if you have one.\n\nBefore a full shoot, record a ten-second test, play it back with earphones and fix what you notice.",
+        "key_points": [
+          "Shoot vertical, clean the lens and keep the phone steady.",
+          "Use the grid and leave space at the bottom for captions.",
+          "Face the light source; avoid bright windows behind you.",
+          "Good sound matters more than perfect pictures."
+        ],
+        "try_it": "Wipe your phone lens and turn on the camera grid. Record three ten-second clips of yourself saying one sentence about your business: one facing a window, one with the window behind you, and one in a different room. Watch them with earphones and note which has the best light and sound.",
+        "quiz": {
+          "q": "Your video looks fine but has loud echo and traffic noise. What is the best first fix?",
+          "options": [
+            "Move to a quieter room with soft furnishings and keep the phone closer",
+            "Add a filter to make the picture brighter",
+            "Shoot horizontally instead of vertically"
+          ],
+          "answer": 0,
+          "why": "Sound problems need sound solutions: a quieter space, soft surfaces and a closer microphone. Picture changes do not fix noise."
+        }
+      },
+      {
+        "title": "Scripts and hooks",
+        "minutes": 10,
+        "body": "Short videos feel natural when they are planned. A simple script stops you rambling and helps you finish in about 30 seconds.\n\n### A simple 30-second structure\n\n1. **Hook (first 2 to 3 seconds).** Say or show something that makes people stop scrolling. \"This is why your phone battery dies before lunch.\" Or show the most interesting moment first, like the finished hairstyle before the process.\n2. **Value (about 20 seconds).** Deliver what the hook promised: one tip, one demonstration or one short story. Stick to one idea per video.\n3. **Call to action (last few seconds).** Tell people what to do: \"Follow for more tips,\" or \"WhatsApp us to book.\"\n\n### Write the way you speak\n\nWrite short sentences you can say in one breath. Read the script aloud and cut every word you trip over. A 30-second script is shorter than most people expect, so time yourself.\n\nYou do not have to memorise it. Record line by line and join the clips later, or put the script on a laptop just behind the phone.\n\n### Get help from AI\n\nTell ChatGPT, Claude or Gemini your topic, audience and voice, and ask for a 30-second script with three hook options. Then rewrite it in your own words. Viewers can tell when someone is reading stiff text that is not theirs.\n\nPlan three scripts at once. It is the same batching idea from social content.",
+        "key_points": [
+          "Structure: hook, one idea of value, call to action.",
+          "The first two to three seconds decide if people stay.",
+          "Write short sentences you can say in one breath.",
+          "Use AI to draft, then rewrite in your own words."
+        ],
+        "try_it": "Pick three questions customers often ask you. For each, write a 30-second script: a hook, one clear answer, and a call to action. Read each aloud with a timer on your phone. Cut words until each fits within 30 seconds and sounds like your normal speaking voice.",
+        "quiz": {
+          "q": "Your 30-second video tries to cover five tips. What is the most likely problem?",
+          "options": [
+            "It will be too short for most platforms",
+            "Each tip gets rushed, so viewers remember none of them clearly",
+            "The hook will automatically be weaker"
+          ],
+          "answer": 1,
+          "why": "Short video works best with one clear idea. Packing in five tips usually makes each one rushed and hard to remember."
+        }
+      },
+      {
+        "title": "Editing in CapCut",
+        "minutes": 10,
+        "body": "**CapCut** is a free video editing app for phones and computers that many creators use for short video. Some features need a paid plan, but the basics are enough for this course. Other editors, such as the ones built into Instagram or your phone's gallery, work in a similar way.\n\n### A simple editing flow\n\n1. **New project.** Open CapCut, tap New project and select your clips in order.\n2. **Set the ratio.** Choose 9:16 for vertical video.\n3. **Trim.** Cut the dead air at the start and end of every clip, including the moment you reach to press record. Tight edits keep viewers watching.\n4. **Split and delete.** Use Split to cut out mistakes, long pauses and \"ehh\" moments.\n5. **Check sound.** Adjust volume so your voice is clear. If you add background music, keep it low under speech. Use music that the app or platform offers for business use, because some popular songs are not allowed in business content.\n6. **Add text.** Put a short title on screen in the first seconds to support your hook. Use your brand font and colours if available.\n7. **Export.** Export in good quality, such as 1080p, and save to your phone.\n\n### Keep it simple\n\nSkip most effects and stickers. Clean cuts usually look more professional.\n\n### Watch it like a stranger\n\nBefore posting, watch your video once with sound off and once with sound on. Ask: would I keep watching if I did not know this person? If the answer is no, trim more.",
+        "key_points": [
+          "Set 9:16, then trim dead air from every clip.",
+          "Split and delete mistakes and long pauses.",
+          "Keep music low and use music allowed for business use.",
+          "Clean cuts beat lots of effects; watch it like a stranger."
+        ],
+        "try_it": "Install CapCut (or use your phone's built-in editor). Record one of your scripts from the last lesson in short clips. Import them, set the ratio to 9:16, trim the start and end of every clip, split out mistakes and add a short on-screen title. Export it and watch it once without sound.",
+        "quiz": {
+          "q": "Why should you trim the first and last moments of each clip?",
+          "options": [
+            "It makes the file size smaller so it uploads faster",
+            "It is required before CapCut will export",
+            "It removes dead air, which keeps viewers watching"
+          ],
+          "answer": 2,
+          "why": "Pauses and reaching for the phone make videos feel slow. Tight trimming keeps attention, which is the main purpose of editing."
+        }
+      },
+      {
+        "title": "Captions and posting",
+        "minutes": 10,
+        "body": "Many people watch short videos with the sound off, on a matatu, in an office or late at night. **Captions** (text of what you say on screen) make sure your message still lands. They also help people who are deaf or hard of hearing, and people who find your accent or language less familiar.\n\n### Adding captions\n\nCapCut has an **auto captions** feature that turns your speech into text. Instagram, TikTok and YouTube have similar options. Auto captions are a starting point, not the finish. Always check them, because they often get names, Kenyan places, Kiswahili or Sheng words, and prices wrong.\n\nGood caption habits:\n\n- Use large, readable text with good contrast, such as white text with a dark outline.\n- Keep captions in the middle-lower part of the screen, clear of the app buttons at the bottom and sides.\n- Show two or three words to one short line at a time so they are easy to follow.\n\n### Posting well\n\n- **Write a clear post caption** with a hook and a call to action, as you learned in the social content course.\n- **Choose a cover** frame that shows your face or product clearly.\n- **Add relevant hashtags** sparingly, describing the topic and location, like a county or town.\n- **Reply to comments** in the first hours, and answer questions about price or booking quickly.\n\nAfter a week, check each video's views, watch time, shares and messages. Make more of what holds attention and learn from what does not.",
+        "key_points": [
+          "Captions help sound-off viewers and improve accessibility.",
+          "Always correct auto captions, especially names and local words.",
+          "Place captions clear of the app's buttons.",
+          "Post with a good cover, a clear caption and quick replies."
+        ],
+        "try_it": "Open your edited video in CapCut and generate auto captions. Read every line and fix errors, especially names, places and prices. Style them for easy reading and keep them away from the screen edges. Post the video with a hook caption and call to action, and set a reminder to reply to comments.",
+        "quiz": {
+          "q": "Your auto captions show \"Kara Bucks\" instead of \"Karatina.\" What does this show?",
+          "options": [
+            "Auto captions must always be checked and corrected by hand",
+            "Captions are not worth using",
+            "You should only make videos in English"
+          ],
+          "answer": 0,
+          "why": "Auto captions are helpful but often miss local names and words. A quick manual check keeps your video clear and professional."
+        }
+      }
+    ]
+  },
+  "linkedin": {
+    "summary": "You will be able to rewrite your LinkedIn profile, post useful content in your own voice and build genuine professional connections.",
+    "lessons": [
+      {
+        "title": "Headline and About section",
+        "minutes": 10,
+        "body": "On LinkedIn, your **headline** is the line under your name. It appears in search results, comments and connection requests, so it is often the first thing people read. Your **About** section is the short story below it.\n\n### Writing a headline\n\nMany people write only their job title, or \"Seeking opportunities.\" A stronger headline says **who you help and how**. A simple pattern is:\n\n*Role or skill | Who you help | What you help them do*\n\nFor example: \"Bookkeeper | Helping small businesses in Nakuru keep clean, simple records.\" Or for a student: \"Marketing student | Learning social media and data analysis | Open to internships.\"\n\nUse words people would actually search for, like \"data analyst,\" \"graphic designer\" or \"sales.\" Be honest about your level. Do not call yourself an \"expert\" if you are just starting.\n\n### Writing your About section\n\nWrite in the first person, like you are talking to someone at a networking event. A simple structure:\n\n1. **Who you are and what you do,** in one or two lines.\n2. **What you have done:** two or three real examples, like \"Set up WhatsApp Business ordering for a family duka.\"\n3. **What you care about or are learning.**\n4. **How to reach you** or what kind of opportunities you are open to.\n\nKeep paragraphs short. The first two lines show before the \"see more\" link, so make them count.\n\nAI tools can help you draft, but only include things you have truly done.",
+        "key_points": [
+          "Your headline should say who you help and how.",
+          "Use real search words and be honest about your level.",
+          "Write the About section in first person with real examples.",
+          "The first two lines of About matter most."
+        ],
+        "try_it": "Open your LinkedIn profile on your phone. Write three headline versions using the pattern from this lesson and pick the clearest. Then draft a four-part About section in Google Docs, with at least two real examples of your work. Read it aloud, cut anything vague, and update your profile.",
+        "quiz": {
+          "q": "Which headline is most useful to someone searching LinkedIn?",
+          "options": [
+            "\"Hardworking and passionate person\"",
+            "\"Seeking opportunities\"",
+            "\"Graphic designer | Brand and social media graphics for small businesses\""
+          ],
+          "answer": 2,
+          "why": "It uses words people search for and says who you help. The other two are vague and give no idea what the person actually does."
+        }
+      },
+      {
+        "title": "Posting without cringe",
+        "minutes": 10,
+        "body": "Many people avoid posting on LinkedIn because they fear sounding fake or boastful. The good news: the posts that feel least cringe are usually the most useful. Aim to **share, not show off**.\n\n### What to post\n\n- **Lessons learned:** \"Three things I learned setting up my first Google Sheet budget for a chama.\"\n- **How you work:** a short walkthrough of how you solve a common problem.\n- **Honest reflections:** a mistake you made and what you would do differently.\n- **Useful resources:** a tool or method you found helpful, with your own view on it.\n- **Wins, with context:** finished a course? Share one thing you learned, not just the certificate.\n\n### What makes a post feel cringe\n\n- Exaggerated stories that do not sound real.\n- Bragging with no lesson for the reader.\n- Sharing confidential client or employer details. Always ask before naming people or businesses.\n- Copying viral post formats word for word, or pasting AI text without editing.\n\n### A simple post structure\n\nStart with a hook in the first line, as you learned for social content. Then give two to four short paragraphs or a short list. End with a question that invites comments, such as \"What would you add?\"\n\nWrite in your own voice. Kenyan examples and plain English are welcome. Post when you have something worth saying, and aim for a pace you can keep, such as once a week.\n\nRemember: you are writing for the reader, not for applause.",
+        "key_points": [
+          "Share useful lessons rather than showing off.",
+          "Real, specific stories feel genuine; exaggeration feels cringe.",
+          "Protect client and employer confidentiality.",
+          "Hook, short body, then a question for the reader."
+        ],
+        "try_it": "Write one LinkedIn post about something you learned at work, in a course or in your business this month. Use a hook, two to four short paragraphs and an ending question. Remove any confidential detail. Ask a friend to read it and tell you if any line feels fake. Edit, then post or save it as a draft.",
+        "quiz": {
+          "q": "Which post idea is most likely to feel genuine and useful to readers?",
+          "options": [
+            "A short post explaining one mistake you made and what you changed",
+            "A post announcing you are \"crushing it\" with no details",
+            "A copied viral post with your name added"
+          ],
+          "answer": 0,
+          "why": "Specific, honest lessons help readers and show how you think. Vague boasting or copied posts tend to feel fake."
+        }
+      },
+      {
+        "title": "Comments and networking",
+        "minutes": 10,
+        "body": "On LinkedIn, posting is only half the work. **Commenting** and **networking** are often where real conversations and opportunities start, especially when you are just building a following.\n\n### Commenting well\n\nA comment like \"Great post!\" adds little. A thoughtful comment adds something: your experience, a question or a short example. For instance: \"We saw the same thing with WhatsApp orders at our shop. Replying within the hour made a big difference for us. How do you handle weekends?\"\n\nGood comments show your thinking to people who have never seen your profile. Spend a few minutes a day commenting on posts from people in your field, your county or your target industry.\n\n### Connecting with people\n\nWhen you send a connection request, add a short personal note. Say how you know them or why you want to connect: \"Hi Akinyi, I enjoyed your post on bookkeeping for SACCOs. I am learning in this area and would like to follow your work.\"\n\nAvoid sending a sales pitch or a job request in the first message. Build the relationship first.\n\n### Networking beyond the screen\n\nLinkedIn works best alongside real life. After meeting someone at an event, a workshop or a county trade fair, connect within a day or two and mention where you met.\n\nBe patient and generous. Share others' work, congratulate people genuinely and help where you can. Networking is about relationships over time, not quick wins.",
+        "key_points": [
+          "Thoughtful comments show your thinking to new people.",
+          "Always add a short personal note to connection requests.",
+          "Do not pitch or ask for jobs in the first message.",
+          "Connect with people you meet offline within a day or two."
+        ],
+        "try_it": "Find three posts from people in your field this week. Leave a thoughtful comment on each that adds an example or a question. Then send two connection requests with personal notes, ideally to people you have met or whose work you genuinely follow. Keep a short note in Google Sheets of who you connected with and why.",
+        "quiz": {
+          "q": "Someone you have never spoken to accepts your connection request. What is the best first message?",
+          "options": [
+            "A link to your CV asking if they have any jobs",
+            "A short thank-you mentioning why you connected, with no request",
+            "A long sales pitch for your services"
+          ],
+          "answer": 1,
+          "why": "Relationships come before requests. A short, genuine message starts a connection without putting pressure on the other person."
+        }
+      },
+      {
+        "title": "Recommendations and featured work",
+        "minutes": 10,
+        "body": "Your headline and About section describe you. **Recommendations** and **featured work** show proof. Together they help someone trust you before you have even met.\n\n### Recommendations\n\nA LinkedIn recommendation is a short note written by someone you have worked with: a manager, a client, a lecturer or a colleague. It appears on your profile.\n\nTo get good recommendations:\n\n- **Ask the right people.** Choose those who know your work well, not just senior names.\n- **Ask personally.** Send a short message first, then the LinkedIn request.\n- **Make it easy.** Suggest what they could mention: \"Could you say something about how I organised the stock records at Baraka Hardware?\"\n- **Give first.** Writing honest recommendations for others is generous and often encourages them to return the favour.\n\nNever write fake recommendations or ask someone to sign something untrue.\n\n### Featured work\n\nThe **Featured** section lets you pin posts, links, documents or images near the top of your profile. Use it to show your best evidence, such as:\n\n- A short case study PDF: the problem, what you did, the result\n- A portfolio of designs made in Canva\n- A sample report or dashboard (with private data removed)\n- Your best LinkedIn post\n\nChoose two to four items. Quality matters more than quantity. Always remove client names, phone numbers, M-Pesa details and other private information unless you have permission.\n\nTogether, these turn \"I can do this\" into \"here is what I have done.\"",
+        "key_points": [
+          "Recommendations and featured work act as proof.",
+          "Ask people who know your work and suggest what to mention.",
+          "Never fake recommendations; give honest ones to others.",
+          "Feature two to four strong items with private data removed."
+        ],
+        "try_it": "Make a list of three people who know your work well. Send one a personal message asking for a LinkedIn recommendation, suggesting one specific project to mention. Then create a one-page case study in Canva or Google Docs about something you have done, remove private details, and add it to your Featured section.",
+        "quiz": {
+          "q": "What is the best way to ask a former supervisor for a recommendation?",
+          "options": [
+            "Send the LinkedIn request with no message",
+            "Write the recommendation yourself and ask them to post it unchanged",
+            "Message them personally and suggest a specific project they could mention"
+          ],
+          "answer": 2,
+          "why": "A personal ask with a concrete suggestion makes it easier for them to write something genuine and specific about your work."
+        }
+      }
+    ]
+  },
+  "ads": {
+    "summary": "You will be able to set up a small, tracked test campaign on Meta or Google with a clear objective, audience, creative and budget, and read the results to cut waste.",
+    "lessons": [
+      {
+        "title": "Objectives, audiences and budgets",
+        "minutes": 10,
+        "body": "Paid ads can reach people far beyond your followers, but they can also burn money quickly. Before you spend anything, decide three things: your **objective**, your **audience** and your **budget**.\n\n### Objective\n\nThe **objective** is the main result you want. In Meta Ads Manager (for Facebook and Instagram), you choose it at the start, and the system tries to find people likely to take that action. Common choices include awareness, traffic, engagement (which includes messages, such as WhatsApp chats), leads and sales.\n\nPick the one closest to your real business goal. If customers order through WhatsApp, a campaign optimised for messages often makes more sense than one optimised for likes.\n\n### Audience\n\nYour **audience** is who sees the ad. You can choose location (for example, a radius around your shop or certain counties), age, language and interests. You can also build **custom audiences**, such as people who visited your website, and **lookalike audiences**, which are new people similar to an existing group.\n\nStart broad enough for the system to learn but relevant to your business. A salon in Kisumu does not need to show ads in Mombasa.\n\n### Budget\n\nDecide how much you can afford to lose while learning. Treat your first campaign as a **test**, not a guaranteed sale. Say you set aside a small daily amount for one week. Run one clear ad, track results and decide afterwards.\n\nNever spend money you need for rent, stock or school fees on ads.",
+        "key_points": [
+          "Choose the objective closest to your real business goal.",
+          "Target the places and people you can actually serve.",
+          "Treat your first campaign as a small, affordable test.",
+          "Never risk money you need for essentials."
+        ],
+        "try_it": "Write a one-page test plan in Google Docs: your objective, your audience (location, age range, language, interests) and a test budget you can afford to lose. Explain why you chose that objective. Then open Meta Ads Manager and look through the objective options without publishing anything.",
+        "quiz": {
+          "q": "A shop takes almost all orders through WhatsApp chats. Which objective is likely the best starting point?",
+          "options": [
+            "An objective focused on messages or conversations",
+            "An awareness objective, to reach as many people as possible",
+            "An objective focused on page likes"
+          ],
+          "answer": 0,
+          "why": "Choosing an objective close to how customers actually buy helps the ad system find people likely to start a conversation."
+        }
+      },
+      {
+        "title": "Creative that stops the scroll",
+        "minutes": 10,
+        "body": "In ads, **creative** means the image, video and text people see. Your targeting gets the ad in front of people; the creative decides whether they stop and act.\n\n### What strong ad creative does\n\n- **Shows the product or result clearly** in the first moment. A finished hairstyle, a clean repaired phone, a full plate of food.\n- **Speaks to one person and one problem.** \"Need school shoes that last the whole term?\" is better than \"Quality shoes available.\"\n- **Looks native to the platform.** Vertical video and simple, real photos often blend in better than heavy, poster-style graphics.\n- **Has a clear call to action.** \"Send us a message,\" \"Book now\" or \"Shop now,\" matching your objective.\n\n### Write tight ad text\n\nThe **primary text** sits above the image. Lead with the hook, add one or two benefits, and close with the action. The **headline** sits below the image and should be short and specific. Be clear about delivery areas and how to pay, for example by M-Pesa.\n\n### Follow the rules\n\nAd platforms review every ad. Avoid misleading claims, before-and-after promises, and sensitive personal statements like \"Are you in debt?\" Check Meta's advertising standards for your product category, and be extra careful with health, finance and similar areas.\n\n### Test, do not guess\n\nMake two or three versions that differ in one main way, such as a different image or a different hook. Let results show which works better, rather than choosing your favourite.",
+        "key_points": [
+          "Creative is the image, video and text in the ad.",
+          "Show the product or result clearly in the first moment.",
+          "Speak to one person and one problem, with one call to action.",
+          "Make a few versions that differ in one way, then compare."
+        ],
+        "try_it": "Using Canva or your phone camera, create two versions of one ad: same offer, but a different image or hook. Write primary text and a short headline for each. Check them against the list in this lesson, including the rules section. Save both in a folder ready for your test campaign.",
+        "quiz": {
+          "q": "You want to know whether a photo of the product or a photo of a happy customer works better. What is the best approach?",
+          "options": [
+            "Choose the one you personally like more",
+            "Run both versions with the same text and audience, then compare results",
+            "Combine both photos into one busy image"
+          ],
+          "answer": 1,
+          "why": "Changing one thing at a time shows you what actually made the difference. Guessing or mixing elements hides the answer."
+        }
+      },
+      {
+        "title": "Google Search ads basics",
+        "minutes": 10,
+        "body": "Meta ads reach people while they scroll. **Google Search ads** reach people while they are actively searching, for example \"plumber near Kilimani\" or \"laptop repair Eldoret.\" That **intent** is what makes search ads powerful.\n\n### How it works\n\nYou create ads in **Google Ads** and choose **keywords**: the words and phrases you want your ad to show for. When someone searches, Google runs an **auction** that considers what advertisers are willing to pay and how relevant and useful their ad and landing page are. You usually pay only when someone clicks. This is called **pay per click (PPC)**.\n\n### Choosing keywords\n\nThink like a customer. List the exact phrases they would type, including locations. Keyword **match types** control how closely a search must match your keyword. Broader matching reaches more searches but can bring irrelevant ones.\n\nAdd **negative keywords** to stop your ad showing for searches you do not want. A repair shop that does not sell new phones might add \"buy new\" or \"price of new\" as negatives.\n\n### Writing search ads\n\nSearch ads are mostly text: headlines and descriptions. Include the keyword idea, a clear benefit and a call to action. Google's **responsive search ads** let you write several headlines and descriptions, and the system tests combinations.\n\n### Send people somewhere useful\n\nThe **landing page** is where the click goes. It should match the ad: if the ad says \"screen repair,\" land on a page about screen repair, with a clear way to call or WhatsApp you.\n\nKeep your **Google Business Profile** complete too.",
+        "key_points": [
+          "Search ads reach people actively looking for something.",
+          "Keywords decide which searches show your ad.",
+          "Negative keywords block irrelevant searches.",
+          "The landing page must match what the ad promised."
+        ],
+        "try_it": "List 15 phrases a customer might type into Google to find your service, including your town or county. Circle the five most likely to come from a ready buyer. Then list five negative keywords that would bring the wrong people. Write two short ad headlines that match your best keyword.",
+        "quiz": {
+          "q": "A phone repair shop's ads keep showing for \"buy new iPhone\" searches. What is the best fix?",
+          "options": [
+            "Increase the daily budget",
+            "Make the ad headline longer",
+            "Add negative keywords like \"buy new\""
+          ],
+          "answer": 2,
+          "why": "Negative keywords stop your ad appearing on searches that do not match your business, which reduces wasted clicks."
+        }
+      },
+      {
+        "title": "Reading results and cutting waste",
+        "minutes": 10,
+        "body": "An ad campaign is only useful if you read the results and act on them. The aim is simple: **do more of what works and stop what does not**.\n\n### Key numbers to understand\n\n- **Impressions:** how many times your ad was shown.\n- **Reach:** how many different people saw it.\n- **Click-through rate (CTR):** the share of people who clicked after seeing it. Low CTR often points to weak creative or the wrong audience.\n- **Cost per result:** what you paid, on average, for each result you chose, such as a message or a lead.\n- **Conversions:** the actions that matter to your business, like an order or a booking. Setting these up with tracking is covered in the analytics course.\n\n### Look beyond the dashboard\n\nThe ad dashboard shows clicks and messages. It does not know if those people bought. Keep a simple Google Sheet of enquiries from ads and whether they became sales. Say an ad brought many chats but few orders; it may be attracting the wrong people.\n\n### Cutting waste\n\n- **Give each test enough time** before judging. A day or two is often too little.\n- **Pause clear losers:** ads with high cost and no real business results.\n- **Check placements and locations.** Turn off places that bring clicks but no customers.\n- **Fix the basics** like slow replies on WhatsApp. Sometimes the ad is fine and the follow-up is the problem.\n\nWrite down what you learned after each test. Over time, these notes become your most valuable marketing asset.",
+        "key_points": [
+          "Learn the basics: impressions, reach, CTR, cost per result.",
+          "Track whether ad enquiries actually became sales.",
+          "Pause clear losers and turn off wasteful placements.",
+          "Check your follow-up; slow replies can waste good ads."
+        ],
+        "try_it": "Create a Google Sheet called Ad Results with columns: date, ad version, spend, messages or leads, sales, notes. If you have run ads before, fill it in from Meta Ads Manager or Google Ads. If not, set it up ready for your test. Write three rules you will use to decide when to pause an ad.",
+        "quiz": {
+          "q": "An ad brings many WhatsApp chats, but almost none become sales, and replies often take hours. What should you check first?",
+          "options": [
+            "Whether slow replies or the wrong audience are losing customers",
+            "Whether the ad needs brighter colours",
+            "Whether you should double the budget"
+          ],
+          "answer": 0,
+          "why": "The ad is doing its first job by bringing chats. The gap is between chat and sale, so check response speed and audience fit before spending more."
+        }
+      }
+    ]
+  },
+  "analytics": {
+    "summary": "You will be able to set up GA4 with conversions, tag links with clean UTMs, build a one-page Looker Studio dashboard and use it to make marketing decisions.",
+    "lessons": [
+      {
+        "title": "Setting up GA4 and conversions",
+        "minutes": 10,
+        "body": "**Google Analytics 4 (GA4)** is a free tool from Google that shows how people find and use your website: where they came from, which pages they viewed and what actions they took.\n\n### Basic setup\n\n1. **Create a GA4 property** in Google Analytics with your business name, time zone (Nairobi) and currency (KES).\n2. **Add a web data stream** for your website. GA4 gives you a **measurement ID** (it starts with G-).\n3. **Install the tag.** Many website builders, such as WordPress, Wix, Shopify and Squarespace, have a simple place to paste the ID. Otherwise use **Google Tag Manager**, a free tool that manages tracking code for you.\n4. **Check it works.** Open your site on your phone and watch the **Realtime** report to see your visit appear.\n\n### Events and conversions\n\nGA4 tracks **events**, which are actions like page views, scrolls or clicks. Some are recorded automatically. The events that matter most to your business are marked as **key events** (often called **conversions**). Examples:\n\n- A completed purchase\n- A contact or quote form submitted\n- A click on your WhatsApp button\n- A click on your phone number\n\nMark only the few actions that really show business value. If everything is a conversion, nothing stands out.\n\n### Privacy\n\nCollect only what you need, tell visitors you use analytics in a clear privacy notice, and never send personal details like names or phone numbers into GA4. Kenya has a data protection law, so confirm your obligations with the Office of the Data Protection Commissioner's guidance or a qualified lawyer.",
+        "key_points": [
+          "GA4 shows where visitors come from and what they do.",
+          "Install the tag and check it in the Realtime report.",
+          "Mark only a few important actions as key events.",
+          "Collect only what you need and keep personal data out of GA4."
+        ],
+        "try_it": "Open Google Analytics and create a GA4 property (or open your existing one). Check that data is arriving in the Realtime report while you browse your own site on your phone. Then list the three to five actions on your site that matter most to your business, and mark any that already appear as key events.",
+        "quiz": {
+          "q": "Why should you limit how many events you mark as key events?",
+          "options": [
+            "GA4 charges extra for each key event",
+            "So the actions that truly matter stand out in your reports",
+            "Because GA4 deletes extra key events after a month"
+          ],
+          "answer": 1,
+          "why": "Key events should reflect real business value. Marking too many makes it hard to see what is actually working."
+        }
+      },
+      {
+        "title": "UTM links that stay clean",
+        "minutes": 10,
+        "body": "When someone visits your website, GA4 tries to tell where they came from. But links shared on WhatsApp, in emails, in Instagram bios or on printed QR codes are often unclear. **UTM parameters** fix this.\n\nA UTM is a short tag added to the end of a link. It tells GA4 the source of the visit. A tagged link looks like this:\n\nyoursite.co.ke/shop?utm_source=whatsapp&utm_medium=status&utm_campaign=dec_sale\n\n### The main UTM tags\n\n- **utm_source:** where the traffic comes from, like whatsapp, facebook, newsletter.\n- **utm_medium:** the type of channel, like status, paid_social, email, qr.\n- **utm_campaign:** the specific campaign, like dec_sale or school_shoes.\n\nGoogle's free **Campaign URL Builder** creates these links for you.\n\n### Keeping UTMs clean\n\nMessy UTMs make messy reports. If one person writes \"Facebook,\" another \"facebook\" and another \"FB,\" GA4 treats them as three different sources. Set simple rules:\n\n- **Always lowercase.**\n- **Use underscores, not spaces.**\n- **Agree a short list** of sources and mediums, and stick to it.\n- **Keep a UTM log** in Google Sheets with the date, link, source, medium, campaign and where you used it.\n\n### Where to use them\n\nTag links you control: WhatsApp broadcasts, email newsletters, bio links, influencer posts and QR codes on flyers. Do not add UTMs to links between pages of your own website, because this can break how GA4 tracks the visit.\n\nLong tagged links look ugly, so you can shorten them with a link shortener before sharing.",
+        "key_points": [
+          "UTMs tell GA4 where a visit came from.",
+          "Use source, medium and campaign tags.",
+          "Always lowercase, use underscores and keep an agreed list.",
+          "Never use UTMs on links within your own site."
+        ],
+        "try_it": "Create a Google Sheet called UTM Log with columns: date, full link, source, medium, campaign, where used. Write your agreed list of sources and mediums at the top. Use Google's Campaign URL Builder to create two tagged links, one for a WhatsApp Status and one for your Instagram bio, and log them.",
+        "quiz": {
+          "q": "Your GA4 report shows separate sources for \"Facebook,\" \"facebook\" and \"FB.\" What caused this?",
+          "options": [
+            "Inconsistent UTM naming, because GA4 treats each spelling as different",
+            "A fault in GA4 that needs reinstalling",
+            "Facebook changing its name in different countries"
+          ],
+          "answer": 0,
+          "why": "GA4 reads UTM values exactly as typed. Consistent lowercase naming from an agreed list keeps your reports clean."
+        }
+      },
+      {
+        "title": "Looker Studio dashboards",
+        "minutes": 10,
+        "body": "GA4 has a lot of reports, and ad platforms each have their own. Jumping between them takes time. A **dashboard** pulls the most important numbers onto one page you can check in a few minutes.\n\n**Looker Studio** is a free Google tool for building dashboards. It connects to GA4, Google Sheets, Google Ads and many other sources through **connectors**.\n\n### Plan before you build\n\nStart on paper. Ask: what decisions will this dashboard help me make? Then choose a handful of numbers that support those decisions. For a small online shop, a one-page dashboard might show:\n\n- Sessions (visits) and where they came from\n- Key events, such as WhatsApp clicks or purchases\n- Ad spend and cost per result (from a Google Sheet if needed)\n- Top pages or products\n\n### Build it step by step\n\n1. **Create a blank report** in Looker Studio.\n2. **Add your data sources,** such as GA4 and your Ad Results Google Sheet.\n3. **Add scorecards** (big single numbers) across the top for your main figures.\n4. **Add a time series chart** showing visits or key events over time.\n5. **Add a table** for sources or campaigns, using your clean UTM data.\n6. **Add a date range control** so you can switch between weeks and months.\n\n### Keep it readable\n\nLabel everything in plain words, such as \"WhatsApp clicks\" instead of an event code. If a chart does not help a decision, remove it.\n\nShare it with your team as view-only so everyone sees the same numbers.",
+        "key_points": [
+          "A dashboard puts key numbers on one page.",
+          "Looker Studio is free and connects to GA4 and Sheets.",
+          "Plan around decisions before choosing charts.",
+          "Plain labels and fewer charts make it readable."
+        ],
+        "try_it": "Write down three marketing decisions you make each month. For each, list the one or two numbers that would help. Then open Looker Studio, create a blank report, connect your GA4 property and add two scorecards and one time series chart. Add a date range control and rename every label in plain language.",
+        "quiz": {
+          "q": "You are planning a new dashboard. What should you decide first?",
+          "options": [
+            "Which colours and fonts to use",
+            "How many charts you can fit on the page",
+            "Which decisions the dashboard should help you make"
+          ],
+          "answer": 2,
+          "why": "Starting from decisions keeps the dashboard focused. Design choices and chart count come after you know what matters."
+        }
+      },
+      {
+        "title": "Turning numbers into decisions",
+        "minutes": 10,
+        "body": "Data only has value when it changes what you do. This lesson is about turning a dashboard into action.\n\n### Ask a clear question each time\n\nStart every review with a question, not just a scroll through charts. For example:\n\n- Which channel brought the most WhatsApp enquiries this month?\n- Did the new Instagram campaign bring visitors who took action, or just visits?\n- Which product page gets visits but almost no enquiries?\n\n### Look for changes and gaps\n\nCompare this period with the last one. Look for big changes up or down, and ask why. Then look for **gaps**: places where many people arrive but few take the next step. Say a product page gets plenty of visits from ads but very few WhatsApp clicks. The page may need a clearer price, better photos or a more visible button.\n\n### Be careful with conclusions\n\n- **Small numbers can mislead.** A handful of visits is not a trend.\n- **Correlation is not causation.** Two things rising together does not prove one caused the other. Sales might rise in December because of the season, not your new post.\n- **Check tracking first.** A sudden drop to zero is often a broken tag, not a disaster.\n\n### Decide, act and record\n\nEnd each review with one to three actions, such as \"Move part of the test budget from the weaker ad to the stronger one\" or \"Rewrite the product page.\" Note them in your sheet with the date, then check the result at your next review.",
+        "key_points": [
+          "Start each review with a specific question.",
+          "Look for changes over time and gaps between steps.",
+          "Beware small numbers, coincidences and broken tracking.",
+          "End each review with one to three recorded actions."
+        ],
+        "try_it": "Open your dashboard or GA4 and answer one question: which channel brought the most key events in the last 30 days? Write down one gap you notice, one possible reason for it and one action you will take this week. Add the date and action to a Google Sheet so you can check the result next month.",
+        "quiz": {
+          "q": "Website visits drop to zero overnight while your ads are still running. What should you check first?",
+          "options": [
+            "Whether customers have stopped liking your brand",
+            "Whether your GA4 tracking tag is still working",
+            "Whether you should stop all marketing"
+          ],
+          "answer": 1,
+          "why": "A sudden drop to zero usually points to a tracking problem, such as a removed or broken tag. Check the data before drawing business conclusions."
+        }
+      }
+    ]
+  }
+}
