@@ -41,6 +41,18 @@ Lesson text is a first draft. Trainers should review it before launch.
 3. **Settings → Variables and secrets → Build**: add `VITE_SUPABASE_URL` and `VITE_SUPABASE_ANON_KEY` (both are public values), then redeploy.
 4. Test on the `yankee-academy.<account>.workers.dev` address.
 
+### If the Git import isn't set up yet
+
+The app can also be deployed from a terminal with a Cloudflare API token (template "Edit Cloudflare Workers"):
+
+```sh
+npm run build
+CLOUDFLARE_API_TOKEN=... npx wrangler deploy                     # normal
+node scripts/build_embedded_worker.mjs && npx wrangler deploy -c .embedded/wrangler.jsonc   # one-file fallback
+```
+
+The fallback packs every file into the Worker script, for networks that block Cloudflare's separate asset upload. Both serve the same app with the same security headers. The test address is https://yankee-academy.jafarfaiz8.workers.dev
+
 ### 3. First admin
 1. Join the Academy with your own email and confirm it.
 2. In Supabase **SQL Editor** run:

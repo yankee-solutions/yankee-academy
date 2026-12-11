@@ -8,3 +8,4 @@ dist-preview/
 .wrangler/
 .DS_Store
 __pycache__/
+.embedded/
