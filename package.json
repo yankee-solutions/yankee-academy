@@ -8,7 +8,8 @@
     "dev": "vite",
     "build": "tsc --noEmit && vite build",
     "preview": "vite preview --port 4173",
-    "test": "vitest run"
+    "test": "vitest run",
+    "build:preview": "tsc --noEmit && vite build --base ./ --mode preview --outDir dist-preview"
   },
   "dependencies": {
     "@fontsource/instrument-serif": "^5.3.1",

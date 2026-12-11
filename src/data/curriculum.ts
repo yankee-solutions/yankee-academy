@@ -28,7 +28,7 @@ export const totalLessons = Object.values(COURSES).reduce((n, c) => n + c.lesson
 const cache = new Map<string, Promise<Lesson[]>>();
 export function loadLessons(courseId: string): Promise<Lesson[]> {
   if (!cache.has(courseId)) {
-    const p = fetch(`/lessons/${encodeURIComponent(courseId)}.json`).then((r) => {
+    const p = fetch(`${import.meta.env.BASE_URL}lessons/${encodeURIComponent(courseId)}.json`).then((r) => {
       if (!r.ok) throw new Error("load failed");
       return r.json() as Promise<Lesson[]>;
     });

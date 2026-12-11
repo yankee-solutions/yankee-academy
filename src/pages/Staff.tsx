@@ -135,7 +135,7 @@ export function CertificatePage() {
           {LINES.map((l, i) => <path key={l.id} d={`M${30 + i * 24} 0 V${120 - i * 8} Q${30 + i * 24} ${150 - i * 8} ${60 + i * 24} ${150 - i * 8} H220`} stroke={l.colorLight} strokeWidth="9" fill="none" strokeLinecap="round" />)}
         </svg>
         <div className="cert-brand" style={{ position: "relative", display: "flex", alignItems: "center", gap: 10, fontFamily: "var(--display)", fontWeight: 700 }}>
-          <img src="/ys-monogram.png" alt="" width="23" height="34" /> Yankee AI Academy
+          <img src={`${import.meta.env.BASE_URL}ys-monogram.png`} alt="" width="23" height="34" /> Yankee AI Academy
         </div>
         <p className="mono" style={{ marginTop: 40, color: "#444a5c" }}>CERTIFICATE OF COMPLETION</p>
         <p style={{ margin: "6px 0 0" }}>This certifies that</p>

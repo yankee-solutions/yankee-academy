@@ -120,7 +120,7 @@ export function Layout({ children }: { children: ReactNode }) {
       <header className="top">
         <div className="wrap">
           <Link className="brand" to={profile ? "/home" : "/"} aria-label="Yankee AI Academy, home">
-            <img src="/ys-monogram.png" alt="" width="23" height="34" />
+            <img src={`${import.meta.env.BASE_URL}ys-monogram.png`} alt="" width="23" height="34" />
             Yankee <span>Academy</span>
           </Link>
           <nav className={"main" + (open ? " open" : "")} id="mainnav" aria-label="Main">
