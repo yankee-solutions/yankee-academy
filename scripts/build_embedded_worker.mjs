@@ -50,7 +50,9 @@ export default {
     if (req.method !== "GET" && req.method !== "HEAD") return new Response("Method not allowed", { status: 405, headers: { Allow: "GET, HEAD" } });
     let path = decodeURIComponent(url.pathname);
     if (path.endsWith("/index.html")) return Response.redirect(url.origin + path.slice(0, -10), 301);
-    if (!FILES[path]) path = FILES[path + ".html"] ? path + ".html" : "/index.html"; // single-page app: unknown paths load the app
+    if (path.endsWith(".html") && FILES[path]) return Response.redirect(url.origin + path.slice(0, -5), 301);
+    if (path === "/") path = "/index.html";
+    else if (!FILES[path]) path = FILES[path + ".html"] ? path + ".html" : FILES["/app-shell.html"] ? "/app-shell.html" : "/index.html"; // single-page app: other paths load the app
     const h = new Headers({ "Content-Type": FILES[path][0], ...ALL });
     if (path.startsWith("/assets/")) for (const [k, v] of Object.entries(ASSETS)) h.set(k, v);
     else h.set("Cache-Control", "public, max-age=300");

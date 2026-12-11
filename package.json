@@ -6,7 +6,7 @@
   "scripts": {
     "content": "python3 scripts/build_content.py",
     "dev": "vite",
-    "build": "tsc --noEmit && vite build",
+    "build": "tsc --noEmit && vite build && node scripts/prerender_meta.mjs",
     "preview": "vite preview --port 4173",
     "test": "vitest run",
     "build:preview": "tsc --noEmit && vite build --base ./ --mode preview --outDir dist-preview"
