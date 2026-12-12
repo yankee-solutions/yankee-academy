@@ -179,6 +179,8 @@ export function Privacy() {
       </ul>
       <h3>Where it's stored</h3>
       <p>Accounts and progress are stored with Supabase, and the site is served by Cloudflare. Both protect data in transit with encryption.</p>
+      <h3>The chat assistant</h3>
+      <p>The chat bubble is the Yankee Assistant, run by Yankee at assistant.yankee-solutions.com. Your browser loads it from there, and anything you type in the chat is sent there so it can answer. Please don't share passwords, M-Pesa PINs or card details in the chat.</p>
       <h3>Your rights</h3>
       <p>You can ask for a copy of your data, ask us to correct it, or delete your account: email <a href="mailto:info@yankee-solutions.com">info@yankee-solutions.com</a> from the address you signed up with. We reply within 7 working days. You can also complain to the Office of the Data Protection Commissioner (ODPC).</p>
       <h3>Project links</h3>
