@@ -4,6 +4,7 @@ dist/
 .env.*
 !.env.example
 !.env.preview
+!.env.production
 dist-preview/
 .wrangler/
 .DS_Store

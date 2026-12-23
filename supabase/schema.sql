@@ -210,6 +210,15 @@ grant execute on function public.staff_list_learners() to authenticated;
 grant execute on function public.set_role(uuid, text) to authenticated;
 grant execute on function public.verify_certificate(text) to anon, authenticated;
 
+-- Table access for the app's roles. Newer Supabase projects no longer grant these by default.
+-- Row-level security above still decides WHICH rows each person can touch; these only allow the
+-- kinds of action the app uses. Everything else (certificates, reviews, roles) goes through the functions.
+grant select on public.courses to anon, authenticated;
+grant select on public.profiles, public.lesson_progress, public.submissions, public.certificates to authenticated;
+grant update (full_name) on public.profiles to authenticated;
+grant insert, delete on public.lesson_progress to authenticated;
+grant insert on public.submissions to authenticated;
+
 -- ---------- Your first admin ----------
 -- After you sign up in the app with your own email, run this in the SQL editor (with your email):
 --   update public.profiles set role = 'admin' where id = (select id from auth.users where email = 'YOUR-EMAIL');
