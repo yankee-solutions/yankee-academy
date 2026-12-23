@@ -1,5 +1,5 @@
 import type { SupabaseClient } from "@supabase/supabase-js";
-import { UserError, type Backend, type Certificate, type Profile, type Progress, type Role, type Submission } from "./backend";
+import { UserError, type Backend, type Certificate, type Profile, type Progress, type Role, type Submission, type TrackCertificate } from "./backend";
 
 /** Turns Supabase errors into plain messages a learner can act on. */
 function friendly(e: { message?: string } | null | undefined): never {
@@ -21,6 +21,7 @@ const mapSub = (r: Record<string, unknown>): Submission => ({
   status: r.status as Submission["status"], feedback: (r.feedback as string) ?? null, createdAt: r.created_at as string,
   userId: r.user_id as string, learner: (r.profiles as { full_name?: string } | null)?.full_name,
 });
+const mapTrackCert = (r: Record<string, unknown>): TrackCertificate => ({ code: String(r.code), trackId: String(r.track_id), name: String(r.name), issuedAt: String(r.issued_at) });
 const mapCert = (r: Record<string, unknown>): Certificate => ({
   code: r.code as string, courseId: r.course_id as string, name: r.name as string, issuedAt: r.issued_at as string,
 });
@@ -131,6 +132,23 @@ export function createLiveBackend(url: string, key: string): Backend {
       if (error || !data || !data.length) return null;
       const r = data[0];
       return { name: r.name, courseId: r.course_id, courseTitle: r.course_title, issuedAt: r.issued_at, projectApproved: r.project_approved };
+    },
+    async myTrackCertificates() {
+      const id = await uid();
+      const { data, error } = await sb.from("track_certificates").select("code, track_id, name, issued_at").eq("user_id", id);
+      if (error) friendly(error);
+      return (data || []).map(mapTrackCert);
+    },
+    async issueTrackCertificate(trackId) {
+      const { data, error } = await sb.rpc("issue_track_certificate", { track: trackId });
+      if (error) friendly(error);
+      return mapTrackCert(data as Record<string, unknown>);
+    },
+    async verifyTrack(code) {
+      const { data, error } = await sb.rpc("verify_track_certificate", { cert_code: code });
+      if (error || !data || !data.length) return null;
+      const r = data[0];
+      return { name: r.name, trackId: r.track_id, trackName: r.track_name, issuedAt: r.issued_at, courseCount: Number(r.course_count), approvedCount: Number(r.approved_count) };
     },
     async learners() {
       const { data, error } = await sb.rpc("staff_list_learners");

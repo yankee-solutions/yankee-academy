@@ -70,6 +70,7 @@ Only after the test address works: in Cloudflare open the Worker → **Settings 
 - Every table has row-level security: learners see only their own data; trainers and admins see learners.
 - Roles can only be changed by an admin (`set_role`); a trigger blocks every other route, including sign-up data.
 - Certificates are issued only by `issue_certificate()`, which checks every lesson is done and a project is submitted.
+- Track certificates are issued only by `issue_track_certificate()`, which checks the learner holds the certificate for every course in the track (`track_courses`, seeded by `seed_courses.sql`). Anyone can check one with `verify_track_certificate`.
 - Project reviews go through `review_submission()` (trainers only).
 - Anyone can check a certificate by code (`verify_certificate`), which shows name, course and date only.
 - The browser rules in `public/_headers` allow scripts only from this site and connections only to Supabase.

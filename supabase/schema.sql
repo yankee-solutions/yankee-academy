@@ -176,6 +176,72 @@ language sql stable security definer set search_path = public as $$
    where c.code = upper(trim(cert_code));
 $$;
 
+-- ---------- Tracks and track certificates ----------
+-- A track (e.g. "AI at Work") is an ordered set of courses. Finishing every course in a track
+-- (holding each course certificate) earns a track certificate. Seeded by seed_courses.sql.
+create table if not exists public.tracks (
+  id text primary key,
+  name text not null
+);
+create table if not exists public.track_courses (
+  track_id text not null references public.tracks (id) on delete cascade,
+  course_id text not null references public.courses (id) on delete cascade,
+  position int not null default 0,
+  primary key (track_id, course_id)
+);
+alter table public.tracks enable row level security;
+alter table public.track_courses enable row level security;
+drop policy if exists tracks_read on public.tracks;
+create policy tracks_read on public.tracks for select using (true);
+drop policy if exists track_courses_read on public.track_courses;
+create policy track_courses_read on public.track_courses for select using (true);
+
+create table if not exists public.track_certificates (
+  id uuid primary key default gen_random_uuid(),
+  code text not null unique default ('T' || upper(substr(encode(gen_random_bytes(6), 'hex'), 1, 9))),
+  user_id uuid not null references public.profiles (id) on delete cascade,
+  track_id text not null references public.tracks (id),
+  name text not null,
+  issued_at timestamptz not null default now(),
+  unique (user_id, track_id)
+);
+alter table public.track_certificates enable row level security;
+drop policy if exists track_certs_read on public.track_certificates;
+create policy track_certs_read on public.track_certificates for select to authenticated using (user_id = auth.uid() or public.is_staff());
+-- no insert/update/delete policies: issue_track_certificate() is the only way in
+
+create or replace function public.issue_track_certificate(track text)
+returns public.track_certificates language plpgsql security definer set search_path = public as $$
+declare
+  missing int; nm text; c public.track_certificates;
+begin
+  if auth.uid() is null then raise exception 'sign in first'; end if;
+  if not exists (select 1 from public.track_courses where track_id = track) then raise exception 'no such track'; end if;
+  select count(*) into missing from public.track_courses tc
+   where tc.track_id = track
+     and not exists (select 1 from public.certificates ce where ce.user_id = auth.uid() and ce.course_id = tc.course_id);
+  if missing > 0 then raise exception 'finish every course in this track first'; end if;
+  select nullif(trim(full_name), '') into nm from public.profiles where id = auth.uid();
+  if nm is null then raise exception 'add your name in Account first'; end if;
+  insert into public.track_certificates (user_id, track_id, name) values (auth.uid(), track, nm)
+  on conflict (user_id, track_id) do nothing;
+  select * into c from public.track_certificates where user_id = auth.uid() and track_id = track;
+  return c;
+end $$;
+
+-- Public check for a track certificate: name, track, date and how many courses it covers.
+create or replace function public.verify_track_certificate(cert_code text)
+returns table (name text, track_id text, track_name text, issued_at timestamptz, course_count bigint, approved_count bigint)
+language sql stable security definer set search_path = public as $$
+  select c.name, c.track_id, t.name, c.issued_at,
+         (select count(*) from public.track_courses tc where tc.track_id = c.track_id),
+         (select count(*) from public.track_courses tc
+           where tc.track_id = c.track_id
+             and exists (select 1 from public.submissions s where s.user_id = c.user_id and s.course_id = tc.course_id and s.status = 'approved'))
+    from public.track_certificates c join public.tracks t on t.id = c.track_id
+   where c.code = upper(trim(cert_code));
+$$;
+
 -- ---------- Staff tools ----------
 create or replace function public.staff_list_learners()
 returns table (id uuid, full_name text, email text, role text, created_at timestamptz, lessons_done bigint, certificates bigint)
@@ -209,6 +275,9 @@ grant execute on function public.issue_certificate(text) to authenticated;
 grant execute on function public.staff_list_learners() to authenticated;
 grant execute on function public.set_role(uuid, text) to authenticated;
 grant execute on function public.verify_certificate(text) to anon, authenticated;
+revoke all on function public.issue_track_certificate(text) from public, anon;
+grant execute on function public.issue_track_certificate(text) to authenticated;
+grant execute on function public.verify_track_certificate(text) to anon, authenticated;
 
 -- Table access for the app's roles. Newer Supabase projects no longer grant these by default.
 -- Row-level security above still decides WHICH rows each person can touch; these only allow the
@@ -218,6 +287,8 @@ grant select on public.profiles, public.lesson_progress, public.submissions, pub
 grant update (full_name) on public.profiles to authenticated;
 grant insert, delete on public.lesson_progress to authenticated;
 grant insert on public.submissions to authenticated;
+grant select on public.tracks, public.track_courses to anon, authenticated;
+grant select on public.track_certificates to authenticated;
 
 -- ---------- Your first admin ----------
 -- After you sign up in the app with your own email, run this in the SQL editor (with your email):

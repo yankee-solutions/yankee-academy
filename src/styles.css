@@ -245,3 +245,9 @@ tr:last-child td { border-bottom: 0; }
 
 .phone-only { display: none; }
 @media (max-width: 480px) { .phone-only { display: revert; } }
+
+/* Track certificate: list of the track's courses */
+.cert .track-courses { list-style: none; padding: 0; margin: 18px 0 8px; display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 6px 24px; font-size: 15px; color: #2a2e3a; counter-reset: tc; }
+.cert .track-courses li { counter-increment: tc; display: flex; gap: 10px; align-items: baseline; }
+.cert .track-courses li::before { content: counter(tc, decimal-leading-zero); font: 500 12px var(--mono); color: #6b7080; }
+.track-cert-box { display: grid; gap: 12px; }

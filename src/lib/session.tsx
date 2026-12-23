@@ -1,6 +1,6 @@
 import { createContext, useCallback, useContext, useEffect, useMemo, useRef, useState, type ReactNode } from "react";
 import { api } from "./api";
-import { UserError, type Certificate, type Profile, type Progress, type Submission } from "./backend";
+import { UserError, type Certificate, type Profile, type Progress, type Submission, type TrackCertificate } from "./backend";
 import { COURSES } from "../data/curriculum";
 
 type Session = {
@@ -9,6 +9,7 @@ type Session = {
   progress: Progress;
   subs: Submission[];
   certs: Certificate[];
+  trackCerts: TrackCertificate[];
   refresh: () => Promise<void>;
   toggleLesson: (courseId: string, index: number, done: boolean) => Promise<void>;
   toast: (msg: string) => void;
@@ -27,6 +28,7 @@ export function SessionProvider({ children }: { children: ReactNode }) {
   const [progress, setProgress] = useState<Progress>({});
   const [subs, setSubs] = useState<Submission[]>([]);
   const [certs, setCerts] = useState<Certificate[]>([]);
+  const [trackCerts, setTrackCerts] = useState<TrackCertificate[]>([]);
   const [toastMsg, setToast] = useState("");
   const timer = useRef<number | undefined>(undefined);
 
@@ -41,14 +43,16 @@ export function SessionProvider({ children }: { children: ReactNode }) {
       const p = await api.getProfile();
       setProfile(p);
       if (p) {
-        const [pr, s, c] = await Promise.all([api.progress(), api.mySubmissions(), api.myCertificates()]);
+        const [pr, s, c, tc] = await Promise.all([api.progress(), api.mySubmissions(), api.myCertificates(), api.myTrackCertificates().catch(() => [] as TrackCertificate[])]);
         setProgress(pr);
         setSubs(s);
         setCerts(c);
+        setTrackCerts(tc);
       } else {
         setProgress({});
         setSubs([]);
         setCerts([]);
+        setTrackCerts([]);
       }
     } catch {
       /* network blip: keep what we have */
@@ -80,8 +84,8 @@ export function SessionProvider({ children }: { children: ReactNode }) {
   );
 
   const value = useMemo(
-    () => ({ loading, profile, progress, subs, certs, refresh, toggleLesson, toast, toastMsg }),
-    [loading, profile, progress, subs, certs, refresh, toggleLesson, toast, toastMsg],
+    () => ({ loading, profile, progress, subs, certs, trackCerts, refresh, toggleLesson, toast, toastMsg }),
+    [loading, profile, progress, subs, certs, trackCerts, refresh, toggleLesson, toast, toastMsg],
   );
   return <Ctx.Provider value={value}>{children}</Ctx.Provider>;
 }

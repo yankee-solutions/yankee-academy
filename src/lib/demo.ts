@@ -1,5 +1,5 @@
-import { course } from "../data/curriculum";
-import { UserError, type Backend, type Certificate, type Progress, type Submission } from "./backend";
+import { course, lineById } from "../data/curriculum";
+import { UserError, type Backend, type Certificate, type Progress, type Submission, type TrackCertificate } from "./backend";
 
 /** Demo mode: one learner per browser, everything in localStorage. Used until Supabase is connected. */
 type Store = {
@@ -8,6 +8,7 @@ type Store = {
   progress: Progress;
   subs: Submission[];
   certs: Certificate[];
+  trackCerts?: TrackCertificate[];
 };
 const KEY = "ya-demo-v1";
 const empty = (): Store => ({ user: null, signedIn: false, progress: {}, subs: [], certs: [] });
@@ -125,6 +126,32 @@ export function createDemoBackend(): Backend {
       const c = s.certs.find((x) => x.code === code.trim().toUpperCase());
       const co = c && course(c.courseId);
       return c && co ? { name: c.name, courseId: c.courseId, courseTitle: co.title, issuedAt: c.issuedAt, projectApproved: false } : null;
+    },
+    async myTrackCertificates() {
+      const s = load();
+      needUser(s);
+      return s.trackCerts || [];
+    },
+    async issueTrackCertificate(trackId) {
+      const s = load();
+      const u = needUser(s);
+      const t = lineById(trackId);
+      if (!t) throw new UserError("No such track.");
+      if (!t.courses.every((cid) => s.certs.some((x) => x.courseId === cid))) throw new UserError("Finish every course in this track first.");
+      s.trackCerts = s.trackCerts || [];
+      let cert = s.trackCerts.find((x) => x.trackId === trackId);
+      if (!cert) {
+        cert = { code: "T" + rid(9), trackId, name: u.fullName, issuedAt: new Date().toISOString() };
+        s.trackCerts.push(cert);
+        save(s);
+      }
+      return cert;
+    },
+    async verifyTrack(code) {
+      const s = load();
+      const c = (s.trackCerts || []).find((x) => x.code === code.trim().toUpperCase());
+      const t = c && lineById(c.trackId);
+      return c && t ? { name: c.name, trackId: c.trackId, trackName: t.name, issuedAt: c.issuedAt, courseCount: t.courses.length, approvedCount: 0 } : null;
     },
     learners: staffOnly,
     allSubmissions: staffOnly,

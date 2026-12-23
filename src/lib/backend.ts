@@ -9,6 +9,8 @@ export type Submission = {
 };
 export type Certificate = { code: string; courseId: string; name: string; issuedAt: string };
 export type PublicCertificate = { name: string; courseId: string; courseTitle: string; issuedAt: string; projectApproved: boolean };
+export type TrackCertificate = { code: string; trackId: string; name: string; issuedAt: string };
+export type PublicTrackCertificate = { name: string; trackId: string; trackName: string; issuedAt: string; courseCount: number; approvedCount: number };
 export type LearnerRow = { id: string; fullName: string; email: string; role: Role; createdAt: string; lessonsDone: number; certificates: number };
 
 export interface Backend {
@@ -28,6 +30,9 @@ export interface Backend {
   myCertificates(): Promise<Certificate[]>;
   issueCertificate(courseId: string): Promise<Certificate>;
   verify(code: string): Promise<PublicCertificate | null>;
+  myTrackCertificates(): Promise<TrackCertificate[]>;
+  issueTrackCertificate(trackId: string): Promise<TrackCertificate>;
+  verifyTrack(code: string): Promise<PublicTrackCertificate | null>;
   // trainers and admins
   learners(): Promise<LearnerRow[]>;
   allSubmissions(): Promise<Submission[]>;

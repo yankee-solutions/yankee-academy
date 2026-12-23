@@ -3,7 +3,7 @@ import { Layout, RequireAuth } from "./components/ui";
 import { Courses, Landing, LinePage } from "./pages/Public";
 import { CoursePage, LessonPage, ProjectPage } from "./pages/Learn";
 import { AccountPage, Forgot, Home, Join, ResetPassword, SignIn } from "./pages/Account";
-import { Admin, CertificatePage, Privacy, Trainer } from "./pages/Staff";
+import { Admin, CertificatePage, Privacy, TrackCertificatePage, Trainer } from "./pages/Staff";
 import NotFound from "./pages/NotFound";
 
 export default function App() {
@@ -17,6 +17,7 @@ export default function App() {
         <Route path="/courses/:id/lessons/:n" element={<LessonPage />} />
         <Route path="/courses/:id/project" element={<ProjectPage />} />
         <Route path="/certificate/:code" element={<CertificatePage />} />
+        <Route path="/track-certificate/:code" element={<TrackCertificatePage />} />
         <Route path="/join" element={<Join />} />
         <Route path="/sign-in" element={<SignIn />} />
         <Route path="/forgot-password" element={<Forgot />} />

@@ -153,7 +153,7 @@ export function ResetPassword() {
 }
 
 export function Home() {
-  const { profile, progress, certs, subs } = useSession();
+  const { profile, progress, certs, trackCerts, subs } = useSession();
   usePageTitle("My learning");
   const first = (profile?.fullName || "").split(" ")[0];
   const resume = resumePoint(progress);
@@ -183,7 +183,7 @@ export function Home() {
         )}
         <div className="card" style={{ display: "flex", gap: 18, alignItems: "center" }}>
           <Ring share={Math.min(1, lessonsDone / 20)}>{lessonsDone}</Ring>
-          <div><b>Lessons done</b><div className="muted small">{certs.length} certificate{certs.length === 1 ? "" : "s"} · {subs.length} project{subs.length === 1 ? "" : "s"} submitted</div></div>
+          <div><b>Lessons done</b><div className="muted small">{certs.length} certificate{certs.length === 1 ? "" : "s"}{trackCerts.length ? ` · ${trackCerts.length} track certificate${trackCerts.length === 1 ? "" : "s"}` : ""} · {subs.length} project{subs.length === 1 ? "" : "s"} submitted</div></div>
         </div>
       </div>
 
@@ -207,6 +207,22 @@ export function Home() {
         <section className="section" style={{ paddingTop: 50 }}>
           <h2>In progress</h2>
           <div className="grid">{started.map((id) => <CourseCard key={id} id={id} color={homeLine(COURSES[id]).color} />)}</div>
+        </section>
+      )}
+
+      {trackCerts.length > 0 && (
+        <section className="section" style={{ paddingTop: 50 }}>
+          <h2>Track certificates</h2>
+          <div className="grid">
+            {trackCerts.map((t) => {
+              const line = LINES.find((x) => x.id === t.trackId);
+              return (
+                <Link key={t.code} to={`/track-certificate/${t.code}`} className="card line-card" style={lineStyle(line?.color || "#3d6a00")}>
+                  <h3>{line?.name || t.trackId}</h3><div className="meta"><span>{t.code}</span><span>{new Date(t.issuedAt).toLocaleDateString("en-GB")}</span><span>{line?.courses.length} courses</span></div>
+                </Link>
+              );
+            })}
+          </div>
         </section>
       )}
 

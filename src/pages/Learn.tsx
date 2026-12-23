@@ -199,7 +199,18 @@ export function ProjectPage() {
   };
   const getCert = async () => {
     setBusy(true);
-    try { const ce = await api.issueCertificate(c.id); await refresh(); nav(`/certificate/${ce.code}`); }
+    try {
+      const ce = await api.issueCertificate(c.id);
+      // If this course was the last one missing in a track, issue that track certificate too.
+      const owned = new Set([...certs.map((x) => x.courseId), c.id]);
+      const earned: string[] = [];
+      for (const t of LINES.filter((x) => x.courses.includes(c.id) && x.courses.every((id) => owned.has(id)))) {
+        try { await api.issueTrackCertificate(t.id); earned.push(t.name); } catch { /* shown on the track page instead */ }
+      }
+      await refresh();
+      if (earned.length) toast(`You also earned the ${earned.join(" and ")} track certificate${earned.length > 1 ? "s" : ""}!`);
+      nav(`/certificate/${ce.code}`);
+    }
     catch (x) { toast(errorText(x)); } finally { setBusy(false); }
   };
 

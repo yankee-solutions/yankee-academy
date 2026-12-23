@@ -1,9 +1,9 @@
 import { useEffect, useState } from "react";
 import { Link, useParams } from "react-router-dom";
 import { api } from "../lib/api";
-import type { LearnerRow, PublicCertificate, Role, Submission } from "../lib/backend";
+import type { LearnerRow, PublicCertificate, PublicTrackCertificate, Role, Submission } from "../lib/backend";
 import { errorText, useSession } from "../lib/session";
-import { COURSES, LINES, course } from "../data/curriculum";
+import { COURSES, LINES, course, lineById } from "../data/curriculum";
 import { usePageTitle } from "../components/ui";
 
 const date = (s: string) => new Date(s).toLocaleDateString("en-GB", { day: "numeric", month: "short", year: "numeric" });
@@ -173,6 +173,75 @@ export function CertificatePage() {
         {c && <Link className="btn" to={`/courses/${c.id}`}>About this course</Link>}
       </div>
       )}
+    </div>
+  );
+}
+
+export function TrackCertificatePage() {
+  const { code } = useParams();
+  const sample = (code || "").toLowerCase() === "sample";
+  const [cert, setCert] = useState<PublicTrackCertificate | null | undefined>(undefined);
+  usePageTitle(sample ? "Sample track certificate" : "Track certificate");
+  useEffect(() => {
+    if (sample) {
+      const t = lineById(new URLSearchParams(location.search).get("track") || "") || LINES[0];
+      setCert({ name: "Your Name Here", trackId: t.id, trackName: t.name, issuedAt: new Date().toISOString(), courseCount: t.courses.length, approvedCount: t.courses.length });
+      return;
+    }
+    api.verifyTrack(code || "").then(setCert).catch(() => setCert(null));
+  }, [code]); // eslint-disable-line react-hooks/exhaustive-deps
+  if (cert === undefined) return <div className="wrap page"><p className="muted">Checking certificate…</p></div>;
+  if (!cert) return (
+    <div className="narrow page"><span className="eyebrow">Certificate check</span><h1>No certificate <em>found.</em></h1>
+      <p className="lead">There's no Yankee AI Academy track certificate with the code “{code}”. Check the code and try again.</p></div>
+  );
+  const t = lineById(cert.trackId);
+  const color = t?.colorLight || "#3d6a00"; // the darker shade reads on the cream certificate
+  const band = t?.color || color;
+  const url = `${location.origin}/track-certificate/${sample ? "sample" : code}`;
+  return (
+    <div className="wrap page">
+      {sample && (
+        <div className="alert no-print" role="note" style={{ marginBottom: 16 }}>
+          <b>Sample track certificate.</b> Earn this by getting the certificate for every course in the {cert.trackName} track ({cert.courseCount} courses). Yours shows your name, the date and a code anyone can check here.
+        </div>
+      )}
+      <div className="cert cert-track" style={{ borderTop: `10px solid ${band}` }}>
+        {sample && <div aria-hidden="true" style={{ position: "absolute", inset: 0, display: "grid", placeItems: "center", pointerEvents: "none", fontFamily: "var(--display)", fontWeight: 800, fontSize: "clamp(48px, 12vw, 140px)", color: "rgba(80,90,110,.12)", transform: "rotate(-18deg)", letterSpacing: ".08em" }}>SAMPLE</div>}
+        <svg className="bars" viewBox="0 0 200 200" aria-hidden="true">
+          {LINES.map((l, i) => <path key={l.id} d={`M${30 + i * 24} 0 V${120 - i * 8} Q${30 + i * 24} ${150 - i * 8} ${60 + i * 24} ${150 - i * 8} H220`} stroke={l.id === cert.trackId ? l.colorLight : "#d9d6c8"} strokeWidth={l.id === cert.trackId ? 13 : 7} fill="none" strokeLinecap="round" />)}
+        </svg>
+        <div className="cert-brand" style={{ position: "relative", display: "flex", alignItems: "center", gap: 10, fontFamily: "var(--display)", fontWeight: 700 }}>
+          <img src={`${import.meta.env.BASE_URL}ys-monogram.png`} alt="" width="23" height="34" /> Yankee AI Academy
+        </div>
+        <p className="mono" style={{ marginTop: 40, color }}>TRACK CERTIFICATE · {cert.courseCount} COURSES</p>
+        <p style={{ margin: "6px 0 0" }}>This certifies that</p>
+        <p className="name">{cert.name}</p>
+        <p style={{ margin: 0 }}>completed every course in the track</p>
+        <h1 style={{ marginTop: 10, color }}>{cert.trackName}</h1>
+        {t && (
+          <ol className="track-courses" style={{ position: "relative" }}>
+            {t.courses.map((cid) => <li key={cid}>{COURSES[cid]?.title || cid}</li>)}
+          </ol>
+        )}
+        {cert.approvedCount > 0 && <p style={{ fontWeight: 600, color: "#3d6a00" }}>{cert.approvedCount === cert.courseCount ? "Every project" : `${cert.approvedCount} of ${cert.courseCount} projects`} reviewed and approved by a Yankee trainer.</p>}
+        <div className="meta">
+          <span>ISSUED {date(cert.issuedAt).toUpperCase()}</span>
+          <span>CODE {(sample ? "SAMPLE" : code || "").toUpperCase()}</span>
+          <span>CHECK AT {url.replace(/^https?:\/\//, "").toUpperCase()}</span>
+        </div>
+      </div>
+      <div className="no-print" style={{ display: "flex", gap: 12, flexWrap: "wrap", marginTop: 20 }}>
+        {sample ? (
+          <>{t && <Link className="btn primary" to={`/lines/${t.slug}`}>See the {t.name} track</Link>}<Link className="btn" to="/courses">See all courses</Link></>
+        ) : (
+          <>
+            <button className="btn primary" onClick={() => window.print()}>Print or save as PDF</button>
+            <a className="btn" href={`https://www.linkedin.com/sharing/share-offsite/?url=${encodeURIComponent(url)}`} target="_blank" rel="noopener noreferrer">Share on LinkedIn</a>
+            {t && <Link className="btn" to={`/lines/${t.slug}`}>About this track</Link>}
+          </>
+        )}
+      </div>
     </div>
   );
 }

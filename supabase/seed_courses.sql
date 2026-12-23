@@ -38,3 +38,57 @@ insert into public.courses (id, title, lesson_count) values
   ('website', 'Build a simple website', 4),
   ('present', 'Present with confidence', 4)
 on conflict (id) do update set title = excluded.title, lesson_count = excluded.lesson_count;
+
+-- Tracks and the courses in each (a track certificate needs every one).
+insert into public.tracks (id, name) values
+  ('ai', 'AI at Work'),
+  ('auto', 'Automate the Busywork'),
+  ('money', 'Money and Compliance'),
+  ('sales', 'Sales and Customers'),
+  ('mkt', 'Marketing and Content'),
+  ('career', 'Careers and Digital Life')
+on conflict (id) do update set name = excluded.name;
+delete from public.track_courses;
+insert into public.track_courses (track_id, course_id, position) values
+  ('ai', 'ai-basics', 0),
+  ('ai', 'prompting', 1),
+  ('ai', 'research', 2),
+  ('ai', 'data-ai', 3),
+  ('ai', 'agents', 4),
+  ('ai', 'ai-meetings', 5),
+  ('ai', 'ai-lead', 6),
+  ('auto', 'process', 0),
+  ('auto', 'forms', 1),
+  ('auto', 'sheets', 2),
+  ('auto', 'nocode', 3),
+  ('auto', 'agents', 4),
+  ('auto', 'whatsapp', 5),
+  ('auto', 'apps', 6),
+  ('money', 'books', 0),
+  ('money', 'mpesa', 1),
+  ('money', 'sheets', 2),
+  ('money', 'etims', 3),
+  ('money', 'cash', 4),
+  ('money', 'pricing', 5),
+  ('money', 'funding', 6),
+  ('sales', 'prospect', 0),
+  ('sales', 'discovery', 1),
+  ('sales', 'proposals', 2),
+  ('sales', 'crm', 3),
+  ('sales', 'objections', 4),
+  ('sales', 'pricing', 5),
+  ('sales', 'service', 6),
+  ('mkt', 'brand', 0),
+  ('mkt', 'social', 1),
+  ('mkt', 'video', 2),
+  ('mkt', 'crm', 3),
+  ('mkt', 'linkedin', 4),
+  ('mkt', 'ads', 5),
+  ('mkt', 'analytics', 6),
+  ('career', 'digital', 0),
+  ('career', 'safety', 1),
+  ('career', 'cv', 2),
+  ('career', 'freelance', 3),
+  ('career', 'linkedin', 4),
+  ('career', 'website', 5),
+  ('career', 'present', 6);

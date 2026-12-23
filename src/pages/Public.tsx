@@ -1,8 +1,9 @@
 import { useState } from "react";
-import { Link, useParams } from "react-router-dom";
+import { Link, useNavigate, useParams } from "react-router-dom";
 import { COURSES, FORMATS, GOALS, LINES, course, homeLine, lineBySlug, totalLessons } from "../data/curriculum";
 import { Bar, Chip, SITE, TransitArt, lineStyle, usePageTitle } from "../components/ui";
-import { courseShare, useSession } from "../lib/session";
+import { courseShare, errorText, useSession } from "../lib/session";
+import { api } from "../lib/api";
 import NotFound from "./NotFound";
 
 export function Landing() {
@@ -150,9 +151,18 @@ export function CourseCard({ id, color }: { id: string; color: string }) {
 export function LinePage() {
   const { slug } = useParams();
   const l = lineBySlug(slug || "");
-  const { progress } = useSession();
+  const { progress, profile, certs, trackCerts, refresh, toast } = useSession();
+  const nav = useNavigate();
+  const [busy, setBusy] = useState(false);
   usePageTitle(l ? l.name : "Not found");
   if (!l) return <NotFound />;
+  const have = l.courses.filter((id) => certs.some((c) => c.courseId === id)).length;
+  const tcert = trackCerts.find((x) => x.trackId === l.id);
+  const getTrackCert = async () => {
+    setBusy(true);
+    try { const t = await api.issueTrackCertificate(l.id); await refresh(); nav(`/track-certificate/${t.code}`); }
+    catch (x) { toast(errorText(x)); } finally { setBusy(false); }
+  };
   return (
     <>
       <div className="line-hero" style={lineStyle(l.color)}>
@@ -164,6 +174,21 @@ export function LinePage() {
         </div>
       </div>
       <div className="wrap" style={lineStyle(l.color)}>
+        <div className="card track-cert-box" style={{ marginTop: 28, borderLeft: `6px solid ${l.color}` }}>
+          <h3 style={{ margin: 0 }}>Track certificate</h3>
+          {tcert ? (
+            <><p style={{ margin: 0 }}>You finished every course in {l.name}.</p><div><Link className="btn primary" to={`/track-certificate/${tcert.code}`}>View your track certificate</Link></div></>
+          ) : profile ? (
+            <>
+              <p style={{ margin: 0 }}>Get the certificate for all {l.courses.length} courses below to earn the {l.name} track certificate. <b>{have} of {l.courses.length}</b> done.</p>
+              <Bar share={have / l.courses.length} color={l.color} label={`${l.name} track certificates`} />
+              {have >= l.courses.length && <div><button className="btn primary" onClick={getTrackCert} disabled={busy}>Get my track certificate</button></div>}
+            </>
+          ) : (
+            <p style={{ margin: 0 }}>Finish all {l.courses.length} courses below, each with its project, to earn the {l.name} track certificate. <Link to={`/join?next=/lines/${l.slug}`}>Join free</Link> to save your progress.</p>
+          )}
+          {!tcert && <Link className="small" to={`/track-certificate/sample?track=${l.id}`}>See the track certificate you'll earn</Link>}
+        </div>
         <ol className="station-list" aria-label={`${l.name} courses in order`}>
           {l.courses.map((id, i) => {
             const c = COURSES[id];
