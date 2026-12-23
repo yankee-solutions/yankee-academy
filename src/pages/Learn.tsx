@@ -73,6 +73,7 @@ export function CoursePage() {
                 <Link className="btn" to={`/courses/${c.id}/lessons/1`}>Read lesson 1</Link>
               </>
             )}
+            {!cert && <Link className="small" to={`/certificate/sample?course=${c.id}`}>See the certificate you'll earn</Link>}
           </div>
         </aside>
       </div>
@@ -243,7 +244,7 @@ export function ProjectPage() {
             {cert ? <Link className="btn primary" to={`/certificate/${cert.code}`}>View your certificate</Link> : ready ? (
               <><p style={{ marginTop: 0 }}>You've finished every lesson and submitted the project.</p><button className="btn primary" onClick={getCert} disabled={busy}>Get my certificate</button></>
             ) : (
-              <p style={{ margin: 0 }}>Finish all {c.lessons.length} lessons ({done} done) and submit the project to get your certificate.</p>
+              <p style={{ margin: 0 }}>Finish all {c.lessons.length} lessons ({done} done) and submit the project to get your certificate. <Link to={`/certificate/sample?course=${c.id}`}>See a sample</Link>.</p>
             )}
           </div>
         </>

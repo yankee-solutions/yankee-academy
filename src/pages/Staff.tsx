@@ -118,8 +118,13 @@ export function Admin() {
 export function CertificatePage() {
   const { code } = useParams();
   const [cert, setCert] = useState<PublicCertificate | null | undefined>(undefined);
-  usePageTitle("Certificate");
-  useEffect(() => { api.verify(code || "").then(setCert).catch(() => setCert(null)); }, [code]);
+  usePageTitle((code || "").toLowerCase() === "sample" ? "Sample certificate" : "Certificate");
+  const sample = (code || "").toLowerCase() === "sample";
+  const sampleCourse = sample ? course(new URLSearchParams(location.search).get("course") || "") || Object.values(COURSES)[0] : undefined;
+  useEffect(() => {
+    if (sampleCourse) { setCert({ name: "Your Name Here", courseId: sampleCourse.id, courseTitle: sampleCourse.title, issuedAt: new Date().toISOString(), projectApproved: true }); return; }
+    api.verify(code || "").then(setCert).catch(() => setCert(null));
+  }, [code]); // eslint-disable-line react-hooks/exhaustive-deps
   if (cert === undefined) return <div className="wrap page"><p className="muted">Checking certificate…</p></div>;
   if (!cert) return (
     <div className="narrow page"><span className="eyebrow">Certificate check</span><h1>No certificate <em>found.</em></h1>
@@ -130,7 +135,13 @@ export function CertificatePage() {
   const url = `${location.origin}/certificate/${code}`;
   return (
     <div className="wrap page">
-      <div className="cert">
+      {sample && (
+        <div className="alert no-print" role="note" style={{ marginBottom: 16 }}>
+          <b>Sample certificate.</b> This is what you get when you finish every lesson of a course and submit its project. Yours shows your name, the date and a code anyone can check here.
+        </div>
+      )}
+      <div className="cert" style={sample ? { position: "relative" } : undefined}>
+        {sample && <div aria-hidden="true" style={{ position: "absolute", inset: 0, display: "grid", placeItems: "center", pointerEvents: "none", fontFamily: "var(--display)", fontWeight: 800, fontSize: "clamp(48px, 12vw, 140px)", color: "rgba(80,90,110,.12)", transform: "rotate(-18deg)", letterSpacing: ".08em" }}>SAMPLE</div>}
         <svg className="bars" viewBox="0 0 200 200" aria-hidden="true">
           {LINES.map((l, i) => <path key={l.id} d={`M${30 + i * 24} 0 V${120 - i * 8} Q${30 + i * 24} ${150 - i * 8} ${60 + i * 24} ${150 - i * 8} H220`} stroke={l.colorLight} strokeWidth="9" fill="none" strokeLinecap="round" />)}
         </svg>
@@ -150,11 +161,18 @@ export function CertificatePage() {
           <span>CHECK AT {url.replace(/^https?:\/\//, "").toUpperCase()}</span>
         </div>
       </div>
+      {sample ? (
+        <div className="no-print" style={{ display: "flex", gap: 12, flexWrap: "wrap", marginTop: 20 }}>
+          {c && <Link className="btn primary" to={`/courses/${c.id}`}>Start this course</Link>}
+          <Link className="btn" to="/courses">See all courses</Link>
+        </div>
+      ) : (
       <div className="no-print" style={{ display: "flex", gap: 12, flexWrap: "wrap", marginTop: 20 }}>
         <button className="btn primary" onClick={() => window.print()}>Print or save as PDF</button>
         <a className="btn" href={`https://www.linkedin.com/sharing/share-offsite/?url=${encodeURIComponent(url)}`} target="_blank" rel="noopener noreferrer">Share on LinkedIn</a>
         {c && <Link className="btn" to={`/courses/${c.id}`}>About this course</Link>}
       </div>
+      )}
     </div>
   );
 }
