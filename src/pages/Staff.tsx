@@ -51,7 +51,7 @@ export function Trainer() {
             <p style={{ margin: "10px 0", wordBreak: "break-all" }}><a href={s.url} target="_blank" rel="noopener noreferrer nofollow">{s.url}</a></p>
             {s.note && <p className="muted" style={{ marginTop: 0 }}>{s.note}</p>}
             <p className="small muted" style={{ marginTop: 0 }}>Brief: {COURSES[s.courseId]?.project}</p>
-            {COURSES[s.courseId]?.exam && <Rubric id={s.id} checks={COURSES[s.courseId]!.exam!.checks} answers={COURSES[s.courseId]!.exam!.answer_key || []} />}
+            {COURSES[s.courseId]?.exam && <Rubric id={s.id} courseId={s.courseId} checks={COURSES[s.courseId]!.exam!.checks} />}
             <label className="field"><span>Feedback</span><textarea id={"fb-" + s.id} defaultValue={s.feedback || ""} maxLength={2000} /></label>
             <div style={{ display: "flex", gap: 10, flexWrap: "wrap" }}>
               <button className="btn primary small" onClick={() => review(s, "approved")}>Approve</button>
@@ -186,17 +186,20 @@ export function CertificatePage() {
 }
 
 /** Trainer checklist for a practical exam. Approve needs every box ticked; unticked items prefill feedback. */
-function Rubric({ id, checks, answers }: { id: string; checks: string[]; answers: string[] }) {
+function Rubric({ id, courseId, checks }: { id: string; courseId: string; checks: string[] }) {
+  const [answers, setAnswers] = useState<string[] | null>(null);
+  const loadKey = () => { if (answers === null) api.examKey(courseId).then(setAnswers).catch(() => setAnswers([])); };
   return (
     <div className="rubric">
       <b>Marking checklist</b>
       {checks.map((c, i) => (
         <label key={i}><input type="checkbox" id={`rb-${id}-${i}`} /> <span>{c}</span></label>
       ))}
-      {answers.length > 0 && (
-        <details style={{ marginTop: 6 }}><summary className="small">Answer key for the practice data</summary>
-          <ul className="small" style={{ margin: "6px 0 0" }}>{answers.map((a, i) => <li key={i}>{a}</li>)}</ul></details>
-      )}
+      <details style={{ marginTop: 6 }} onToggle={loadKey}><summary className="small">Answer key</summary>
+        {answers === null ? <p className="small muted">Loading…</p>
+          : answers.length ? <ul className="small" style={{ margin: "6px 0 0" }}>{answers.map((a, i) => <li key={i}>{a}</li>)}</ul>
+          : <p className="small muted">No fixed answers for this exam: mark against the checklist.</p>}
+      </details>
     </div>
   );
 }

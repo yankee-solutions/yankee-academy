@@ -1,0 +1,39 @@
+SKU,Item,Category,Supplier ID,Unit cost,Selling price,In stock,Reorder level
+HW-001,Cement 50kg,Cement and blocks,SUP01,720,960,59,20
+HW-002,Ballast (tonne),Cement and blocks,SUP01,2600,3270,64,20
+HW-003,Sand (tonne),Cement and blocks,SUP01,2100,2690,55,30
+HW-004,Concrete block 6in,Cement and blocks,SUP01,62,80,18,10
+HW-005,Lime 25kg,Cement and blocks,SUP01,480,570,34,10
+HW-006,Iron sheet 3m g30,Roofing,SUP02,780,980,7,10
+HW-007,Iron sheet 3m g28,Roofing,SUP02,1050,1320,28,20
+HW-008,Ridge cap 2m,Roofing,SUP02,420,550,9,10
+HW-009,Roofing nails 1kg,Roofing,SUP02,260,330,17,20
+HW-010,Gutter 3m,Roofing,SUP02,900,1160,8,10
+HW-011,Emulsion 20L white,Paint,SUP03,5200,6720,12,5
+HW-012,Emulsion 4L white,Paint,SUP03,1250,1560,15,10
+HW-013,Gloss 4L,Paint,SUP03,1900,2480,9,20
+HW-014,Undercoat 4L,Paint,SUP03,1300,1640,4,20
+HW-015,Paint brush 3in,Paint,SUP03,180,240,10,20
+HW-016,Roller set,Paint,SUP03,650,770,25,10
+HW-017,PVC pipe 1in 6m,Plumbing,SUP04,520,700,58,20
+HW-018,PVC pipe 4in 6m,Plumbing,SUP04,1450,1730,15,20
+HW-019,Tap brass,Plumbing,SUP04,650,880,15,10
+HW-020,Water tank 1000L,Plumbing,SUP04,11800,15070,9,3
+HW-021,Elbow 1in,Plumbing,SUP04,45,60,18,10
+HW-022,Teflon tape,Plumbing,SUP04,30,40,30,10
+HW-023,Sink mixer,Plumbing,SUP04,3200,3780,12,5
+HW-024,Cable 2.5mm 100m,Electrical,SUP05,7800,9970,0,2
+HW-025,Socket double,Electrical,SUP05,320,430,66,20
+HW-026,Switch single,Electrical,SUP05,160,210,144,50
+HW-027,LED bulb 12W,Electrical,SUP05,190,250,55,20
+HW-028,Conduit 20mm,Electrical,SUP05,120,160,115,50
+HW-029,Consumer unit 8-way,Electrical,SUP05,4300,5730,5,2
+HW-030,Wheelbarrow,Tools,SUP06,4800,6450,10,3
+HW-031,Spade,Tools,SUP06,650,860,16,5
+HW-032,Hammer,Tools,SUP06,550,650,14,10
+HW-033,Tape measure 5m,Tools,SUP06,280,350,49,20
+HW-034,Spirit level,Tools,SUP06,900,1170,4,5
+HW-035,Trowel,Tools,SUP06,320,430,4,10
+HW-036,Hacksaw,Tools,SUP06,600,750,17,10
+HW-037,Claw bar,Tools,SUP06,1100,1470,68,20
+HW-038,Panga,Tools,SUP06,400,490,10,10

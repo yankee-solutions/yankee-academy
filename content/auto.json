@@ -90,7 +90,34 @@
           "why": "Time saved is a comparison between before and after. Without measuring before, any figure you give afterwards is a guess."
         }
       }
-    ]
+    ],
+    "exam": {
+      "title": "Practical exam: map one process and find what to automate",
+      "intro": "Map one real process from start to finish and mark the steps worth automating. Use your own job or business. If you don't have one, use the Baraka Hardware case study.",
+      "data": [
+        {
+          "label": "Case study: Baraka Hardware (TXT)",
+          "href": "/practice/case-study-baraka-hardware.txt"
+        }
+      ],
+      "steps": [
+        "Pick one process that happens at least weekly, such as taking an order, paying a supplier or onboarding a customer.",
+        "Watch it or interview the person who does it. Write every step, who does it, which tool, and how long it takes.",
+        "Draw it as a flowchart (draw.io, Canva, Miro or on paper and photographed).",
+        "Mark repeat steps, waiting steps and steps where mistakes happen.",
+        "Pick the 3 best steps to automate and say how (a form, a formula, Apps Script, Zapier, WhatsApp, AI).",
+        "Estimate the time saved per week and write a one-page procedure for the improved process."
+      ],
+      "submit": "Share a doc with the flowchart, the step table and the procedure. Share it as 'Anyone with the link can view' and paste the link.",
+      "checks": [
+        "Every step has an owner, tool and time.",
+        "Flowchart matches the step table.",
+        "Repeat, waiting and error-prone steps are marked.",
+        "3 automation ideas with a realistic tool each.",
+        "Time saved is estimated with simple workings.",
+        "Procedure is clear enough for a new staff member."
+      ]
+    }
   },
   "forms": {
     "summary": "Build an enquiry form that saves every reply in a sheet, sends a confirmation email and is shared safely with the right people.",
@@ -183,7 +210,34 @@
           "why": "Least access is safest. The rider only needs to read, so viewer access is enough and protects the data from accidental changes or resharing."
         }
       }
-    ]
+    ],
+    "exam": {
+      "title": "Practical exam: an enquiry form that files and replies",
+      "intro": "Build a working enquiry system: a form, a sheet that fills itself, and an automatic confirmation.",
+      "data": [
+        {
+          "label": "Case study: Baraka Hardware (TXT)",
+          "href": "/practice/case-study-baraka-hardware.txt"
+        }
+      ],
+      "steps": [
+        "Create a Google Form (or Microsoft Form) for customer enquiries: name, phone, email, what they need, budget, preferred contact method.",
+        "Use the right question types: dropdowns and multiple choice where possible, and required fields only where needed.",
+        "Link it to a sheet. Add columns for Status (dropdown: New, Contacted, Quoted, Won, Lost) and Owner.",
+        "Set up an automatic confirmation email to the customer (Apps Script, a form add-on, or Zapier).",
+        "Set up a notification to the business when a new enquiry arrives.",
+        "Submit 5 test enquiries, and check permissions: only staff can edit the sheet; the public can only fill the form."
+      ],
+      "submit": "Paste the public form link and the sheet link (view only). Add a 2 to 3 minute screen recording (Loom or Google Drive link) in the note box showing a test submission, the confirmation email and the new row.",
+      "checks": [
+        "Form uses sensible question types and validation.",
+        "Responses land in the sheet automatically.",
+        "Status dropdown and Owner column added.",
+        "Customer receives a confirmation email.",
+        "Business is notified of new enquiries.",
+        "Sheet is not editable by the public."
+      ]
+    }
   },
   "sheets": {
     "summary": "Build a live spreadsheet tracker with reliable formulas, lookups, dropdowns, protected ranges and a one-tab summary.",
@@ -276,7 +330,38 @@
           "why": "A dashboard is only useful if it reflects the latest data. Formulas update automatically; typed figures go stale and mislead."
         }
       }
-    ]
+    ],
+    "exam": {
+      "title": "Practical exam: a live stock tracker",
+      "intro": "Build a stock tracker for a hardware shop using the practice data. Everyone uses the same files, so numbers can be checked exactly.",
+      "data": [
+        {
+          "label": "Stock list (CSV)",
+          "href": "/practice/stock-sample.csv"
+        },
+        {
+          "label": "Suppliers (CSV)",
+          "href": "/practice/suppliers-sample.csv"
+        }
+      ],
+      "steps": [
+        "Import stock-sample.csv into a tab called Stock and suppliers-sample.csv into a tab called Suppliers.",
+        "Add columns with formulas: Stock value (Unit cost × In stock), Margin % ((Price − Cost) ÷ Price), and Status ('Reorder' if In stock ≤ Reorder level, else 'OK').",
+        "Use XLOOKUP to bring each item's supplier name and phone onto the Stock tab.",
+        "Add a dropdown in a new column 'Order placed?' (Yes or No) and protect the formula columns.",
+        "On a Summary tab: total stock value, number of items to reorder, stock value by category (pivot table or SUMIF), and a FILTER list of items to reorder with supplier phone numbers.",
+        "Add conditional formatting so 'Reorder' rows turn red."
+      ],
+      "submit": "Share the sheet. Share it as 'Anyone with the link can view' and paste the link.",
+      "checks": [
+        "Stock value, margin and status formulas are correct.",
+        "XLOOKUP pulls the right supplier and phone (trainer checks HW-017).",
+        "Summary shows the right stock value and reorder count.",
+        "Value by category is correct.",
+        "FILTER list shows only items to reorder.",
+        "Formula columns are protected and the dropdown works."
+      ]
+    }
   },
   "nocode": {
     "summary": "Build, test and maintain reliable automations in Zapier or Make that move data between your email, sheets and CRM.",
@@ -369,7 +454,34 @@
           "why": "Usage is counted per step. Stopping unwanted runs early avoids paying for steps that would have been wasted."
         }
       }
-    ]
+    ],
+    "exam": {
+      "title": "Practical exam: three working automations",
+      "intro": "Build three automations in Zapier or Make (free plans are enough) that move real data between apps.",
+      "data": [
+        {
+          "label": "Case study: Baraka Hardware (TXT)",
+          "href": "/practice/case-study-baraka-hardware.txt"
+        }
+      ],
+      "steps": [
+        "Automation 1: a new Google Form response creates a row in a sheet and sends you an email or Slack message.",
+        "Automation 2: a new row in a 'Leads' sheet creates a contact in a free CRM (HubSpot or Zoho) or a card in Trello.",
+        "Automation 3: your choice, with at least one filter (for example, only enquiries over KES 50,000).",
+        "Add a way to stop duplicates in at least one automation (a lookup step or a 'processed' column).",
+        "Run each one at least 3 times with test data and screenshot the run history.",
+        "Write a short table: what each automation does, the monthly task count you expect, and whether the free plan covers it."
+      ],
+      "submit": "Share a doc with screenshots of each automation's steps, the run history and the table. Share it as 'Anyone with the link can view' and paste the link. Add a 2 to 3 minute screen recording (Loom or Google Drive link) in the note box showing one running end to end.",
+      "checks": [
+        "Three automations, each with a trigger and at least one action.",
+        "At least one filter used correctly.",
+        "Duplicates are prevented in at least one.",
+        "Run history shows successful test runs.",
+        "Costs and task counts are worked out.",
+        "Someone else could follow the doc to fix it."
+      ]
+    }
   },
   "whatsapp": {
     "summary": "Set up WhatsApp Business with a catalogue, labels, quick replies and a simple FAQ bot that hands over to a person, while respecting customer consent and privacy.",
@@ -462,7 +574,34 @@
           "why": "A broadcast list delivers privately to people who saved your number, without exposing customers' numbers to each other or messaging people who never agreed."
         }
       }
-    ]
+    ],
+    "exam": {
+      "title": "Practical exam: a WhatsApp Business setup with hand-off",
+      "intro": "Set up WhatsApp Business the way a small business should, with a simple FAQ bot that hands over to a person.",
+      "data": [
+        {
+          "label": "Case study: Baraka Hardware (TXT)",
+          "href": "/practice/case-study-baraka-hardware.txt"
+        }
+      ],
+      "steps": [
+        "Set up a WhatsApp Business profile (use a spare number or a test account): name, category, description, hours, address and website or email.",
+        "Add a catalogue with at least 6 products or services, with prices and photos.",
+        "Create a greeting message, an away message and at least 6 quick replies for common questions.",
+        "Create labels for the sales stages (New enquiry, Quote sent, Paid, Delivered) and label 3 test chats.",
+        "Build a simple FAQ bot (WhatsApp Business 'automations', or a free tool such as a chatbot builder trial) that answers 3 common questions and offers 'Talk to a person'.",
+        "Write the opt-in and privacy note you will show customers, and the rule for what you will never send (spam, bulk messages without consent)."
+      ],
+      "submit": "Share a doc with screenshots of the profile, catalogue, quick replies, labels and the bot flow. Share it as 'Anyone with the link can view' and paste the link.",
+      "checks": [
+        "Profile is complete and professional.",
+        "Catalogue has at least 6 items with prices.",
+        "Greeting, away message and 6 quick replies set.",
+        "Labels match the sales stages.",
+        "Bot answers questions and hands over to a person.",
+        "Opt-in and privacy note follow WhatsApp's rules."
+      ]
+    }
   },
   "apps": {
     "summary": "Plan, build and hand over a small no-code app your team can use for requests, approvals or stock.",
@@ -555,7 +694,34 @@
           "why": "A well-handed-over app has a trained backup owner, documentation and routines, so it does not depend on one person."
         }
       }
-    ]
+    ],
+    "exam": {
+      "title": "Practical exam: an internal tool your team could use",
+      "intro": "Build a small no-code app for requests, approvals or stock (AppSheet, Glide, Softr or Power Apps; free tiers are fine).",
+      "data": [
+        {
+          "label": "Case study: Baraka Hardware (TXT)",
+          "href": "/practice/case-study-baraka-hardware.txt"
+        }
+      ],
+      "steps": [
+        "Pick one need from your work or the case study, for example: staff request stock from the store, and the manager approves.",
+        "Design the data first: list the tables and columns (for example Requests: ID, item, qty, requested by, status, approved by, date).",
+        "Build the app with at least 3 screens: a list, a form to add a request, and a detail view.",
+        "Add roles: staff can create and see their own requests; the manager can approve or reject.",
+        "Add a notification when a request is submitted and when it's approved.",
+        "Test it with 5 requests, then write a one-page handover: how to add users, where the data is, and who to call."
+      ],
+      "submit": "Share the app link (or say you'll add the trainer as a user when asked) and the handover doc. Add a 2 to 3 minute screen recording (Loom or Google Drive link) in the note box showing a request going from staff to approval.",
+      "checks": [
+        "Data structure is clear and sensible.",
+        "At least 3 working screens.",
+        "Roles limit what each person can see and do.",
+        "Notifications fire on submit and approval.",
+        "5 test requests in the data.",
+        "Handover doc explains ownership and support."
+      ]
+    }
   },
   "apps-script": {
     "summary": "Write small Google Apps Script programs that save hours: custom menus, emails sent from a sheet, scheduled reports and safe error handling. No coding background needed; every step is shown.",
@@ -723,20 +889,14 @@
       "submit": "Share the sheet as 'Anyone with the link: Viewer' and paste that link. In the note box, paste a link to a 2 to 3 minute screen recording (Loom or Google Drive) showing: the Yankee Tools menu, Show total paid, an email arriving, a second Send confirmations run sending 0, and your Triggers page.",
       "checks": [
         "Yankee Tools menu appears with the three items (seen in the recording).",
-        "Show total paid shows KES 195,250 for the practice data.",
-        "Flag big orders marks exactly 7 rows as 'Big order' in column I.",
+        "Show total paid shows the right total (see answer key).",
+        "Flag big orders marks the right number of rows (see answer key) in column I.",
         "Confirmation emails arrive and column H fills with a date for those rows.",
         "A second Send confirmations run sends 0 emails.",
         "Errors are caught and written to the Log tab (shown in the recording or clear in the code).",
         "A daily time trigger for the summary exists, in Nairobi time.",
         "No passwords or API keys appear in the code.",
         "The README tab explains each function, the trigger and the owner."
-      ],
-      "answer_key": [
-        "Total paid (Status = Paid): KES 195,250",
-        "Big orders (Amount ≥ 10,000): 7 rows",
-        "Unpaid orders: 5",
-        "Rows of data: 30"
       ]
     }
   },
@@ -905,21 +1065,15 @@
       ],
       "submit": "Share the dashboard sheet as 'Anyone with the link: Viewer' and paste that link. In the note box, paste a link to a 2 to 3 minute screen recording showing: the branch filter changing the numbers, refreshData after adding one sale in Sales source, the summary email, and your Triggers page.",
       "checks": [
-        "Total sales shows KES 3,355,631 and Orders shows 320 for All branches.",
-        "Average order shows KES 10,486 (rounded).",
-        "Best branch shows Nairobi CBD.",
-        "Choosing Westlands shows KES 948,833 and 94 orders.",
+        "Total sales and Orders match the answer key for All branches.",
+        "Average order matches the answer key (rounded).",
+        "Best branch matches the answer key.",
+        "Choosing Westlands shows the sales and order count in the answer key.",
         "Three charts with clear titles: by month, by branch, by payment method.",
         "'Last updated' changes when refreshData runs, and a new sale in Sales source appears in the totals.",
         "Triggers exist for refreshData and for the Monday summary email, in Nairobi time.",
         "The summary email arrives with formatted numbers and a link to the dashboard.",
         "Data and Calc tabs are protected; no personal data is shown on the Dashboard."
-      ],
-      "answer_key": [
-        "Total sales: KES 3,355,631 from 320 orders (average KES 10,486)",
-        "By branch: Nairobi CBD 1,326,117 · Westlands 948,833 (94 orders) · Kisumu 555,589 · Mombasa 525,092",
-        "By month: Oct 2026 1,180,380 · Nov 946,331 · Dec 1,228,920",
-        "By payment: M-Pesa 1,994,913 (about 59%) · Cash 721,336 · Card 639,382"
       ]
     }
   }

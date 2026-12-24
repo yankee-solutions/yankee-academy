@@ -90,7 +90,38 @@
           "why": "The close confirms the month's records are complete and reconciled. It builds on daily habits rather than replacing them, and filing decisions belong with your accountant."
         }
       }
-    ]
+    ],
+    "exam": {
+      "title": "Practical exam: record and reconcile one month",
+      "intro": "Use the same practice files as everyone else: one month's cash book and the bank statement for Baraka Hardware.",
+      "data": [
+        {
+          "label": "Cash book (CSV)",
+          "href": "/practice/cash-book-sample.csv"
+        },
+        {
+          "label": "Bank statement (CSV)",
+          "href": "/practice/bank-statement-sample.csv"
+        }
+      ],
+      "steps": [
+        "Import cash-book-sample.csv and bank-statement-sample.csv into a spreadsheet (or a free trial of accounting software).",
+        "Add a running balance to the cash book, starting from the opening balance of KES 85,000.",
+        "Total money in, money out and spending by category.",
+        "Tick off each cash book line against the bank statement. List what is on one but not the other.",
+        "Prepare a bank reconciliation: adjust the cash book for items the bank knows about, and the bank balance for items still in transit. Both must agree.",
+        "Write a one-paragraph month-end note for the owner: income, spending, net, and anything to follow up."
+      ],
+      "submit": "Share the spreadsheet or exported reports. Share it as 'Anyone with the link can view' and paste the link.",
+      "checks": [
+        "Running balance in the cash book is correct.",
+        "Money in, money out and category totals match the answer key.",
+        "All 4 reconciling items found.",
+        "Adjusted cash book and adjusted bank balance agree.",
+        "Bank charges are recorded in the cash book after reconciling.",
+        "The owner's note is clear and accurate."
+      ]
+    }
   },
   "mpesa": {
     "summary": "Choose the right M-Pesa business option, reconcile your statements, handle reversals safely and feed M-Pesa data into your books.",
@@ -183,7 +214,38 @@
           "why": "Moving money between your own accounts does not change what the business earned or spent. Recording it as income or expense would distort your figures."
         }
       }
-    ]
+    ],
+    "exam": {
+      "title": "Practical exam: reconcile a till statement",
+      "intro": "Match an M-Pesa till statement against the shop's own sales record, and spot the problems. Everyone uses the same files.",
+      "data": [
+        {
+          "label": "Till statement (CSV)",
+          "href": "/practice/mpesa-till-statement-sample.csv"
+        },
+        {
+          "label": "Shop sales record (CSV)",
+          "href": "/practice/shop-sales-record-sample.csv"
+        }
+      ],
+      "steps": [
+        "Import mpesa-till-statement-sample.csv and shop-sales-record-sample.csv into a spreadsheet.",
+        "Use XLOOKUP or MATCH on the M-Pesa code to find, for every statement payment, whether it is in the shop record, and the other way round.",
+        "List: payments on the statement but not in the record; records not on the statement; reversals.",
+        "Separate real sales from settlements to the bank.",
+        "Work out the real takings for the period.",
+        "Write a short note to the owner: what went wrong, which one looks like fraud, and 3 rules for staff to prevent it (for example, always confirm on the till, never trust an SMS alone)."
+      ],
+      "submit": "Share the spreadsheet. Share it as 'Anyone with the link can view' and paste the link.",
+      "checks": [
+        "Lookups match codes in both directions.",
+        "Both missing records found.",
+        "The reversal is found and taken out of sales.",
+        "The fake payment is flagged as a fraud sign.",
+        "Settlements are treated as transfers, not sales or expenses.",
+        "Real takings match the answer key, and the staff rules are sensible."
+      ]
+    }
   },
   "etims": {
     "summary": "Explain what eTIMS is, issue and check electronic invoices with good habits, and build a simple invoice checklist for your team.",
@@ -276,7 +338,34 @@
           "why": "Official notices need a qualified professional who can look at your actual records. Chatbots and guesswork cannot take responsibility for the outcome."
         }
       }
-    ]
+    ],
+    "exam": {
+      "title": "Practical exam: an eTIMS invoice and receipt checklist",
+      "intro": "Write the checklist a team would use so every purchase and trip comes back with a valid electronic invoice. This is a practical exercise, not tax advice: confirm details with a tax adviser or KRA.",
+      "data": [
+        {
+          "label": "Case study: Baraka Hardware (TXT)",
+          "href": "/practice/case-study-baraka-hardware.txt"
+        }
+      ],
+      "steps": [
+        "List the purchases and expenses your team (or Baraka Hardware) makes in a typical month: stock, fuel, travel, meals, repairs.",
+        "For each, write what a valid eTIMS invoice must show and how staff can check it (for example, the KRA PIN, the invoice number and the QR code, checked on the KRA checker).",
+        "Write the steps staff follow when a supplier can't issue an eTIMS invoice.",
+        "Write a one-page checklist staff can keep on their phone.",
+        "Add a simple monthly routine: who collects invoices, where they are stored, and when they go to the accountant.",
+        "List 3 questions to ask your tax adviser, rather than guessing."
+      ],
+      "submit": "Share the checklist and routine. Share it as 'Anyone with the link can view' and paste the link.",
+      "checks": [
+        "Covers the team's real purchase types.",
+        "Explains how to check an invoice is valid.",
+        "Clear steps when a supplier can't issue one.",
+        "Checklist fits on one phone screen or one page.",
+        "Monthly routine names an owner and a deadline.",
+        "No tax advice is invented; open questions go to an adviser."
+      ]
+    }
   },
   "cash": {
     "summary": "Build and maintain a 13-week cash-flow forecast, manage late payers and deposits, and test how your business would cope with a slow month or a big order.",
@@ -369,7 +458,34 @@
           "why": "The timing gap between buying stock and receiving payment can drain cash, even when the order is profitable."
         }
       }
-    ]
+    ],
+    "exam": {
+      "title": "Practical exam: a 13-week cash-flow forecast",
+      "intro": "Build a 13-week cash forecast from the same plan as everyone else, find the danger week, and fix it.",
+      "data": [
+        {
+          "label": "Cash plan (CSV)",
+          "href": "/practice/cash-plan-sample.csv"
+        }
+      ],
+      "steps": [
+        "Import cash-plan-sample.csv. It lists money in and out, and the weeks each one happens.",
+        "Build a sheet with weeks 1 to 13 across the top (week 1 starts 4 January 2027) and each item down the side.",
+        "Add totals for money in, money out, net, and the closing balance each week. The opening balance is KES 120,000.",
+        "Add a line chart of the closing balance.",
+        "Find the lowest week. Then build a second scenario that keeps the balance above KES 20,000 every week: for example, ask for a bigger deposit, delay a payment, or spread the stock purchase. Show your change.",
+        "Write 3 sentences for the owner: when cash gets tight, why, and what to do."
+      ],
+      "submit": "Share the sheet. Share it as 'Anyone with the link can view' and paste the link.",
+      "checks": [
+        "Every item is in the right weeks.",
+        "Weekly closing balances match the answer key.",
+        "The lowest week is found, and the chart shows it.",
+        "Scenario 2 stays above KES 20,000 every week, with a realistic change.",
+        "Formulas, not typed numbers, drive the balances.",
+        "The owner's note is accurate and practical."
+      ]
+    }
   },
   "pricing": {
     "summary": "Work out your real costs, set prices based on value, build simple packages and raise prices with care.",
@@ -462,7 +578,38 @@
           "why": "Respectful notice, a clear reason and options help customers adjust. Hidden or unfair increases damage trust."
         }
       }
-    ]
+    ],
+    "exam": {
+      "title": "Practical exam: a price sheet with real margins",
+      "intro": "Cost and price five products for a small kitchen business. Everyone uses the same numbers, so prices can be checked.",
+      "data": [
+        {
+          "label": "Product costs (CSV)",
+          "href": "/practice/costing-sample.csv"
+        },
+        {
+          "label": "Overheads (CSV)",
+          "href": "/practice/overheads-sample.csv"
+        }
+      ],
+      "steps": [
+        "Import costing-sample.csv and overheads-sample.csv.",
+        "Work out the overhead per unit (monthly overheads ÷ expected units).",
+        "Work out the full cost per unit: ingredients + packaging + prep minutes × labour rate + overhead per unit.",
+        "Set a price for a 40% gross margin, rounded up to the next KES 10.",
+        "Design 3 packages (for example, an office lunch plan for 10 people a day for a month) with a package price and margin.",
+        "Write a discount rule: the most you'll give, and when (for example, 5% for orders of 50+ boxes, never below 30% margin)."
+      ],
+      "submit": "Share the sheet. Share it as 'Anyone with the link can view' and paste the link.",
+      "checks": [
+        "Overhead per unit is correct.",
+        "Full cost per product matches the answer key.",
+        "Prices for a 40% margin match the answer key.",
+        "3 packages with prices and margins worked out.",
+        "Discount rule protects a minimum margin.",
+        "Formulas update if a cost changes."
+      ]
+    }
   },
   "funding": {
     "summary": "Choose the right type of funding for your situation, find open calls, write a scorable proposal and prepare a budget you can report against.",
@@ -555,6 +702,33 @@
           "why": "Funders expect to approve changes in advance. Asking first protects trust and keeps your reporting clean."
         }
       }
-    ]
+    ],
+    "exam": {
+      "title": "Practical exam: a grant application draft",
+      "intro": "Draft an application for a real, currently open grant or competition that fits your organisation or the case study.",
+      "data": [
+        {
+          "label": "Case study: Baraka Hardware (TXT)",
+          "href": "/practice/case-study-baraka-hardware.txt"
+        }
+      ],
+      "steps": [
+        "Find a real open call (for example, on fundsforngos.org, the Hustler Fund, KEPSA, Mastercard Foundation or county youth funds). Paste the link and deadline.",
+        "Check the eligibility rules one by one and show that you meet them.",
+        "Write the main sections the call asks for, usually: problem, solution, who benefits, team, plan and results you will measure.",
+        "Make a budget table that adds up and matches what the funder allows.",
+        "Score your own draft against the funder's criteria (or a standard rubric), and improve the weakest section.",
+        "List the documents you would attach, and who will report on the grant if you win."
+      ],
+      "submit": "Share the draft and budget. Share it as 'Anyone with the link can view' and paste the link.",
+      "checks": [
+        "A real, open call with a link and deadline.",
+        "Eligibility is checked point by point.",
+        "Sections answer what the funder asks, in plain words.",
+        "Measurable results (numbers and dates).",
+        "Budget adds up and follows the funder's rules.",
+        "Self-scoring shows what was improved."
+      ]
+    }
   }
 }

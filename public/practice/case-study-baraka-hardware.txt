@@ -1,0 +1,18 @@
+PRACTICE CASE STUDY (made-up business, for Yankee AI Academy exams)
+
+Baraka Hardware, Kitengela (Kajiado County)
+- Sells building materials, tools, paint, plumbing and electrical items.
+- Founded 2019 by Grace Wambui. 9 staff: 1 manager, 4 shop staff, 2 drivers, 1 storekeeper, 1 accounts clerk.
+- Open Monday to Saturday 7:30 am to 6:30 pm, Sunday 10 am to 2 pm.
+- Customers: walk-in fundis (builders), homeowners building in Kitengela, Athi River and Isinya, and small contractors on credit.
+- Takes M-Pesa (Till), cash, bank transfer and card. Contractors get 30 days credit.
+- Delivers within 15 km with its own pickup: KES 500 within Kitengela town, KES 1,000 up to 15 km, free on orders over KES 50,000.
+- Monthly sales about KES 2.4 million. Gross margin about 22%.
+- Problems the owner talks about:
+  1. Orders come in by WhatsApp, phone and walk-in, and some get lost.
+  2. Stock runs out of fast movers (cement, iron sheets, nails) while slow items gather dust.
+  3. Contractors pay late; the owner does not know how much cash she will have next month.
+  4. Staff answer the same customer questions all day (delivery fees, opening hours, prices).
+  5. Hardly any online presence: no website, an unclaimed Google profile, a Facebook page last updated in 2023.
+  6. Competition from two bigger hardware stores on the Namanga road.
+- Goal for next year: grow sales by 25% and open a second branch in Isinya.

@@ -83,3 +83,7 @@ psql -d academy -f supabase/schema.sql
 psql -d academy -f supabase/seed_courses.sql
 psql -f supabase/tests/rls_test.sql        # each "expect ERROR" line must error
 ```
+
+### Practical exams and answer keys
+
+Every course has a practical exam (`exam` in `content/<line>.json`), with shared practice files in `public/practice/`. Answer keys are **not** in this public repo: they live in the Supabase `exam_keys` table, which only trainers and admins can read, and are loaded in the Trainer checklist. To change them, edit a local, git-ignored `supabase/private/exam_keys.json`, run `npm run content`, and run the generated `supabase/private/seed_exam_keys.sql` in the Supabase SQL editor.

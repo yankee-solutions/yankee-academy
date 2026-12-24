@@ -10,3 +10,6 @@ dist-preview/
 .DS_Store
 __pycache__/
 .embedded/
+
+# Exam answer keys: never commit (the repo is public). The live copy is in the Supabase exam_keys table.
+supabase/private/

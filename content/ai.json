@@ -90,7 +90,34 @@
           "why": "AI can invent studies and numbers. Only checking the real source tells you whether the claim is true; the AI saying it is sure proves nothing."
         }
       }
-    ]
+    ],
+    "exam": {
+      "title": "Practical exam: an AI task map for your job",
+      "intro": "Show you know where AI helps and where it must not be trusted, using a real job. Use your own job or business. If you don't have one, use the Baraka Hardware case study.",
+      "data": [
+        {
+          "label": "Case study: Baraka Hardware (TXT)",
+          "href": "/practice/case-study-baraka-hardware.txt"
+        }
+      ],
+      "steps": [
+        "Write down 15 tasks you (or one role in the case study) do in a normal week, with roughly how long each takes.",
+        "Pick the 5 where AI can help. For each, name the assistant you'd use (ChatGPT, Claude, Gemini or Copilot) and why.",
+        "Try each of the 5 for real. Paste the prompt you used and a short extract of the answer.",
+        "Pick 3 tasks AI should not touch, and give the reason: personal data, money decisions, legal risk, or facts that must be exact.",
+        "Find one answer where the AI made a mistake or made something up. Show the wrong part and how you checked it.",
+        "Write a 3-line privacy rule for yourself: what never goes into a chatbot."
+      ],
+      "submit": "Put it on one page in a Google Doc or PDF. Share it as 'Anyone with the link can view' and paste the link.",
+      "checks": [
+        "15 real tasks listed, with time estimates.",
+        "5 AI tasks, each tried for real, with the prompt and an answer extract.",
+        "3 'do not use AI' tasks with a sound reason for each.",
+        "One AI mistake shown, with how it was caught.",
+        "A privacy rule that names personal and customer data.",
+        "Fits on one page and is written in plain words."
+      ]
+    }
   },
   "prompting": {
     "summary": "You will be able to write clear prompts, improve them step by step and keep a tested prompt library for your weekly work.",
@@ -183,7 +210,34 @@
           "why": "Blanks make the prompt reusable for any case and keep personal data out of a shared document."
         }
       }
-    ]
+    ],
+    "exam": {
+      "title": "Practical exam: a tested prompt library",
+      "intro": "Build 10 prompts you will really reuse, and prove they work. Use your own job or business. If you don't have one, use the Baraka Hardware case study.",
+      "data": [
+        {
+          "label": "Case study: Baraka Hardware (TXT)",
+          "href": "/practice/case-study-baraka-hardware.txt"
+        }
+      ],
+      "steps": [
+        "Choose 10 tasks you repeat weekly, such as replying to enquiries, summarising a report or writing a social post.",
+        "For each, write a prompt with role, task, context and format. Use placeholders like [CUSTOMER NAME] for the parts that change.",
+        "Add an example or a checklist to at least 4 of them.",
+        "Test every prompt twice with different inputs. Keep the better output.",
+        "For 2 prompts, show the first version, what was wrong with the answer, and your improved version.",
+        "Put the library in a shared doc or sheet with columns: Task, Prompt, When to use, Last tested."
+      ],
+      "submit": "Share the prompt library. Share it as 'Anyone with the link can view' and paste the link.",
+      "checks": [
+        "10 prompts, each with role, task, context and format.",
+        "Placeholders make each prompt reusable.",
+        "At least 4 prompts include an example or checklist.",
+        "Each prompt has been tested twice (outputs or notes shown).",
+        "2 before-and-after rewrites show real improvement.",
+        "Organised so a colleague could use it without asking you."
+      ]
+    }
   },
   "research": {
     "summary": "You will be able to research a work question with AI, summarise long material, draft clear documents and check every claim against a real source.",
@@ -276,7 +330,33 @@
           "why": "Plain English should never remove important facts. A clear due date is essential, so the edit must be fixed."
         }
       }
-    ]
+    ],
+    "exam": {
+      "title": "Practical exam: a fact-checked briefing",
+      "intro": "Answer a real work question in a two-page briefing where every claim has a source. Use your own job or business. If you don't have one, use the Baraka Hardware case study.",
+      "data": [
+        {
+          "label": "Case study: Baraka Hardware (TXT)",
+          "href": "/practice/case-study-baraka-hardware.txt"
+        }
+      ],
+      "steps": [
+        "Write the question in one sentence, for example: 'Should Baraka Hardware open a branch in Isinya next year?'",
+        "Use a search assistant (Perplexity, Gemini or ChatGPT search) to collect at least 6 sources. Save the links.",
+        "Summarise one long document or report with AI, then check 3 of its points against the original.",
+        "Draft the briefing with AI, then edit it yourself for plain English and a clear recommendation.",
+        "Check every number and claim. Put the source link next to each one.",
+        "Add a short box: 'What I checked and what I changed from the AI draft'."
+      ],
+      "submit": "Share the briefing (maximum 2 pages). Share it as 'Anyone with the link can view' and paste the link.",
+      "checks": [
+        "A clear question at the top and a clear answer or recommendation.",
+        "At least 6 sources, linked next to the claims they support.",
+        "No claim without a source; no invented numbers (trainer spot-checks 3).",
+        "Plain English: short sentences, no filler.",
+        "The 'what I checked' box shows real editing, not a pasted AI draft."
+      ]
+    }
   },
   "data-ai": {
     "summary": "You will be able to clean a messy spreadsheet, ask AI clear questions about your data, build charts that make a point and check the numbers yourself.",
@@ -369,7 +449,34 @@
           "why": "A result that fails a sense check is a warning sign. Recalculating with a formula and checking the rows shows whether the AI made an error."
         }
       }
-    ]
+    ],
+    "exam": {
+      "title": "Practical exam: clean and analyse a messy sales sheet",
+      "intro": "Everyone uses the same messy file, so your numbers can be checked exactly. Use AI to help, then check its work.",
+      "data": [
+        {
+          "label": "Messy sales (CSV)",
+          "href": "/practice/messy-sales-sample.csv"
+        }
+      ],
+      "steps": [
+        "Import messy-sales-sample.csv into a Google Sheet or Excel. Keep the original on a tab called Raw.",
+        "On a tab called Clean: remove blank rows and exact duplicates, make branch names consistent, turn text amounts like 'KES 12,500' into numbers, and make every date a real date.",
+        "Ask an AI assistant to help with the cleaning steps or formulas. Paste the prompts you used on a tab called Prompts.",
+        "Make three charts: sales by branch, sales by product, and sales by week.",
+        "Check the total and one branch total by hand with SUM or SUMIF, and note whether the AI's numbers matched.",
+        "Write a finding of 3 to 5 sentences: what the data says and one action to take."
+      ],
+      "submit": "Share the sheet. Share it as 'Anyone with the link can view' and paste the link.",
+      "checks": [
+        "Clean tab has exactly 120 sales rows (no blanks, no duplicates).",
+        "Branch names are consistent: only Kitengela, Athi River and Isinya.",
+        "Total sales match the answer key.",
+        "Three charts with clear titles and labelled axes.",
+        "Hand check done, and any AI mistake noted.",
+        "The written finding matches the numbers and suggests an action."
+      ]
+    }
   },
   "agents": {
     "summary": "You will be able to set up a custom AI assistant that answers from your own documents, connect it safely to everyday tools and test it before others rely on it.",
@@ -462,7 +569,38 @@
           "why": "Risky topics need limits and human handling. Fixing the cause and retesting protects customers before launch."
         }
       }
-    ]
+    ],
+    "exam": {
+      "title": "Practical exam: a customer FAQ assistant, tested",
+      "intro": "Build an assistant that answers from one business's FAQ, and test it on 20 real questions, including some it must not answer.",
+      "data": [
+        {
+          "label": "FAQ document (TXT)",
+          "href": "/practice/faq-baraka-hardware-sample.txt"
+        },
+        {
+          "label": "20 test questions (CSV)",
+          "href": "/practice/agent-test-questions-sample.csv"
+        }
+      ],
+      "steps": [
+        "Create a custom assistant (a Custom GPT, a Claude Project or a Gemini Gem) and give it the Baraka Hardware FAQ as its only knowledge.",
+        "Write its instructions: who it serves, its tone, to answer only from the FAQ, to say 'let me get a colleague' when it doesn't know, and never to quote today's prices.",
+        "Ask it all 20 questions in agent-test-questions-sample.csv. Paste each answer into the sheet.",
+        "Mark each answer Correct or not, and whether a person should have handled it.",
+        "Improve the instructions until at least 18 of 20 are right, and note what you changed.",
+        "Write 3 lines on where a human must review its answers before it goes live."
+      ],
+      "submit": "Share the filled test sheet and paste your assistant's instructions in a doc. Share it as 'Anyone with the link can view' and paste the link. Add a 2 to 3 minute screen recording (Loom or Google Drive link) in the note box of the assistant answering 3 questions.",
+      "checks": [
+        "Instructions limit it to the FAQ and include a hand-off line.",
+        "All 20 questions tested, with answers pasted.",
+        "At least 18 of 20 handled correctly (see answer key).",
+        "The 4 hand-off questions are passed to a person, not guessed.",
+        "It never invents a price, a product or a policy.",
+        "Changes between versions are written down."
+      ]
+    }
   },
   "ai-meetings": {
     "summary": "You will be able to run a meeting routine that records fairly, produces clear notes, decisions and owners, and keeps your team's knowledge easy to find.",
@@ -555,7 +693,34 @@
           "why": "Owners and review dates ensure pages stay accurate. Outdated or unchecked pages quickly make people stop trusting the knowledge base."
         }
       }
-    ]
+    ],
+    "exam": {
+      "title": "Practical exam: a meeting routine that always ends with owners",
+      "intro": "Run one real (or role-played) meeting with AI notes, and turn it into decisions, owners and dates.",
+      "data": [
+        {
+          "label": "Case study: Baraka Hardware (TXT)",
+          "href": "/practice/case-study-baraka-hardware.txt"
+        }
+      ],
+      "steps": [
+        "Pick a meeting of at least 20 minutes: a team check-in, a client call or a role-play with 2 friends using the case study.",
+        "Ask everyone for consent to record and transcribe at the start, and note how you asked.",
+        "Use an AI note-taker (Google Meet, Teams, Zoom, Otter or Fireflies) or record and transcribe it.",
+        "Turn the transcript into a one-page summary: decisions, actions with an owner and due date, and open questions.",
+        "Check the AI summary against the recording and fix anything wrong or missing.",
+        "Send (or draft) the follow-up email, and put the actions in a tracker (sheet, Trello or Asana)."
+      ],
+      "submit": "Share a doc with the summary, the follow-up email and a screenshot of the action tracker. Share it as 'Anyone with the link can view' and paste the link.",
+      "checks": [
+        "Consent was asked and recorded.",
+        "Every action has one owner and a due date.",
+        "Decisions are separate from discussion.",
+        "At least one correction to the AI summary is shown.",
+        "Follow-up email is short and clear.",
+        "Actions are in a tracker people can see."
+      ]
+    }
   },
   "ai-lead": {
     "summary": "You will be able to choose worthwhile AI use cases, decide whether to build or buy, set sensible data protection habits and roll AI out to a team with a clear policy and plan.",
@@ -648,6 +813,33 @@
           "why": "Without a 'before' measure, you cannot tell whether time or quality improved, so decisions about scaling would be guesswork."
         }
       }
-    ]
+    ],
+    "exam": {
+      "title": "Practical exam: an AI policy and a 90-day rollout plan",
+      "intro": "Write the two documents a manager would need to start using AI safely in a team. Use your own job or business. If you don't have one, use the Baraka Hardware case study.",
+      "data": [
+        {
+          "label": "Case study: Baraka Hardware (TXT)",
+          "href": "/practice/case-study-baraka-hardware.txt"
+        }
+      ],
+      "steps": [
+        "List 6 possible AI uses in the organisation and score each for value and risk (high, medium, low).",
+        "Choose 2 or 3 to start with, and for each decide build, buy or wait, with the reason.",
+        "Write a one-page AI policy: allowed tools, data that must never be entered, who approves new tools, human review rules, and how staff report problems.",
+        "Check the policy against Kenya's Data Protection Act basics: consent, purpose, keeping data only as long as needed, and the rights of the people in the data.",
+        "Write a 90-day plan: training, pilot, how you will measure time or money saved, and the go or no-go decision at day 90.",
+        "Add a budget line for licences and training."
+      ],
+      "submit": "Share both documents (policy max 1 page, plan max 2 pages). Share it as 'Anyone with the link can view' and paste the link.",
+      "checks": [
+        "6 uses scored for value and risk.",
+        "Clear build, buy or wait choices with reasons.",
+        "Policy names banned data types and requires human review.",
+        "Data protection points are covered in plain words.",
+        "90-day plan has measurable targets and a decision point.",
+        "Costs are included and realistic."
+      ]
+    }
   }
 }

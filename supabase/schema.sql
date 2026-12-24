@@ -242,6 +242,17 @@ language sql stable security definer set search_path = public as $$
    where c.code = upper(trim(cert_code));
 $$;
 
+-- ---------- Exam answer keys (trainers and admins only) ----------
+create table if not exists public.exam_keys (
+  course_id text primary key references public.courses(id) on delete cascade,
+  items text[] not null default '{}'
+);
+alter table public.exam_keys enable row level security;
+drop policy if exists exam_keys_staff on public.exam_keys;
+create policy exam_keys_staff on public.exam_keys for select to authenticated using (public.is_staff());
+revoke all on public.exam_keys from anon;
+grant select on public.exam_keys to authenticated;
+
 -- ---------- Staff tools ----------
 create or replace function public.staff_list_learners()
 returns table (id uuid, full_name text, email text, role text, created_at timestamptz, lessons_done bigint, certificates bigint)

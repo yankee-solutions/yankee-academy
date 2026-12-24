@@ -90,7 +90,34 @@
           "why": "A small, easy ask with options lowers the effort for the prospect. Big asks to a stranger usually feel like too much too soon."
         }
       }
-    ]
+    ],
+    "exam": {
+      "title": "Practical exam: 50 qualified prospects",
+      "intro": "Build a prospect list you could really start calling tomorrow. Use your own job or business. If you don't have one, use the Baraka Hardware case study.",
+      "data": [
+        {
+          "label": "Case study: Baraka Hardware (TXT)",
+          "href": "/practice/case-study-baraka-hardware.txt"
+        }
+      ],
+      "steps": [
+        "Write your ideal customer profile: industry, size, location, who decides, and the problem you solve for them.",
+        "Find 50 prospects that fit, using LinkedIn, Google Maps, directories and event lists. Only use public business information.",
+        "For each, record: company, contact role (name if public), channel, source, and a one-line reason to contact them now.",
+        "Score each one 1 to 3 for fit and sort the list.",
+        "Write a first message for the top 10, each personalised with one real detail.",
+        "Send 5 of them (or role-play with a classmate) and record any replies."
+      ],
+      "submit": "Share the prospect sheet and the 10 messages. Share it as 'Anyone with the link can view' and paste the link.",
+      "checks": [
+        "Ideal customer profile is specific.",
+        "50 prospects that match it.",
+        "Each has a real, specific reason to contact.",
+        "Scores and sorting are used.",
+        "Top 10 messages are short and personalised, not copy-paste.",
+        "Only public business data is used."
+      ]
+    }
   },
   "discovery": {
     "summary": "Run a structured discovery call that uncovers the buyer's real problem and ends with a clear, agreed next step.",
@@ -183,7 +210,34 @@
           "why": "It names actions for both sides, a time, and includes the other decision-maker, so the deal has a real path forward."
         }
       }
-    ]
+    ],
+    "exam": {
+      "title": "Practical exam: a recorded discovery call",
+      "intro": "Write a call guide and run one practice discovery call, recorded and reviewed.",
+      "data": [
+        {
+          "label": "Case study: Baraka Hardware (TXT)",
+          "href": "/practice/case-study-baraka-hardware.txt"
+        }
+      ],
+      "steps": [
+        "Write a call guide: opening and agenda, 8 to 10 questions that find the real problem, budget, timing and who decides, and how you'll agree a next step.",
+        "Run a 15 to 20 minute call with a real prospect or a classmate playing the Baraka Hardware owner. Ask for consent to record.",
+        "Transcribe it (AI is fine) and fill in a call summary: problem, impact, budget, timeline, decision maker, next step.",
+        "Count how much you talked versus listened.",
+        "Review yourself: 3 things that went well and 3 to improve, with timestamps.",
+        "Write the follow-up message you would send within 24 hours."
+      ],
+      "submit": "Share the guide, summary and review in a doc, and the recording link. Share it as 'Anyone with the link can view' and paste the link.",
+      "checks": [
+        "Guide has an agenda, open questions and a next-step close.",
+        "Call recorded with consent.",
+        "Summary captures problem, budget, timing and decision maker.",
+        "The learner listened more than they talked.",
+        "Honest self-review with timestamps.",
+        "A clear, agreed next step."
+      ]
+    }
   },
   "proposals": {
     "summary": "Write a clear, honest proposal with defined scope, three price options and a confident follow-up plan.",
@@ -276,7 +330,34 @@
           "why": "It adds value tied to the buyer's own question and offers an easy next step, rather than simply chasing."
         }
       }
-    ]
+    ],
+    "exam": {
+      "title": "Practical exam: a proposal that closes",
+      "intro": "Write a proposal for a real opportunity or the case study (for example, an online presence package for Baraka Hardware).",
+      "data": [
+        {
+          "label": "Case study: Baraka Hardware (TXT)",
+          "href": "/practice/case-study-baraka-hardware.txt"
+        }
+      ],
+      "steps": [
+        "Start with a one-paragraph summary: their problem, your solution, the result, the price range.",
+        "Write the scope: what's included, what's not, and the timeline.",
+        "Offer 3 price options (good, better, best) with what each includes.",
+        "Add proof that is true: a past result, a sample, or a guarantee you can keep. No invented testimonials.",
+        "End with one clear next step and a date the offer is valid until.",
+        "Write two follow-up messages: one for day 3 and one for day 7."
+      ],
+      "submit": "Share the proposal (max 4 pages) and follow-ups. Share it as 'Anyone with the link can view' and paste the link.",
+      "checks": [
+        "Summary is on page one and understandable in 30 seconds.",
+        "Scope says what is and isn't included.",
+        "3 options that make sense for the buyer.",
+        "Proof is real and not exaggerated.",
+        "One clear next step with a validity date.",
+        "Follow-ups add value instead of nagging."
+      ]
+    }
   },
   "crm": {
     "summary": "Set up a simple CRM pipeline, keep it clean and run regular follow-ups and weekly reviews so no lead is forgotten.",
@@ -369,7 +450,34 @@
           "why": "Stuck deals need a decision. Following up or closing them honestly keeps your pipeline accurate and your time focused."
         }
       }
-    ]
+    ],
+    "exam": {
+      "title": "Practical exam: clean a pipeline and set follow-ups",
+      "intro": "Import a messy lead list into a free CRM (HubSpot, Zoho) or a sheet, clean it up, and set up follow-ups. Everyone uses the same file.",
+      "data": [
+        {
+          "label": "Leads (CSV)",
+          "href": "/practice/leads-sample.csv"
+        }
+      ],
+      "steps": [
+        "Import leads-sample.csv.",
+        "Remove duplicate companies (watch for different capitals and trailing spaces).",
+        "Clean the stages into: New, Contacted, Proposal sent, Won, Lost.",
+        "Give every open deal a next step and a follow-up date. Flag the ones that had none.",
+        "Build a pipeline view (CRM board or a pivot table) with count and value by stage.",
+        "Set up a follow-up reminder or sequence (CRM task, email sequence or WhatsApp template), and write a 10-minute weekly pipeline review checklist."
+      ],
+      "submit": "Share the CRM screenshots or the sheet, plus the checklist. Share it as 'Anyone with the link can view' and paste the link.",
+      "checks": [
+        "Exactly 40 unique companies after cleaning.",
+        "Stage counts match the answer key.",
+        "Open pipeline value matches the answer key.",
+        "Every open deal has a next step and date.",
+        "Pipeline view shows count and value by stage.",
+        "Follow-ups and the weekly review are set up."
+      ]
+    }
   },
   "objections": {
     "summary": "Respond to common buyer objections calmly using a clear method, practise with AI and negotiate value without automatic discounts.",
@@ -462,7 +570,34 @@
           "why": "Trading a scope reduction for a lower price keeps value balanced and shows the price reflects real work."
         }
       }
-    ]
+    ],
+    "exam": {
+      "title": "Practical exam: answers to your 8 top objections",
+      "intro": "Prepare and practise answers to the objections you really hear. Use your own job or business. If you don't have one, use the Baraka Hardware case study.",
+      "data": [
+        {
+          "label": "Case study: Baraka Hardware (TXT)",
+          "href": "/practice/case-study-baraka-hardware.txt"
+        }
+      ],
+      "steps": [
+        "List the 8 most common objections (for example: too expensive, not now, we already have a supplier, send me a brochure).",
+        "For each, write an answer using acknowledge, ask, reframe, next step.",
+        "Role-play with an AI assistant acting as a tough buyer. Paste one full role-play transcript.",
+        "Record yourself answering all 8 aloud (audio or video, under 8 minutes).",
+        "Write your negotiation rule: what you can trade instead of a discount (payment terms, scope, timing).",
+        "Mark the 2 answers you still find hardest and how you'll practise them."
+      ],
+      "submit": "Share a doc with the 8 answers, the role-play transcript and the recording link. Share it as 'Anyone with the link can view' and paste the link.",
+      "checks": [
+        "8 real objections, not generic ones.",
+        "Each answer follows acknowledge, ask, reframe, next step.",
+        "A full AI role-play is included.",
+        "Recording shows the answers said naturally.",
+        "Negotiation rule trades value, not just price.",
+        "Honest about what still needs practice."
+      ]
+    }
   },
   "service": {
     "summary": "Set clear service standards, handle complaints calmly, earn reviews and referrals, and measure customer satisfaction.",
@@ -555,6 +690,33 @@
           "why": "Feedback is only useful if you act on it. Fixing the main pattern and sharing the change shows customers you listened."
         }
       }
-    ]
+    ],
+    "exam": {
+      "title": "Practical exam: a customer service playbook",
+      "intro": "Write the playbook a small team would follow to keep customers happy. Use your own job or business. If you don't have one, use the Baraka Hardware case study.",
+      "data": [
+        {
+          "label": "Case study: Baraka Hardware (TXT)",
+          "href": "/practice/case-study-baraka-hardware.txt"
+        }
+      ],
+      "steps": [
+        "Set first-response times for each channel (WhatsApp, phone, email, walk-in) and the hours they apply.",
+        "Write the tone rules with 3 example messages: a delay, a mistake, a refusal.",
+        "Write a complaint process: steps, who can refund or replace, and when to escalate to the owner.",
+        "Write a review and referral routine: when to ask, the exact message, and how to reply to a bad review.",
+        "Choose 2 simple measures (response time, a 1 to 5 rating) and how you'll track them weekly.",
+        "Test it: handle 3 sample complaints from the case study and show your replies."
+      ],
+      "submit": "Share the playbook (max 3 pages). Share it as 'Anyone with the link can view' and paste the link.",
+      "checks": [
+        "Response times are specific per channel.",
+        "Tone examples are warm and clear.",
+        "Escalation rules say who decides what.",
+        "Review requests and bad-review replies included.",
+        "2 measures with a weekly routine.",
+        "3 complaint replies that follow the playbook."
+      ]
+    }
   }
 }

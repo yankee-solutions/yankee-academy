@@ -1,0 +1,18 @@
+Date,Ref,Description,Category,Money in,Money out
+2026-11-02,INV-201,Sale: Kitengela Builders (paid by transfer),Sales,64500,
+2026-11-03,CHQ-101,"Athi Cement Distributors, stock",Stock purchases,,48200
+2026-11-05,DEP-01,Cash sales banked,Sales,38750,
+2026-11-06,SO-01,"Rent, November",Rent,,40000
+2026-11-09,DEP-02,Cash sales banked,Sales,41200,
+2026-11-10,CHQ-102,"Mabati Express, stock",Stock purchases,,36900
+2026-11-12,INV-205,Sale: Isinya Homes Ltd,Sales,87300,
+2026-11-14,EFT-01,"Kenya Power, electricity",Utilities,,6850
+2026-11-16,DEP-03,Cash sales banked,Sales,44600,
+2026-11-18,CHQ-103,"Rangi Paints Ltd, stock",Stock purchases,,27400
+2026-11-20,EFT-02,Fuel for delivery pickup,Transport,,12300
+2026-11-23,DEP-04,Cash sales banked,Sales,39950,
+2026-11-25,EFT-03,"Salaries, November",Salaries,,118000
+2026-11-26,INV-209,Sale: Athi River Contractors,Sales,56800,
+2026-11-28,EFT-04,Safaricom airtime and data,Utilities,,3500
+2026-11-29,CHQ-104,"Bomba Plumbing Supplies, stock",Stock purchases,,18400
+2026-11-30,DEP-05,Cash sales banked,Sales,22000,

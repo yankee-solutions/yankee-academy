@@ -150,6 +150,11 @@ export function createLiveBackend(url: string, key: string): Backend {
       const r = data[0];
       return { name: r.name, trackId: r.track_id, trackName: r.track_name, issuedAt: r.issued_at, courseCount: Number(r.course_count), approvedCount: Number(r.approved_count) };
     },
+    async examKey(courseId) {
+      const { data, error } = await sb.from("exam_keys").select("items").eq("course_id", courseId).maybeSingle();
+      if (error || !data) return [];
+      return (data.items as string[]) || [];
+    },
     async learners() {
       const { data, error } = await sb.rpc("staff_list_learners");
       if (error) friendly(error);

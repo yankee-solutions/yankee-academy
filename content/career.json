@@ -90,7 +90,29 @@
           "why": "Ctrl + Shift + V pastes plain text without the original formatting, so your report keeps its own style."
         }
       }
-    ]
+    ],
+    "exam": {
+      "title": "Practical exam: your work files, organised and shared right",
+      "intro": "Set up a clean cloud workspace and show you can share safely.",
+      "data": [],
+      "steps": [
+        "Make a folder structure in Google Drive or OneDrive (for example: Admin, Clients, Finance, Marketing, Archive) and move at least 30 files into it.",
+        "Name files with one rule (for example, 2026-12-24 Client Proposal v2).",
+        "Share one folder with edit access, one file with view-only access, and one link with 'anyone with the link' for a public document. Explain why for each.",
+        "Create a shared calendar event with a video link and an agenda.",
+        "Make a short doc, a sheet with a formula, and a 3-slide deck from one template.",
+        "List 10 keyboard shortcuts you now use, and time one task before and after."
+      ],
+      "submit": "Share screenshots of the folders and sharing settings, plus the 3 files, in one doc. Share it as 'Anyone with the link can view' and paste the link.",
+      "checks": [
+        "Clear folder structure in use.",
+        "Consistent file naming.",
+        "Sharing levels are right and explained.",
+        "Calendar invite has a link and agenda.",
+        "Doc, sheet and slides are tidy.",
+        "Shortcuts listed and a time saving shown."
+      ]
+    }
   },
   "safety": {
     "summary": "You will be able to spot common scams, protect your accounts with strong passwords and two-factor login, and respond calmly if something goes wrong.",
@@ -183,7 +205,29 @@
           "why": "Email is the recovery route for most other accounts. Taking it back first stops the attacker resetting your other passwords."
         }
       }
-    ]
+    ],
+    "exam": {
+      "title": "Practical exam: lock down your accounts",
+      "intro": "Protect your own accounts and show the steps, without sharing any passwords or codes.",
+      "data": [],
+      "steps": [
+        "List your 8 most important accounts (email, M-Pesa, bank, WhatsApp, social, work tools).",
+        "Turn on two-factor login on at least 5 of them, preferring an authenticator app over SMS where possible. Screenshot the settings with codes hidden.",
+        "Install a password manager (Bitwarden, 1Password or the one in your browser) and move at least 10 passwords into it, replacing reused ones.",
+        "Set a SIM PIN and a WhatsApp two-step verification PIN.",
+        "Find 3 real scam examples (SMS, WhatsApp or email) and annotate the warning signs.",
+        "Write your personal 'if I'm hacked' plan: who to call, in what order, and the numbers (Safaricom, your bank)."
+      ],
+      "submit": "Share a doc with screenshots (hide all codes and personal numbers) and your plan. Share it as 'Anyone with the link can view' and paste the link.",
+      "checks": [
+        "8 accounts listed and ranked.",
+        "Two-factor login on at least 5.",
+        "Password manager in use; reused passwords replaced.",
+        "SIM PIN and WhatsApp PIN set.",
+        "3 scams annotated correctly.",
+        "A clear, ordered recovery plan. No passwords or codes are visible."
+      ]
+    }
   },
   "cv": {
     "summary": "You will be able to tailor your CV and cover letter to a specific job, practise interviews with AI, and follow up professionally.",
@@ -276,7 +320,29 @@
           "why": "A single polite check-in after the promised date is professional and shows interest without putting pressure on the recruiter."
         }
       }
-    ]
+    ],
+    "exam": {
+      "title": "Practical exam: a tailored CV and a practice interview",
+      "intro": "Apply for one real job posting as if it counts.",
+      "data": [],
+      "steps": [
+        "Pick a real, current job ad and paste the link.",
+        "Tailor your CV to it: a 3-line profile, skills that match the ad, and achievements with numbers. Use AI to suggest edits, but check every claim is true.",
+        "Write a cover letter under 250 words that names the company and links your experience to 2 requirements.",
+        "Run a 20-minute practice interview with an AI interviewer (or a friend) using questions for this role. Record it.",
+        "Review yourself: 3 answers to improve, rewritten using the STAR method.",
+        "Write the thank-you message you'd send after the interview."
+      ],
+      "submit": "Share a doc with the job link, CV, cover letter, review and the recording link. Share it as 'Anyone with the link can view' and paste the link.",
+      "checks": [
+        "CV clearly matches the job ad.",
+        "Achievements are specific and true.",
+        "Cover letter is specific, not generic.",
+        "Practice interview recorded.",
+        "3 answers improved with STAR.",
+        "A short, polite follow-up message."
+      ]
+    }
   },
   "freelance": {
     "summary": "You will be able to choose a skill to sell, set up a freelance profile, price and get paid for your work, and protect yourself with simple agreements.",
@@ -369,7 +435,29 @@
           "why": "A written confirmation of scope, price and timings avoids misunderstandings and gives both sides something clear to refer back to."
         }
       }
-    ]
+    ],
+    "exam": {
+      "title": "Practical exam: a freelance profile and two proposals",
+      "intro": "Set up a profile that can win work, and write two real proposals.",
+      "data": [],
+      "steps": [
+        "Choose one skill to sell and write who buys it and why.",
+        "Create or improve a profile on Upwork, Fiverr or LinkedIn: title, overview, 3 portfolio samples and a clear rate.",
+        "Set your pricing: hourly or per project, with your minimum and how you'll get paid (Payoneer, PayPal, M-Pesa via a platform, bank).",
+        "Find 2 real job posts and write a tailored proposal for each (under 200 words, with a relevant sample).",
+        "Write a simple contract or scope template: deliverables, timeline, revisions, payment terms.",
+        "Send the proposals, or explain why you'd wait, and note any replies."
+      ],
+      "submit": "Share your profile link and a doc with the 2 proposals and the contract template. Share it as 'Anyone with the link can view' and paste the link.",
+      "checks": [
+        "A focused skill and target buyer.",
+        "Complete profile with 3 samples.",
+        "Clear pricing and payment method.",
+        "2 tailored proposals with samples.",
+        "Contract covers scope, revisions and payment.",
+        "Proposals sent or a reason given."
+      ]
+    }
   },
   "website": {
     "summary": "You will be able to choose a domain and host, build a simple one-page website with a site builder, and set up Google Business Profile so customers can find and contact you.",
@@ -462,7 +550,34 @@
           "why": "A calm, helpful reply shows future customers how you treat people. Fake reviews break Google's rules and can harm your profile."
         }
       }
-    ]
+    ],
+    "exam": {
+      "title": "Practical exam: a one-page website, live",
+      "intro": "Build and publish a one-page site for yourself or a small business on a free host. Use your own job or business. If you don't have one, use the Baraka Hardware case study.",
+      "data": [
+        {
+          "label": "Case study: Baraka Hardware (TXT)",
+          "href": "/practice/case-study-baraka-hardware.txt"
+        }
+      ],
+      "steps": [
+        "Write the page first: headline, who it's for, services or products, proof, location and hours, and one main call to action (WhatsApp or call).",
+        "Build it with a site builder (Google Sites, Carrd, Wix or similar).",
+        "Make it work on a phone: readable text, tappable buttons, fast-loading images.",
+        "Add a WhatsApp click-to-chat link and a contact form, and test both.",
+        "Add a page title and description for Google, and connect a domain if you have one (optional).",
+        "Create or claim the Google Business Profile (or write the exact steps if you can't verify yet)."
+      ],
+      "submit": "Paste the live site link and a doc with phone screenshots and test results. Share it as 'Anyone with the link can view' and paste the link.",
+      "checks": [
+        "The site is live and loads on a phone.",
+        "Headline and call to action are clear in 5 seconds.",
+        "WhatsApp link and form work.",
+        "Title and description are set.",
+        "No placeholder text or broken links.",
+        "Google Business Profile done or steps written."
+      ]
+    }
   },
   "present": {
     "summary": "You will be able to plan a clear talk around one message, design slides that support you, manage nerves and handle questions with confidence.",
@@ -555,6 +670,28 @@
           "why": "Being honest and following up keeps your credibility. A confident wrong answer can damage trust in everything else you said."
         }
       }
-    ]
+    ],
+    "exam": {
+      "title": "Practical exam: a five-minute talk, recorded",
+      "intro": "Give a five-minute talk with slides, record it, and review it.",
+      "data": [],
+      "steps": [
+        "Choose a topic and write your one message in one sentence.",
+        "Plan 3 points that support it, with one story or example each.",
+        "Make no more than 6 slides: one idea per slide, big text, no paragraphs.",
+        "Rehearse twice, then record the full talk (camera on you, slides visible) in one take.",
+        "Answer 2 questions someone asks you after the talk, and include them in the recording.",
+        "Review yourself: pace, filler words, eye contact, timing. Note 3 improvements."
+      ],
+      "submit": "Share the slides and the recording link. Share it as 'Anyone with the link can view' and paste the link.",
+      "checks": [
+        "One clear message.",
+        "Slides support the talk, not repeat it.",
+        "Talk is 4 to 6 minutes.",
+        "Steady pace, few filler words.",
+        "Questions answered clearly.",
+        "Honest self-review with 3 improvements."
+      ]
+    }
   }
 }

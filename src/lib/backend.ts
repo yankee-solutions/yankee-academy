@@ -33,6 +33,8 @@ export interface Backend {
   myTrackCertificates(): Promise<TrackCertificate[]>;
   issueTrackCertificate(trackId: string): Promise<TrackCertificate>;
   verifyTrack(code: string): Promise<PublicTrackCertificate | null>;
+  /** Answer key for a course's practical exam. Staff only; others get an empty list. */
+  examKey(courseId: string): Promise<string[]>;
   // trainers and admins
   learners(): Promise<LearnerRow[]>;
   allSubmissions(): Promise<Submission[]>;

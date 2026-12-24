@@ -10,7 +10,7 @@ export type Course = {
 /** A practical exam: shared practice data, steps, what to submit, and the checks a trainer marks. */
 export type Exam = {
   title: string; intro: string; data: { label: string; href: string }[]; steps: string[]; submit: string;
-  checks: string[]; answer_key?: string[];
+  checks: string[];
 };
 export type Line = { id: string; slug: string; name: string; color: string; colorLight: string; blurb: string; who: string; courses: string[] };
 export type Goal = { id: string; name: string; route: string[] };

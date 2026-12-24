@@ -90,7 +90,34 @@
           "why": "Inconsistent names confuse customers and make you harder to find and trust. Consistency is about recognition, not about platform rules."
         }
       }
-    ]
+    ],
+    "exam": {
+      "title": "Practical exam: a one-page brand sheet",
+      "intro": "Create the brand sheet a designer or new staff member would need. Use your own job or business. If you don't have one, use the Baraka Hardware case study.",
+      "data": [
+        {
+          "label": "Case study: Baraka Hardware (TXT)",
+          "href": "/practice/case-study-baraka-hardware.txt"
+        }
+      ],
+      "steps": [
+        "Write the brand promise in one sentence: who it's for, what it does, why it's different.",
+        "Describe the voice in 3 words, with 'we say this, not that' examples.",
+        "Choose 2 to 3 colours (with hex codes) and 2 fonts, and check the text colours are readable (contrast checker).",
+        "Make or tidy a simple logo (Canva is fine) and show it on light and dark backgrounds.",
+        "Show the brand applied to 3 items: a social post, a WhatsApp profile picture and a business card or receipt.",
+        "List 3 things the brand must never do."
+      ],
+      "submit": "Share the brand sheet as a PDF or Canva link. Share it as 'Anyone with the link can view' and paste the link.",
+      "checks": [
+        "A clear, specific brand promise.",
+        "Voice examples that show the difference.",
+        "Colours have hex codes and pass contrast for text.",
+        "Logo works on light and dark.",
+        "3 applications look consistent.",
+        "Fits on one page."
+      ]
+    }
   },
   "social": {
     "summary": "You will be able to plan, write and schedule a month of social media posts using content pillars, batching, strong hooks and free scheduling tools.",
@@ -183,7 +210,34 @@
           "why": "Scheduled posts do not know what is happening around them. Pausing shows care and protects your brand from seeming careless."
         }
       }
-    ]
+    ],
+    "exam": {
+      "title": "Practical exam: a 30-day content calendar",
+      "intro": "Plan a month of social content and draft 12 posts ready to schedule. Use your own job or business. If you don't have one, use the Baraka Hardware case study.",
+      "data": [
+        {
+          "label": "Case study: Baraka Hardware (TXT)",
+          "href": "/practice/case-study-baraka-hardware.txt"
+        }
+      ],
+      "steps": [
+        "Choose 3 to 4 content pillars (for example: tips, products, behind the scenes, customer stories).",
+        "Build a 30-day calendar: date, platform, pillar, format (photo, carousel, reel), hook and call to action.",
+        "Draft 12 posts in full: caption, hashtags and the visual (designed in Canva or photographed).",
+        "Write a strong hook for each, and test 2 hook versions for 3 of the posts.",
+        "Schedule at least 4 posts in Meta Business Suite or another scheduler, and screenshot the queue.",
+        "Write how you'll measure the month: 2 numbers you'll check weekly."
+      ],
+      "submit": "Share the calendar sheet and a folder or Canva link with the 12 posts. Share it as 'Anyone with the link can view' and paste the link.",
+      "checks": [
+        "Pillars fit the audience and the business.",
+        "30 days planned with formats and CTAs.",
+        "12 complete posts with visuals.",
+        "Hooks are specific and scroll-stopping.",
+        "At least 4 posts are scheduled.",
+        "Clear measures for the month."
+      ]
+    }
   },
   "video": {
     "summary": "You will be able to plan, shoot, edit and caption short vertical videos on your phone that look clear, sound clean and get to the point.",
@@ -276,7 +330,34 @@
           "why": "Auto captions are helpful but often miss local names and words. A quick manual check keeps your video clear and professional."
         }
       }
-    ]
+    ],
+    "exam": {
+      "title": "Practical exam: three short phone videos",
+      "intro": "Shoot, edit and caption three 30-second videos with a phone. Use your own job or business. If you don't have one, use the Baraka Hardware case study.",
+      "data": [
+        {
+          "label": "Case study: Baraka Hardware (TXT)",
+          "href": "/practice/case-study-baraka-hardware.txt"
+        }
+      ],
+      "steps": [
+        "Write 3 short scripts, each with a hook in the first 2 seconds, one message and a call to action.",
+        "Shoot them in good light with clear sound (a cheap lapel mic or a quiet room).",
+        "Edit in CapCut (or similar): cut dead air, add captions and a title, keep each under 35 seconds.",
+        "Export vertical (9:16) at 1080p.",
+        "Write a caption and posting time for each.",
+        "Post at least one, or share all 3 privately, and note the views or feedback after 48 hours."
+      ],
+      "submit": "Share a folder with the 3 videos and the scripts. Share it as 'Anyone with the link can view' and paste the link.",
+      "checks": [
+        "Hooks land in the first 2 seconds.",
+        "Steady framing, good light, clear sound.",
+        "Captions are accurate and readable.",
+        "Each video is 35 seconds or less, vertical, 1080p.",
+        "One clear message and CTA per video.",
+        "Results or feedback noted."
+      ]
+    }
   },
   "linkedin": {
     "summary": "You will be able to rewrite your LinkedIn profile, post useful content in your own voice and build genuine professional connections.",
@@ -369,7 +450,29 @@
           "why": "A personal ask with a concrete suggestion makes it easier for them to write something genuine and specific about your work."
         }
       }
-    ]
+    ],
+    "exam": {
+      "title": "Practical exam: a rewritten LinkedIn profile and four posts",
+      "intro": "Rewrite your LinkedIn profile and publish (or draft) four posts.",
+      "data": [],
+      "steps": [
+        "Screenshot your profile before you start.",
+        "Rewrite the headline (what you do, for whom, the result) and the About section (under 250 words, first person, ends with how to contact you).",
+        "Update the photo and banner, and add 2 to 3 featured items (a project, a post, a certificate).",
+        "Write 4 posts: one lesson, one project or result, one opinion on your industry, one helpful how-to. No engagement bait.",
+        "Comment thoughtfully on 10 posts by people in your field.",
+        "Ask 2 people for a recommendation, with a short note of what you'd like them to mention."
+      ],
+      "submit": "Share a doc with before-and-after screenshots, the 4 posts (links or text) and your profile link.",
+      "checks": [
+        "Headline says what you do and for whom.",
+        "About section is clear and ends with a contact step.",
+        "Photo, banner and featured items are updated.",
+        "4 posts are useful and in your own voice.",
+        "10 thoughtful comments.",
+        "2 recommendation requests sent."
+      ]
+    }
   },
   "ads": {
     "summary": "You will be able to set up a small, tracked test campaign on Meta or Google with a clear objective, audience, creative and budget, and read the results to cut waste.",
@@ -462,7 +565,34 @@
           "why": "The ad is doing its first job by bringing chats. The gap is between chat and sale, so check response speed and audience fit before spending more."
         }
       }
-    ]
+    ],
+    "exam": {
+      "title": "Practical exam: a test campaign ready to launch",
+      "intro": "Set up a small Meta or Google Ads test campaign with tracking, ready to launch (you don't have to spend money).",
+      "data": [
+        {
+          "label": "Case study: Baraka Hardware (TXT)",
+          "href": "/practice/case-study-baraka-hardware.txt"
+        }
+      ],
+      "steps": [
+        "Write the goal, the offer, the audience and a test budget (for example, KES 500 a day for 7 days).",
+        "Set up the campaign in Meta Ads Manager or Google Ads in draft: objective, location, audience or keywords, schedule, budget.",
+        "Create 3 ad versions (different hook or image) following the platform's ad rules.",
+        "Add UTM links so results show correctly in GA4, and set up a conversion (form submit, WhatsApp click or call).",
+        "Write the rules: when you'll check, what result is good, and when you'll switch off an ad.",
+        "Screenshot the draft campaign and the conversion setup."
+      ],
+      "submit": "Share a doc with the plan, the screenshots and the UTM links. Share it as 'Anyone with the link can view' and paste the link.",
+      "checks": [
+        "Clear goal and budget.",
+        "Campaign settings match the audience.",
+        "3 ad versions to test.",
+        "UTMs and a conversion are set up.",
+        "Decision rules for cutting waste.",
+        "Ads follow platform policies (no misleading claims)."
+      ]
+    }
   },
   "analytics": {
     "summary": "You will be able to set up GA4 with conversions, tag links with clean UTMs, build a one-page Looker Studio dashboard and use it to make marketing decisions.",
@@ -555,6 +685,37 @@
           "why": "A sudden drop to zero usually points to a tracking problem, such as a removed or broken tag. Check the data before drawing business conclusions."
         }
       }
-    ]
+    ],
+    "exam": {
+      "title": "Practical exam: a one-page marketing dashboard",
+      "intro": "Combine a GA4 export with ad spend to find which channel really brings enquiries. Everyone uses the same files.",
+      "data": [
+        {
+          "label": "GA4 export (CSV)",
+          "href": "/practice/ga4-export-sample.csv"
+        },
+        {
+          "label": "Ad spend (CSV)",
+          "href": "/practice/ads-spend-sample.csv"
+        }
+      ],
+      "steps": [
+        "Import ga4-export-sample.csv and ads-spend-sample.csv into Google Sheets.",
+        "Clean the source names: the three Facebook spellings are the same channel.",
+        "Build a table by channel: sessions, enquiries, conversion rate, spend and cost per enquiry.",
+        "Build a one-page dashboard in Looker Studio (or a Sheets dashboard): total enquiries, enquiries by channel, cost per enquiry for Meta vs Google, and a daily trend.",
+        "Write 3 UTM links for next month's campaigns that follow one naming rule.",
+        "Write 3 decisions for next month based on the numbers."
+      ],
+      "submit": "Share the sheet and the dashboard link. Share it as 'Anyone with the link can view' and paste the link.",
+      "checks": [
+        "Facebook variants are merged before comparing.",
+        "Channel table matches the answer key.",
+        "Cost per enquiry is correct for Meta and Google.",
+        "Dashboard fits one page and has clear titles.",
+        "UTM links follow a consistent rule.",
+        "Decisions follow from the numbers."
+      ]
+    }
   }
 }

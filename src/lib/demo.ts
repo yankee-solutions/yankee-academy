@@ -153,6 +153,7 @@ export function createDemoBackend(): Backend {
       const t = c && lineById(c.trackId);
       return c && t ? { name: c.name, trackId: c.trackId, trackName: t.name, issuedAt: c.issuedAt, courseCount: t.courses.length, approvedCount: 0 } : null;
     },
+    async examKey() { return []; },
     learners: staffOnly,
     allSubmissions: staffOnly,
     review: staffOnly,
