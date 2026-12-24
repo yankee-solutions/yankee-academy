@@ -31,7 +31,7 @@ export function CoursePage() {
           </div>
           <h1>{c.title}</h1>
           <p className="lead">{c.summary}</p>
-          <div className="tagrow"><span>{c.level}</span><span>{c.lessons.length} lessons</span><span>{minutes} min of reading</span><span>about {c.hours} h with practice</span></div>
+          <div className="tagrow"><span>{c.level}</span><span>{c.lessons.length} lessons</span><span>{minutes} min of reading</span>{c.exam && <span>Practical exam</span>}<span>about {c.hours} h with practice</span></div>
         </div>
       </div>
       <div className="wrap course-layout" style={{ marginTop: 34 }}>
@@ -219,7 +219,28 @@ export function ProjectPage() {
       <div className="crumbs"><Link to={`/courses/${c.id}`}>{c.title}</Link> / Final project</div>
       <span className="eyebrow" style={{ color: l.color }}>Final project</span>
       <h1 style={{ fontSize: "clamp(2rem, 5vw, 3rem)" }}>{c.project}</h1>
-      <p className="lead">Use what you learned in the {c.lessons.length} lessons on your own work. Put it in a document, sheet, video or design, share it as a link anyone can view, and paste the link below.</p>
+      {c.exam ? (
+        <div className="exam">
+          <p className="lead">{c.exam.intro}</p>
+          <div className="box">
+            <h3 style={{ marginTop: 0 }}>{c.exam.title}</h3>
+            {c.exam.data.length > 0 && (
+              <p style={{ display: "flex", gap: 10, flexWrap: "wrap", alignItems: "center" }}>
+                <b>Practice data:</b>
+                {c.exam.data.map((d) => <a key={d.href} className="btn small" href={d.href} download>{d.label}</a>)}
+              </p>
+            )}
+            <ol className="steps">{c.exam.steps.map((s, i) => <li key={i}>{s}</li>)}</ol>
+            <h3>What to submit</h3>
+            <p style={{ marginTop: 0 }}>{c.exam.submit}</p>
+            <h3>How it's marked</h3>
+            <p className="muted small" style={{ marginTop: 0 }}>A Yankee trainer checks each point. You pass when every point is met; otherwise you get feedback and can submit again.</p>
+            <ul className="checks">{c.exam.checks.map((s, i) => <li key={i}>{s}</li>)}</ul>
+          </div>
+        </div>
+      ) : (
+        <p className="lead">Use what you learned in the {c.lessons.length} lessons on your own work. Put it in a document, sheet, video or design, share it as a link anyone can view, and paste the link below.</p>
+      )}
       {!profile ? (
         <div className="box"><p style={{ marginTop: 0 }}>Join free to submit your project and earn a certificate.</p><Link className="btn primary" to={`/join?next=/courses/${c.id}/project`}>Join free</Link></div>
       ) : (

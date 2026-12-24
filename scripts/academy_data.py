@@ -60,6 +60,16 @@ C = {
  "sheets": ("Spreadsheets that think", "Spreadsheets", "Starter", 4,
    "A live tracker with lookups, dropdowns and a one-tab summary.",
    ["Formulas you will use every week", "XLOOKUP, FILTER and pivot tables", "Dropdowns and protected ranges", "A dashboard on one tab"]),
+ "apps-script": ("Automate Google Sheets with Apps Script", "Apps Script", "Practitioner", 6,
+   "A working order tracker that emails confirmations, sends a daily summary and logs its own errors.",
+   ["Your first script: the editor, Run and permissions", "Reading and writing sheet data", "Custom menus and buttons",
+    "Sending emails from a sheet, without duplicates", "Triggers: run on a timer or when a form is submitted",
+    "Errors, logs, safety and handing it over"]),
+ "gs-dashboards": ("Dashboards with Google Sheets and Apps Script", "Sheets dashboards", "Practitioner", 5,
+   "A sales dashboard that refreshes itself and emails a summary every Monday.",
+   ["Plan the dashboard before you build it", "Summarise with QUERY, SUMIFS and pivot tables",
+    "Scorecards, charts and a branch filter", "Refresh the data automatically with Apps Script",
+    "Email a dashboard summary every Monday", "Share it safely, or move to Looker Studio"]),
  "nocode": ("No-code automations with Zapier and Make", "Zapier and Make", "Practitioner", 4,
    "Three working automations that move data between your apps.",
    ["Triggers, actions and filters", "Connecting email, sheets and a CRM", "Handling errors and duplicates", "Running costs, and when to stop"]),
@@ -150,7 +160,7 @@ C = {
 # line id -> ordered [(course id, col)]
 ROUTES = {
  "ai":     [("ai-basics", 0), ("prompting", 1), ("research", 2), ("data-ai", 3), ("agents", 4), ("ai-meetings", 5), ("ai-lead", 6)],
- "auto":   [("process", 0), ("forms", 1), ("sheets", 2), ("nocode", 3), ("agents", 4), ("whatsapp", 5), ("apps", 6)],
+ "auto":   [("process", 0), ("forms", 1), ("sheets", 2), ("apps-script", 2.67), ("gs-dashboards", 3.33), ("agents", 4), ("nocode", 4.67), ("whatsapp", 5.33), ("apps", 6)],
  "money":  [("books", 0), ("mpesa", 1), ("sheets", 2), ("etims", 3), ("cash", 4), ("pricing", 5), ("funding", 6)],
  "sales":  [("prospect", 0), ("discovery", 1), ("proposals", 2), ("crm", 3), ("objections", 4), ("pricing", 5), ("service", 6)],
  "mkt":    [("brand", 0), ("social", 1), ("video", 2), ("crm", 3), ("linkedin", 4), ("ads", 5), ("analytics", 6)],
@@ -159,7 +169,7 @@ ROUTES = {
 
 GOALS = [
  {"id": "team-ai", "name": "Get my team using AI", "route": ["ai-basics", "prompting", "research", "data-ai", "ai-meetings", "agents", "ai-lead"]},
- {"id": "admin", "name": "Automate my admin", "route": ["process", "forms", "sheets", "nocode", "whatsapp", "agents"]},
+ {"id": "admin", "name": "Automate my admin", "route": ["process", "forms", "sheets", "apps-script", "gs-dashboards", "nocode", "whatsapp", "agents"]},
  {"id": "sales", "name": "Grow my sales", "route": ["prospect", "discovery", "pricing", "proposals", "objections", "crm", "service"]},
  {"id": "market", "name": "Market my business", "route": ["brand", "social", "video", "ads", "crm", "analytics"]},
  {"id": "money", "name": "Run the money side", "route": ["books", "mpesa", "sheets", "etims", "cash", "pricing"]},

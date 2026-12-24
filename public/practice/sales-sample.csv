@@ -1,0 +1,321 @@
+Date,Branch,Salesperson,Product,Category,Qty,Unit price,Total,Payment
+2026-10-01,Westlands,Faith,Solar home kit,Energy,3,12500,37500,M-Pesa
+2026-10-01,Nairobi CBD,Grace,Gas cooker,Home,1,6800,6800,M-Pesa
+2026-10-01,Nairobi CBD,Grace,Solar home kit,Energy,1,12500,12500,Cash
+2026-10-02,Westlands,Faith,Phone charger,Electronics,3,650,1950,M-Pesa
+2026-10-02,Westlands,Faith,Water filter,Home,2,4300,8600,M-Pesa
+2026-10-03,Mombasa,Salim,Solar lamp,Energy,1,1800,1800,Cash
+2026-10-03,Kisumu,Joy,Solar home kit,Energy,2,12500,25000,M-Pesa
+2026-10-03,Kisumu,Joy,Bluetooth speaker,Electronics,1,3200,3200,Cash
+2026-10-03,Nairobi CBD,Brian,Rice cooker,Home,1,3900,3900,M-Pesa
+2026-10-03,Westlands,Faith,Smartphone,Electronics,3,14999,44997,Card
+2026-10-04,Westlands,Kevin,Rice cooker,Home,2,3900,7800,M-Pesa
+2026-10-04,Nairobi CBD,Grace,Gas cooker,Home,2,6800,13600,M-Pesa
+2026-10-04,Mombasa,Mercy,Solar lamp,Energy,4,1800,7200,Cash
+2026-10-04,Nairobi CBD,Brian,Water filter,Home,1,4300,4300,Cash
+2026-10-04,Westlands,Kevin,Gas cooker,Home,2,6800,13600,Cash
+2026-10-04,Nairobi CBD,Brian,Bluetooth speaker,Electronics,1,3200,3200,M-Pesa
+2026-10-04,Kisumu,Joy,Rice cooker,Home,1,3900,3900,Card
+2026-10-05,Westlands,Kevin,Solar lamp,Energy,4,1800,7200,M-Pesa
+2026-10-05,Nairobi CBD,Grace,Phone charger,Electronics,1,650,650,Card
+2026-10-05,Nairobi CBD,Grace,Smartphone,Electronics,2,14999,29998,Card
+2026-10-05,Mombasa,Mercy,Solar home kit,Energy,3,12500,37500,Card
+2026-10-06,Kisumu,Odhiambo,Rice cooker,Home,2,3900,7800,Card
+2026-10-06,Kisumu,Joy,Solar home kit,Energy,1,12500,12500,M-Pesa
+2026-10-06,Mombasa,Salim,Gas cooker,Home,3,6800,20400,Cash
+2026-10-06,Nairobi CBD,Grace,Bluetooth speaker,Electronics,1,3200,3200,Cash
+2026-10-06,Mombasa,Mercy,Water filter,Home,1,4300,4300,Card
+2026-10-07,Mombasa,Mercy,Bluetooth speaker,Electronics,2,3200,6400,M-Pesa
+2026-10-07,Kisumu,Joy,Gas cooker,Home,2,6800,13600,M-Pesa
+2026-10-08,Nairobi CBD,Brian,Solar lamp,Energy,2,1800,3600,M-Pesa
+2026-10-08,Westlands,Faith,Water filter,Home,1,4300,4300,M-Pesa
+2026-10-08,Westlands,Kevin,Phone charger,Electronics,1,650,650,M-Pesa
+2026-10-08,Nairobi CBD,Grace,Rice cooker,Home,1,3900,3900,M-Pesa
+2026-10-08,Westlands,Kevin,Solar lamp,Energy,1,1800,1800,Card
+2026-10-09,Nairobi CBD,Grace,Solar lamp,Energy,1,1800,1800,M-Pesa
+2026-10-09,Nairobi CBD,Grace,Phone charger,Electronics,2,650,1300,Cash
+2026-10-09,Westlands,Faith,Gas cooker,Home,2,6800,13600,Cash
+2026-10-10,Westlands,Kevin,Bluetooth speaker,Electronics,2,3200,6400,M-Pesa
+2026-10-10,Nairobi CBD,Grace,Gas cooker,Home,1,6800,6800,Card
+2026-10-10,Westlands,Faith,Gas cooker,Home,1,6800,6800,Card
+2026-10-10,Mombasa,Salim,Phone charger,Electronics,1,650,650,M-Pesa
+2026-10-10,Nairobi CBD,Grace,Solar home kit,Energy,3,12500,37500,M-Pesa
+2026-10-10,Kisumu,Joy,Water filter,Home,1,4300,4300,M-Pesa
+2026-10-11,Nairobi CBD,Brian,Water filter,Home,1,4300,4300,M-Pesa
+2026-10-11,Kisumu,Joy,Bluetooth speaker,Electronics,2,3200,6400,M-Pesa
+2026-10-12,Nairobi CBD,Grace,Rice cooker,Home,1,3900,3900,Cash
+2026-10-12,Mombasa,Salim,Solar home kit,Energy,2,12500,25000,M-Pesa
+2026-10-12,Westlands,Faith,Bluetooth speaker,Electronics,2,3200,6400,Card
+2026-10-12,Nairobi CBD,Grace,Bluetooth speaker,Electronics,1,3200,3200,M-Pesa
+2026-10-13,Westlands,Kevin,Smartphone,Electronics,2,14999,29998,Cash
+2026-10-13,Westlands,Faith,Smartphone,Electronics,2,14999,29998,M-Pesa
+2026-10-13,Nairobi CBD,Grace,Smartphone,Electronics,1,14999,14999,M-Pesa
+2026-10-14,Westlands,Faith,Phone charger,Electronics,1,650,650,M-Pesa
+2026-10-14,Nairobi CBD,Brian,Water filter,Home,1,4300,4300,M-Pesa
+2026-10-14,Westlands,Kevin,Bluetooth speaker,Electronics,3,3200,9600,M-Pesa
+2026-10-15,Kisumu,Odhiambo,Solar lamp,Energy,1,1800,1800,M-Pesa
+2026-10-15,Nairobi CBD,Brian,Phone charger,Electronics,2,650,1300,M-Pesa
+2026-10-15,Nairobi CBD,Grace,Solar home kit,Energy,1,12500,12500,M-Pesa
+2026-10-15,Nairobi CBD,Grace,Solar home kit,Energy,4,12500,50000,Cash
+2026-10-16,Nairobi CBD,Brian,Solar home kit,Energy,1,12500,12500,Card
+2026-10-17,Nairobi CBD,Brian,Rice cooker,Home,2,3900,7800,Cash
+2026-10-18,Mombasa,Salim,Rice cooker,Home,1,3900,3900,M-Pesa
+2026-10-18,Kisumu,Odhiambo,Solar home kit,Energy,3,12500,37500,M-Pesa
+2026-10-18,Nairobi CBD,Grace,Gas cooker,Home,1,6800,6800,Cash
+2026-10-18,Westlands,Kevin,Bluetooth speaker,Electronics,1,3200,3200,Cash
+2026-10-19,Mombasa,Mercy,Solar home kit,Energy,1,12500,12500,Card
+2026-10-19,Mombasa,Salim,Smartphone,Electronics,1,14999,14999,M-Pesa
+2026-10-19,Mombasa,Salim,Rice cooker,Home,2,3900,7800,Cash
+2026-10-20,Kisumu,Odhiambo,Smartphone,Electronics,1,14999,14999,M-Pesa
+2026-10-20,Mombasa,Mercy,Water filter,Home,2,4300,8600,Card
+2026-10-20,Westlands,Faith,Water filter,Home,1,4300,4300,Cash
+2026-10-21,Nairobi CBD,Brian,Phone charger,Electronics,1,650,650,M-Pesa
+2026-10-21,Nairobi CBD,Grace,Water filter,Home,1,4300,4300,Card
+2026-10-21,Mombasa,Mercy,Phone charger,Electronics,1,650,650,M-Pesa
+2026-10-22,Westlands,Faith,Water filter,Home,1,4300,4300,M-Pesa
+2026-10-22,Nairobi CBD,Brian,Rice cooker,Home,1,3900,3900,Cash
+2026-10-22,Mombasa,Salim,Rice cooker,Home,1,3900,3900,M-Pesa
+2026-10-23,Westlands,Kevin,Bluetooth speaker,Electronics,1,3200,3200,Cash
+2026-10-23,Nairobi CBD,Grace,Gas cooker,Home,1,6800,6800,M-Pesa
+2026-10-23,Nairobi CBD,Grace,Smartphone,Electronics,2,14999,29998,Cash
+2026-10-23,Nairobi CBD,Brian,Solar home kit,Energy,3,12500,37500,M-Pesa
+2026-10-23,Kisumu,Odhiambo,Bluetooth speaker,Electronics,2,3200,6400,Card
+2026-10-24,Westlands,Faith,Phone charger,Electronics,2,650,1300,M-Pesa
+2026-10-25,Nairobi CBD,Grace,Water filter,Home,1,4300,4300,Cash
+2026-10-25,Nairobi CBD,Grace,Solar home kit,Energy,4,12500,50000,Cash
+2026-10-25,Kisumu,Odhiambo,Gas cooker,Home,1,6800,6800,M-Pesa
+2026-10-26,Nairobi CBD,Grace,Smartphone,Electronics,1,14999,14999,Card
+2026-10-27,Nairobi CBD,Brian,Phone charger,Electronics,2,650,1300,M-Pesa
+2026-10-27,Mombasa,Salim,Smartphone,Electronics,2,14999,29998,Card
+2026-10-27,Mombasa,Salim,Phone charger,Electronics,1,650,650,Card
+2026-10-27,Westlands,Kevin,Gas cooker,Home,4,6800,27200,M-Pesa
+2026-10-27,Westlands,Kevin,Solar home kit,Energy,2,12500,25000,M-Pesa
+2026-10-28,Mombasa,Salim,Rice cooker,Home,2,3900,7800,M-Pesa
+2026-10-28,Kisumu,Odhiambo,Smartphone,Electronics,2,14999,29998,M-Pesa
+2026-10-28,Westlands,Kevin,Gas cooker,Home,2,6800,13600,Cash
+2026-10-29,Mombasa,Mercy,Bluetooth speaker,Electronics,2,3200,6400,M-Pesa
+2026-10-29,Mombasa,Mercy,Bluetooth speaker,Electronics,2,3200,6400,M-Pesa
+2026-10-29,Mombasa,Salim,Rice cooker,Home,2,3900,7800,M-Pesa
+2026-10-29,Westlands,Kevin,Solar lamp,Energy,1,1800,1800,M-Pesa
+2026-10-29,Mombasa,Salim,Rice cooker,Home,1,3900,3900,Card
+2026-10-30,Nairobi CBD,Brian,Smartphone,Electronics,1,14999,14999,M-Pesa
+2026-10-30,Mombasa,Mercy,Gas cooker,Home,2,6800,13600,M-Pesa
+2026-10-30,Mombasa,Salim,Solar lamp,Energy,1,1800,1800,Card
+2026-10-30,Westlands,Kevin,Solar home kit,Energy,2,12500,25000,M-Pesa
+2026-10-30,Westlands,Kevin,Solar lamp,Energy,2,1800,3600,M-Pesa
+2026-10-31,Westlands,Faith,Phone charger,Electronics,1,650,650,M-Pesa
+2026-10-31,Westlands,Kevin,Bluetooth speaker,Electronics,1,3200,3200,Cash
+2026-10-31,Mombasa,Salim,Phone charger,Electronics,1,650,650,M-Pesa
+2026-11-01,Kisumu,Joy,Phone charger,Electronics,2,650,1300,M-Pesa
+2026-11-01,Nairobi CBD,Brian,Gas cooker,Home,2,6800,13600,M-Pesa
+2026-11-02,Nairobi CBD,Brian,Rice cooker,Home,1,3900,3900,M-Pesa
+2026-11-02,Kisumu,Joy,Solar lamp,Energy,1,1800,1800,M-Pesa
+2026-11-02,Westlands,Faith,Bluetooth speaker,Electronics,3,3200,9600,Card
+2026-11-02,Nairobi CBD,Brian,Gas cooker,Home,1,6800,6800,Cash
+2026-11-03,Nairobi CBD,Grace,Smartphone,Electronics,2,14999,29998,M-Pesa
+2026-11-03,Nairobi CBD,Grace,Water filter,Home,2,4300,8600,M-Pesa
+2026-11-04,Westlands,Faith,Solar lamp,Energy,2,1800,3600,M-Pesa
+2026-11-04,Mombasa,Mercy,Solar home kit,Energy,2,12500,25000,Card
+2026-11-04,Kisumu,Joy,Water filter,Home,1,4300,4300,Cash
+2026-11-04,Westlands,Faith,Water filter,Home,2,4300,8600,Card
+2026-11-05,Nairobi CBD,Brian,Rice cooker,Home,1,3900,3900,Cash
+2026-11-05,Westlands,Kevin,Smartphone,Electronics,2,14999,29998,Card
+2026-11-05,Kisumu,Joy,Phone charger,Electronics,3,650,1950,M-Pesa
+2026-11-06,Kisumu,Joy,Bluetooth speaker,Electronics,2,3200,6400,M-Pesa
+2026-11-06,Nairobi CBD,Grace,Phone charger,Electronics,2,650,1300,M-Pesa
+2026-11-06,Nairobi CBD,Brian,Bluetooth speaker,Electronics,1,3200,3200,M-Pesa
+2026-11-07,Nairobi CBD,Brian,Water filter,Home,1,4300,4300,M-Pesa
+2026-11-07,Nairobi CBD,Brian,Smartphone,Electronics,1,14999,14999,M-Pesa
+2026-11-07,Mombasa,Salim,Rice cooker,Home,1,3900,3900,Cash
+2026-11-07,Nairobi CBD,Brian,Rice cooker,Home,1,3900,3900,M-Pesa
+2026-11-07,Kisumu,Joy,Water filter,Home,1,4300,4300,M-Pesa
+2026-11-07,Mombasa,Salim,Rice cooker,Home,2,3900,7800,M-Pesa
+2026-11-07,Kisumu,Odhiambo,Water filter,Home,1,4300,4300,Card
+2026-11-08,Mombasa,Mercy,Bluetooth speaker,Electronics,2,3200,6400,M-Pesa
+2026-11-08,Nairobi CBD,Brian,Solar lamp,Energy,3,1800,5400,M-Pesa
+2026-11-08,Mombasa,Salim,Rice cooker,Home,1,3900,3900,Cash
+2026-11-09,Nairobi CBD,Brian,Solar home kit,Energy,1,12500,12500,M-Pesa
+2026-11-09,Nairobi CBD,Brian,Solar home kit,Energy,1,12500,12500,M-Pesa
+2026-11-09,Kisumu,Odhiambo,Bluetooth speaker,Electronics,1,3200,3200,M-Pesa
+2026-11-09,Westlands,Faith,Water filter,Home,2,4300,8600,M-Pesa
+2026-11-10,Westlands,Kevin,Solar lamp,Energy,1,1800,1800,Cash
+2026-11-10,Westlands,Faith,Gas cooker,Home,2,6800,13600,M-Pesa
+2026-11-10,Nairobi CBD,Grace,Gas cooker,Home,1,6800,6800,Cash
+2026-11-10,Nairobi CBD,Brian,Solar home kit,Energy,1,12500,12500,M-Pesa
+2026-11-10,Nairobi CBD,Brian,Gas cooker,Home,2,6800,13600,M-Pesa
+2026-11-10,Westlands,Faith,Rice cooker,Home,1,3900,3900,M-Pesa
+2026-11-10,Westlands,Kevin,Rice cooker,Home,2,3900,7800,M-Pesa
+2026-11-12,Westlands,Faith,Solar lamp,Energy,1,1800,1800,M-Pesa
+2026-11-12,Kisumu,Odhiambo,Bluetooth speaker,Electronics,4,3200,12800,M-Pesa
+2026-11-12,Nairobi CBD,Brian,Smartphone,Electronics,2,14999,29998,Card
+2026-11-12,Nairobi CBD,Grace,Solar lamp,Energy,2,1800,3600,M-Pesa
+2026-11-12,Mombasa,Salim,Bluetooth speaker,Electronics,2,3200,6400,M-Pesa
+2026-11-13,Nairobi CBD,Grace,Smartphone,Electronics,1,14999,14999,M-Pesa
+2026-11-13,Nairobi CBD,Grace,Phone charger,Electronics,2,650,1300,M-Pesa
+2026-11-13,Mombasa,Salim,Smartphone,Electronics,1,14999,14999,M-Pesa
+2026-11-14,Nairobi CBD,Grace,Solar lamp,Energy,1,1800,1800,M-Pesa
+2026-11-15,Nairobi CBD,Grace,Water filter,Home,1,4300,4300,Cash
+2026-11-15,Westlands,Kevin,Water filter,Home,1,4300,4300,M-Pesa
+2026-11-16,Nairobi CBD,Brian,Bluetooth speaker,Electronics,1,3200,3200,M-Pesa
+2026-11-16,Mombasa,Mercy,Rice cooker,Home,1,3900,3900,M-Pesa
+2026-11-16,Westlands,Kevin,Gas cooker,Home,3,6800,20400,M-Pesa
+2026-11-18,Kisumu,Joy,Gas cooker,Home,2,6800,13600,Cash
+2026-11-18,Westlands,Faith,Gas cooker,Home,1,6800,6800,Card
+2026-11-18,Westlands,Faith,Solar lamp,Energy,4,1800,7200,Card
+2026-11-19,Kisumu,Joy,Rice cooker,Home,2,3900,7800,Card
+2026-11-19,Westlands,Kevin,Water filter,Home,1,4300,4300,M-Pesa
+2026-11-19,Nairobi CBD,Grace,Water filter,Home,2,4300,8600,M-Pesa
+2026-11-19,Westlands,Faith,Solar home kit,Energy,2,12500,25000,M-Pesa
+2026-11-20,Kisumu,Odhiambo,Smartphone,Electronics,1,14999,14999,M-Pesa
+2026-11-20,Nairobi CBD,Brian,Smartphone,Electronics,1,14999,14999,Cash
+2026-11-20,Westlands,Kevin,Phone charger,Electronics,2,650,1300,Card
+2026-11-21,Mombasa,Mercy,Gas cooker,Home,3,6800,20400,M-Pesa
+2026-11-21,Westlands,Faith,Gas cooker,Home,2,6800,13600,Card
+2026-11-21,Nairobi CBD,Brian,Water filter,Home,1,4300,4300,M-Pesa
+2026-11-21,Nairobi CBD,Grace,Bluetooth speaker,Electronics,2,3200,6400,M-Pesa
+2026-11-21,Kisumu,Odhiambo,Solar lamp,Energy,3,1800,5400,M-Pesa
+2026-11-22,Westlands,Faith,Water filter,Home,1,4300,4300,M-Pesa
+2026-11-22,Nairobi CBD,Brian,Bluetooth speaker,Electronics,4,3200,12800,Card
+2026-11-22,Westlands,Kevin,Water filter,Home,1,4300,4300,M-Pesa
+2026-11-22,Nairobi CBD,Grace,Solar home kit,Energy,1,12500,12500,M-Pesa
+2026-11-23,Nairobi CBD,Brian,Solar home kit,Energy,2,12500,25000,M-Pesa
+2026-11-24,Westlands,Faith,Bluetooth speaker,Electronics,1,3200,3200,M-Pesa
+2026-11-24,Nairobi CBD,Grace,Phone charger,Electronics,2,650,1300,M-Pesa
+2026-11-24,Kisumu,Odhiambo,Smartphone,Electronics,1,14999,14999,Cash
+2026-11-24,Nairobi CBD,Brian,Solar home kit,Energy,2,12500,25000,M-Pesa
+2026-11-25,Nairobi CBD,Grace,Smartphone,Electronics,3,14999,44997,M-Pesa
+2026-11-26,Nairobi CBD,Brian,Smartphone,Electronics,1,14999,14999,M-Pesa
+2026-11-26,Nairobi CBD,Brian,Rice cooker,Home,1,3900,3900,Cash
+2026-11-26,Kisumu,Odhiambo,Rice cooker,Home,1,3900,3900,M-Pesa
+2026-11-26,Kisumu,Odhiambo,Gas cooker,Home,1,6800,6800,Card
+2026-11-27,Kisumu,Odhiambo,Smartphone,Electronics,2,14999,29998,Card
+2026-11-27,Nairobi CBD,Brian,Solar lamp,Energy,1,1800,1800,Card
+2026-11-27,Nairobi CBD,Grace,Smartphone,Electronics,1,14999,14999,Cash
+2026-11-27,Kisumu,Joy,Solar lamp,Energy,2,1800,3600,M-Pesa
+2026-11-28,Westlands,Faith,Solar lamp,Energy,1,1800,1800,Card
+2026-11-28,Kisumu,Joy,Solar lamp,Energy,1,1800,1800,M-Pesa
+2026-11-29,Nairobi CBD,Brian,Phone charger,Electronics,2,650,1300,Card
+2026-11-29,Westlands,Kevin,Solar home kit,Energy,2,12500,25000,M-Pesa
+2026-11-29,Nairobi CBD,Brian,Gas cooker,Home,2,6800,13600,Cash
+2026-11-29,Nairobi CBD,Grace,Solar home kit,Energy,1,12500,12500,M-Pesa
+2026-11-29,Westlands,Faith,Solar home kit,Energy,1,12500,12500,Cash
+2026-11-29,Mombasa,Mercy,Solar lamp,Energy,1,1800,1800,Cash
+2026-11-30,Kisumu,Joy,Rice cooker,Home,1,3900,3900,M-Pesa
+2026-11-30,Kisumu,Joy,Gas cooker,Home,3,6800,20400,Cash
+2026-11-30,Kisumu,Odhiambo,Solar home kit,Energy,2,12500,25000,Cash
+2026-12-01,Westlands,Kevin,Solar lamp,Energy,1,1800,1800,Card
+2026-12-02,Nairobi CBD,Grace,Solar home kit,Energy,2,12500,25000,M-Pesa
+2026-12-02,Mombasa,Mercy,Smartphone,Electronics,2,14999,29998,Cash
+2026-12-02,Westlands,Kevin,Smartphone,Electronics,3,14999,44997,Cash
+2026-12-02,Kisumu,Joy,Bluetooth speaker,Electronics,1,3200,3200,M-Pesa
+2026-12-02,Nairobi CBD,Brian,Solar lamp,Energy,2,1800,3600,Cash
+2026-12-03,Nairobi CBD,Grace,Rice cooker,Home,1,3900,3900,Cash
+2026-12-03,Nairobi CBD,Brian,Phone charger,Electronics,1,650,650,Card
+2026-12-03,Kisumu,Joy,Solar home kit,Energy,3,12500,37500,M-Pesa
+2026-12-03,Westlands,Faith,Gas cooker,Home,2,6800,13600,M-Pesa
+2026-12-03,Kisumu,Joy,Smartphone,Electronics,4,14999,59996,M-Pesa
+2026-12-03,Nairobi CBD,Grace,Rice cooker,Home,2,3900,7800,Cash
+2026-12-03,Kisumu,Joy,Water filter,Home,2,4300,8600,M-Pesa
+2026-12-03,Westlands,Faith,Smartphone,Electronics,1,14999,14999,Card
+2026-12-04,Nairobi CBD,Brian,Solar lamp,Energy,2,1800,3600,M-Pesa
+2026-12-04,Nairobi CBD,Brian,Rice cooker,Home,1,3900,3900,Card
+2026-12-04,Mombasa,Mercy,Bluetooth speaker,Electronics,1,3200,3200,M-Pesa
+2026-12-04,Mombasa,Salim,Bluetooth speaker,Electronics,1,3200,3200,Card
+2026-12-04,Nairobi CBD,Grace,Water filter,Home,2,4300,8600,M-Pesa
+2026-12-05,Kisumu,Odhiambo,Rice cooker,Home,2,3900,7800,Card
+2026-12-05,Nairobi CBD,Grace,Bluetooth speaker,Electronics,1,3200,3200,Card
+2026-12-05,Westlands,Kevin,Solar lamp,Energy,2,1800,3600,M-Pesa
+2026-12-05,Nairobi CBD,Grace,Phone charger,Electronics,2,650,1300,Cash
+2026-12-05,Nairobi CBD,Brian,Solar lamp,Energy,2,1800,3600,M-Pesa
+2026-12-05,Mombasa,Salim,Smartphone,Electronics,1,14999,14999,M-Pesa
+2026-12-05,Westlands,Faith,Solar lamp,Energy,1,1800,1800,M-Pesa
+2026-12-05,Westlands,Faith,Gas cooker,Home,2,6800,13600,M-Pesa
+2026-12-05,Westlands,Faith,Bluetooth speaker,Electronics,1,3200,3200,M-Pesa
+2026-12-05,Nairobi CBD,Grace,Gas cooker,Home,1,6800,6800,Card
+2026-12-06,Mombasa,Salim,Solar lamp,Energy,1,1800,1800,M-Pesa
+2026-12-06,Mombasa,Mercy,Gas cooker,Home,4,6800,27200,M-Pesa
+2026-12-06,Nairobi CBD,Brian,Water filter,Home,1,4300,4300,Cash
+2026-12-07,Nairobi CBD,Grace,Solar home kit,Energy,2,12500,25000,Cash
+2026-12-07,Nairobi CBD,Brian,Gas cooker,Home,1,6800,6800,M-Pesa
+2026-12-08,Westlands,Faith,Solar home kit,Energy,2,12500,25000,Cash
+2026-12-08,Nairobi CBD,Grace,Smartphone,Electronics,2,14999,29998,M-Pesa
+2026-12-09,Westlands,Faith,Phone charger,Electronics,2,650,1300,M-Pesa
+2026-12-09,Nairobi CBD,Brian,Phone charger,Electronics,1,650,650,M-Pesa
+2026-12-09,Kisumu,Joy,Rice cooker,Home,1,3900,3900,M-Pesa
+2026-12-09,Westlands,Kevin,Solar home kit,Energy,3,12500,37500,M-Pesa
+2026-12-10,Mombasa,Salim,Smartphone,Electronics,1,14999,14999,M-Pesa
+2026-12-10,Kisumu,Joy,Phone charger,Electronics,1,650,650,Cash
+2026-12-10,Westlands,Kevin,Phone charger,Electronics,2,650,1300,Cash
+2026-12-11,Nairobi CBD,Brian,Smartphone,Electronics,3,14999,44997,M-Pesa
+2026-12-12,Westlands,Faith,Bluetooth speaker,Electronics,2,3200,6400,M-Pesa
+2026-12-12,Mombasa,Salim,Bluetooth speaker,Electronics,2,3200,6400,M-Pesa
+2026-12-12,Kisumu,Odhiambo,Solar lamp,Energy,2,1800,3600,M-Pesa
+2026-12-13,Nairobi CBD,Brian,Rice cooker,Home,2,3900,7800,M-Pesa
+2026-12-13,Mombasa,Salim,Solar home kit,Energy,1,12500,12500,Cash
+2026-12-13,Mombasa,Salim,Rice cooker,Home,2,3900,7800,M-Pesa
+2026-12-13,Nairobi CBD,Grace,Solar home kit,Energy,1,12500,12500,Cash
+2026-12-14,Nairobi CBD,Brian,Solar home kit,Energy,1,12500,12500,Cash
+2026-12-14,Mombasa,Salim,Bluetooth speaker,Electronics,2,3200,6400,M-Pesa
+2026-12-14,Nairobi CBD,Brian,Phone charger,Electronics,1,650,650,Card
+2026-12-14,Westlands,Faith,Bluetooth speaker,Electronics,2,3200,6400,Cash
+2026-12-15,Nairobi CBD,Brian,Gas cooker,Home,2,6800,13600,Card
+2026-12-15,Nairobi CBD,Brian,Smartphone,Electronics,4,14999,59996,M-Pesa
+2026-12-15,Nairobi CBD,Brian,Rice cooker,Home,1,3900,3900,M-Pesa
+2026-12-15,Nairobi CBD,Grace,Solar home kit,Energy,1,12500,12500,M-Pesa
+2026-12-15,Westlands,Kevin,Rice cooker,Home,1,3900,3900,M-Pesa
+2026-12-16,Nairobi CBD,Grace,Rice cooker,Home,2,3900,7800,M-Pesa
+2026-12-16,Nairobi CBD,Brian,Bluetooth speaker,Electronics,1,3200,3200,M-Pesa
+2026-12-16,Nairobi CBD,Grace,Smartphone,Electronics,1,14999,14999,Cash
+2026-12-16,Westlands,Faith,Phone charger,Electronics,1,650,650,M-Pesa
+2026-12-16,Mombasa,Salim,Gas cooker,Home,2,6800,13600,M-Pesa
+2026-12-16,Mombasa,Salim,Rice cooker,Home,1,3900,3900,M-Pesa
+2026-12-17,Westlands,Kevin,Rice cooker,Home,1,3900,3900,Card
+2026-12-17,Nairobi CBD,Grace,Phone charger,Electronics,2,650,1300,M-Pesa
+2026-12-17,Westlands,Faith,Gas cooker,Home,1,6800,6800,M-Pesa
+2026-12-18,Nairobi CBD,Brian,Water filter,Home,2,4300,8600,M-Pesa
+2026-12-18,Kisumu,Odhiambo,Solar lamp,Energy,1,1800,1800,M-Pesa
+2026-12-18,Nairobi CBD,Brian,Gas cooker,Home,1,6800,6800,M-Pesa
+2026-12-18,Westlands,Kevin,Bluetooth speaker,Electronics,3,3200,9600,Card
+2026-12-19,Nairobi CBD,Brian,Bluetooth speaker,Electronics,1,3200,3200,M-Pesa
+2026-12-19,Westlands,Faith,Solar lamp,Energy,3,1800,5400,M-Pesa
+2026-12-20,Westlands,Faith,Rice cooker,Home,1,3900,3900,M-Pesa
+2026-12-20,Nairobi CBD,Brian,Smartphone,Electronics,3,14999,44997,M-Pesa
+2026-12-20,Nairobi CBD,Brian,Solar home kit,Energy,1,12500,12500,Card
+2026-12-20,Westlands,Kevin,Solar lamp,Energy,1,1800,1800,M-Pesa
+2026-12-20,Westlands,Kevin,Solar home kit,Energy,1,12500,12500,M-Pesa
+2026-12-21,Nairobi CBD,Grace,Phone charger,Electronics,3,650,1950,M-Pesa
+2026-12-21,Nairobi CBD,Brian,Phone charger,Electronics,1,650,650,M-Pesa
+2026-12-21,Westlands,Faith,Smartphone,Electronics,1,14999,14999,M-Pesa
+2026-12-21,Mombasa,Mercy,Solar lamp,Energy,1,1800,1800,M-Pesa
+2026-12-22,Westlands,Kevin,Phone charger,Electronics,4,650,2600,M-Pesa
+2026-12-23,Nairobi CBD,Grace,Rice cooker,Home,1,3900,3900,Cash
+2026-12-24,Kisumu,Odhiambo,Solar lamp,Energy,2,1800,3600,M-Pesa
+2026-12-24,Mombasa,Salim,Gas cooker,Home,3,6800,20400,Card
+2026-12-24,Westlands,Kevin,Water filter,Home,3,4300,12900,Cash
+2026-12-24,Nairobi CBD,Grace,Solar lamp,Energy,4,1800,7200,Card
+2026-12-25,Westlands,Kevin,Gas cooker,Home,1,6800,6800,M-Pesa
+2026-12-25,Westlands,Kevin,Water filter,Home,1,4300,4300,M-Pesa
+2026-12-26,Kisumu,Joy,Solar home kit,Energy,1,12500,12500,Card
+2026-12-26,Westlands,Kevin,Gas cooker,Home,1,6800,6800,M-Pesa
+2026-12-26,Nairobi CBD,Grace,Gas cooker,Home,3,6800,20400,M-Pesa
+2026-12-26,Westlands,Kevin,Rice cooker,Home,1,3900,3900,Cash
+2026-12-26,Westlands,Faith,Smartphone,Electronics,2,14999,29998,Card
+2026-12-26,Nairobi CBD,Grace,Rice cooker,Home,1,3900,3900,Card
+2026-12-26,Nairobi CBD,Brian,Bluetooth speaker,Electronics,1,3200,3200,M-Pesa
+2026-12-27,Westlands,Kevin,Water filter,Home,1,4300,4300,Cash
+2026-12-27,Westlands,Faith,Smartphone,Electronics,1,14999,14999,Cash
+2026-12-27,Mombasa,Salim,Rice cooker,Home,2,3900,7800,M-Pesa
+2026-12-27,Westlands,Faith,Solar lamp,Energy,1,1800,1800,M-Pesa
+2026-12-28,Nairobi CBD,Grace,Smartphone,Electronics,1,14999,14999,Card
+2026-12-28,Mombasa,Mercy,Bluetooth speaker,Electronics,3,3200,9600,Card
+2026-12-28,Westlands,Kevin,Solar home kit,Energy,2,12500,25000,M-Pesa
+2026-12-29,Kisumu,Joy,Solar home kit,Energy,1,12500,12500,M-Pesa
+2026-12-29,Kisumu,Joy,Solar home kit,Energy,2,12500,25000,M-Pesa
+2026-12-29,Mombasa,Mercy,Solar lamp,Energy,1,1800,1800,M-Pesa
+2026-12-29,Westlands,Faith,Solar lamp,Energy,1,1800,1800,M-Pesa
+2026-12-30,Westlands,Kevin,Solar home kit,Energy,1,12500,12500,M-Pesa
+2026-12-30,Kisumu,Joy,Water filter,Home,1,4300,4300,Card
+2026-12-30,Kisumu,Odhiambo,Rice cooker,Home,1,3900,3900,M-Pesa
+2026-12-31,Westlands,Kevin,Rice cooker,Home,1,3900,3900,M-Pesa
+2026-12-31,Mombasa,Salim,Water filter,Home,2,4300,8600,Card
+2026-12-31,Westlands,Faith,Gas cooker,Home,1,6800,6800,M-Pesa

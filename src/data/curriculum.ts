@@ -5,7 +5,12 @@ export type LessonMeta = { title: string; minutes: number };
 export type Lesson = LessonMeta & { body: string; keyPoints: string[]; tryIt: string; quiz: Quiz | null };
 export type Course = {
   id: string; title: string; short: string; level: "Starter" | "Practitioner" | "Advanced" | string; hours: number;
-  project: string; summary: string; lines: string[]; lessons: LessonMeta[];
+  project: string; summary: string; lines: string[]; lessons: LessonMeta[]; exam?: Exam;
+};
+/** A practical exam: shared practice data, steps, what to submit, and the checks a trainer marks. */
+export type Exam = {
+  title: string; intro: string; data: { label: string; href: string }[]; steps: string[]; submit: string;
+  checks: string[]; answer_key?: string[];
 };
 export type Line = { id: string; slug: string; name: string; color: string; colorLight: string; blurb: string; who: string; courses: string[] };
 export type Goal = { id: string; name: string; route: string[] };

@@ -251,3 +251,20 @@ tr:last-child td { border-bottom: 0; }
 .cert .track-courses li { counter-increment: tc; display: flex; gap: 10px; align-items: baseline; }
 .cert .track-courses li::before { content: counter(tc, decimal-leading-zero); font: 500 12px var(--mono); color: #6b7080; }
 .track-cert-box { display: grid; gap: 12px; }
+
+/* Code blocks in lessons */
+.codeblock { position: relative; margin: 14px 0 18px; }
+.codeblock pre { background: #0e1117; color: #e6e9f2; border: 1px solid #262b36; border-radius: 12px; padding: 16px 16px 16px 16px; overflow-x: auto; font: 500 13.5px/1.55 var(--mono); tab-size: 2; margin: 0; }
+.codeblock pre code { background: none; padding: 0; color: inherit; font: inherit; white-space: pre; }
+.codeblock .copy { position: absolute; top: 8px; right: 8px; background: #1d2330; color: #e6e9f2; border: 1px solid #343b4a; border-radius: 8px; padding: 4px 10px; font-size: 12px; font-weight: 600; font-family: var(--mono); line-height: 1.4; cursor: pointer; }
+.codeblock .copy:hover { background: #2a3142; }
+.exam ol.steps { padding-left: 1.3em; display: grid; gap: 8px; }
+.exam .checks { list-style: none; padding: 0; display: grid; gap: 8px; }
+.exam .checks li { display: flex; gap: 10px; align-items: flex-start; }
+.exam .checks li::before { content: "✓"; font-weight: 700; color: var(--accent, #4f8a00); }
+.rubric { border: 1px dashed var(--line); border-radius: 12px; padding: 12px 14px; margin: 10px 0; }
+.rubric label { display: flex; gap: 10px; align-items: flex-start; padding: 4px 0; cursor: pointer; }
+/* Long inline code (formulas, method chains) must wrap on phones */
+:not(pre) > code { overflow-wrap: anywhere; word-break: break-word; }
+.codeblock { max-width: 100%; }
+.codeblock pre { max-width: 100%; }

@@ -44,6 +44,8 @@ def main():
         lines = [l for l, stops in A.ROUTES.items() if any(s == cid for s, _ in stops)]
         courses[cid] = {"id": cid, "title": title, "short": short, "level": level, "hours": hours,
                         "project": project, "summary": c.get("summary", ""), "lines": lines, "lessons": ls}
+        if c.get("exam"):
+            courses[cid]["exam"] = c["exam"]
     lines = []
     for L in A.LINES:
         lines.append({"id": L["id"], "slug": L["slug"], "name": L["name"], "color": L["c"], "colorLight": L["cl"],

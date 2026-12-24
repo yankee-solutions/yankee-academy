@@ -556,5 +556,371 @@
         }
       }
     ]
+  },
+  "apps-script": {
+    "summary": "Write small Google Apps Script programs that save hours: custom menus, emails sent from a sheet, scheduled reports and safe error handling. No coding background needed; every step is shown.",
+    "lessons": [
+      {
+        "title": "Your first script: the editor, Run and permissions",
+        "minutes": 15,
+        "body": "**Apps Script** is a free tool built into Google Sheets, Docs, Forms and Gmail. You write short JavaScript functions, and Google runs them for you: when you click a menu, when a form is submitted, or every morning at 8. It is the cheapest way for a small business to automate work it already does in Google Sheets.\n\nYou do not need to install anything. You need a Google account and a sheet.\n\n### Step by step: open the editor\n\n1. Open **sheets.new** to create a blank Google Sheet. Name it **Practice: Orders**.\n2. In the menu, click **Extensions → Apps Script**. A new tab opens with a file called `Code.gs`.\n3. Click **Untitled project** at the top and rename it **Orders automation**.\n4. Delete everything in `Code.gs` and paste this:\n\n```\nfunction hello() {\n  const sheet = SpreadsheetApp.getActiveSheet();\n  sheet.getRange('A1').setValue('Hello from Apps Script');\n  Logger.log('Wrote to the sheet called ' + sheet.getName());\n}\n```\n\n5. Press **Ctrl + S** (or the disk icon) to save.\n6. In the toolbar, check that **hello** is selected in the function list, then click **Run**.\n\n### The permission screen\n\nThe first time a script runs, Google asks you to allow it to use your sheet. This is normal.\n\n1. Click **Review permissions** and choose your account.\n2. You may see **\"Google hasn't verified this app\"**. That is because you wrote it yourself. Click **Advanced**, then **Go to Orders automation (unsafe)**.\n3. Read the list of permissions and click **Allow**.\n\nGo back to the sheet: cell A1 now says *Hello from Apps Script*. In the editor, the **Execution log** at the bottom shows your `Logger.log` message.\n\n### How to read the code\n\n- `function hello() { ... }` is a named block of steps. You run functions by name.\n- `SpreadsheetApp` is Google's toolbox for sheets. `getActiveSheet()` gets the tab you are looking at.\n- `getRange('A1')` points at a cell, and `setValue(...)` writes into it.\n- `Logger.log(...)` writes a note to the log, which is how you check what a script did.\n\nOnly allow scripts you wrote or fully understand. A script you allow can read and change everything its permissions list says.",
+        "key_points": [
+          "Apps Script is free and built into Google Sheets: Extensions → Apps Script.",
+          "A script is made of named functions; you pick one and click Run.",
+          "The first run asks for permission. 'Unverified app' is expected for your own script.",
+          "Logger.log and the Execution log show you what the script did."
+        ],
+        "try_it": "Create the Practice: Orders sheet, paste the hello function, run it and make it write your own name into B1 as well.",
+        "quiz": {
+          "q": "You run your own new script and Google says 'Google hasn't verified this app'. What does this mean?",
+          "options": [
+            "The script has a virus",
+            "Your script is not published by a verified developer, which is normal for your own script",
+            "Apps Script is blocked on your account",
+            "You must pay to run scripts"
+          ],
+          "answer": 1,
+          "why": "Scripts you write yourself are never 'verified'. You can continue through Advanced, as long as you trust the code."
+        }
+      },
+      {
+        "title": "Reading and writing sheet data",
+        "minutes": 15,
+        "body": "Most useful scripts do three things: read rows from a sheet, decide something about each row, and write a result back.\n\n### Set up the practice data\n\n1. Download the practice file **/practice/orders-sample.csv** from this Academy (the link is on the exam page of this course).\n2. In your Practice: Orders sheet, rename the first tab to **Orders** (double-click the tab name).\n3. Click **File → Import → Upload**, choose the file, and pick **Replace current sheet**.\n\nThe columns are: A **Date**, B **Customer**, C **Email**, D **Phone**, E **Item**, F **Amount**, G **Status**, H **Emailed**. Row 1 holds the headings.\n\n### Read everything at once\n\n```\nfunction totalPaid() {\n  const sheet = SpreadsheetApp.getActive().getSheetByName('Orders');\n  const rows = sheet.getDataRange().getValues();   // every row, as a list of lists\n  let total = 0;\n  for (let i = 1; i < rows.length; i++) {          // start at 1 to skip the headings\n    const amount = Number(rows[i][5]);              // column F = index 5\n    const status = rows[i][6];                      // column G = index 6\n    if (status === 'Paid') total += amount;\n  }\n  Logger.log('Total paid: KES ' + total.toLocaleString('en-KE'));\n  return total;\n}\n```\n\nRun **totalPaid** and read the result in the Execution log.\n\n**The one rule that confuses everyone:** in the list that `getValues()` returns, counting starts at **0** (column A is index 0, F is 5). In `getRange(row, column)`, counting starts at **1** (row 1 is the headings, column 6 is F). Write a small note at the top of your script if it helps.\n\n### Write many cells at once\n\nReading or writing one cell at a time inside a loop is slow. Read a block once, build the answers, and write the block once:\n\n```\nfunction flagBigOrders() {\n  const sheet = SpreadsheetApp.getActive().getSheetByName('Orders');\n  const last = sheet.getLastRow();\n  if (last < 2) return;                                     // no data yet\n  const amounts = sheet.getRange(2, 6, last - 1, 1).getValues();      // F2:F\n  const flags = amounts.map(r => [Number(r[0]) >= 10000 ? 'Big order' : '']);\n  sheet.getRange(1, 9).setValue('Flag');                    // heading in I1\n  sheet.getRange(2, 9, flags.length, 1).setValues(flags);   // I2:I\n}\n```\n\n### Your own spreadsheet formula\n\nA function with an input and a `return` can be used like a formula:\n\n```\nfunction KES(amount) {\n  return 'KES ' + Number(amount).toLocaleString('en-KE');\n}\n```\n\nType `=KES(F2)` in any cell. Custom formulas cannot send emails or change other cells; use them only to calculate.",
+        "key_points": [
+          "getValues() reads a whole block as a list of rows; setValues() writes a block back.",
+          "Lists count from 0, getRange counts from 1. This is the most common bug.",
+          "Read once, work in memory, write once. Cell-by-cell loops are slow.",
+          "A function that returns a value can be used as a custom formula like =KES(F2)."
+        ],
+        "try_it": "Write a function countUnpaid that logs how many orders have Status other than Paid. With the practice data the answer is 5.",
+        "quiz": {
+          "q": "In the list returned by getValues(), which index is column F?",
+          "options": [
+            "6",
+            "5",
+            "F",
+            "1"
+          ],
+          "answer": 1,
+          "why": "Lists start at 0: A is 0, B is 1 ... F is 5. In getRange, column F would be 6."
+        }
+      },
+      {
+        "title": "Custom menus and buttons",
+        "minutes": 10,
+        "body": "Nobody on your team should have to open the script editor. Give them a menu in the sheet instead.\n\n### Add a menu\n\n`onOpen` is a special name: Google runs it automatically every time the sheet opens.\n\n```\nfunction onOpen() {\n  SpreadsheetApp.getUi()\n    .createMenu('Yankee Tools')\n    .addItem('Send confirmations', 'sendConfirmations')\n    .addItem('Flag big orders', 'flagBigOrders')\n    .addItem('Show total paid', 'showTotalPaid')\n    .addToUi();\n}\n\nfunction showTotalPaid() {\n  const total = totalPaid();\n  SpreadsheetApp.getUi().alert('Total paid so far: KES ' + total.toLocaleString('en-KE'));\n}\n```\n\n1. Paste this below your other functions and save.\n2. Reload the sheet tab in your browser. After a few seconds, **Yankee Tools** appears next to **Help**.\n3. Click **Yankee Tools → Show total paid**.\n\n(The menu points at `sendConfirmations`, which you write in the next lesson. Until then that item shows an error, which is fine.)\n\n### Tell people it worked\n\n- `SpreadsheetApp.getActive().toast('Done: 12 rows flagged')` shows a small message in the corner.\n- `SpreadsheetApp.getUi().alert('...')` shows a box the person must close.\n\nUse a toast for routine work and an alert when the person must read something.\n\n### A button on the sheet\n\n1. **Insert → Drawing**, draw a rounded rectangle, type *Flag big orders*, click **Save and close**.\n2. Click the drawing, then the three dots on it, then **Assign script**, and type `flagBigOrders` (no brackets).\n\nButtons are handy on a dashboard tab, but menus are easier to maintain when you have many actions.",
+        "key_points": [
+          "onOpen() runs whenever the sheet opens; use it to build a custom menu.",
+          "Menu items call functions by name.",
+          "Use toast for quick confirmations and alert for messages people must read.",
+          "Drawings can act as buttons with Assign script."
+        ],
+        "try_it": "Add a fourth menu item, 'Count unpaid', that shows an alert with the number of unpaid orders.",
+        "quiz": {
+          "q": "Why does your custom menu appear without anyone running a script?",
+          "options": [
+            "Menus are always visible",
+            "Google runs the function named onOpen automatically when the sheet opens",
+            "You must publish the script",
+            "It only appears for the owner"
+          ],
+          "answer": 1,
+          "why": "onOpen is a simple trigger: Google runs it each time the file is opened."
+        }
+      },
+      {
+        "title": "Sending emails from a sheet, without duplicates",
+        "minutes": 15,
+        "body": "Sending a confirmation, a reminder or a receipt from a sheet is the most common small-business automation. The important part is to **never send the same email twice**. We do that with the **Emailed** column (H): the script writes the date it sent the email, and skips any row that already has a date.\n\nBefore testing, type **your own email address** in column C for three or four rows. Never test on real customers.\n\n```\nfunction sendConfirmations() {\n  const sheet = SpreadsheetApp.getActive().getSheetByName('Orders');\n  const rows = sheet.getDataRange().getValues();\n  let sent = 0;\n  for (let i = 1; i < rows.length; i++) {\n    const [date, customer, email, phone, item, amount, status, emailed] = rows[i];\n    if (!email || emailed) continue;              // no address, or already sent\n    const body =\n      'Hi ' + customer + ',\\n\\n' +\n      'Thank you for your order: ' + item + ' (KES ' + Number(amount).toLocaleString('en-KE') + ').\\n' +\n      'We will call you on ' + phone + ' to arrange delivery.\\n\\n' +\n      'Baraka Hardware';\n    MailApp.sendEmail(email, 'Order received: ' + item, body);\n    sheet.getRange(i + 1, 8).setValue(new Date());  // row i+1, column H\n    sent++;\n  }\n  SpreadsheetApp.getActive().toast(sent + ' confirmation(s) sent');\n}\n```\n\n### Step by step\n\n1. Paste the function, save, and run it from **Yankee Tools → Send confirmations**. Allow the new email permission.\n2. Check your inbox. Each row with your address sends one email, and column H fills with the date and time.\n3. Run it again. The toast says **0 confirmation(s) sent**. That is the test that matters.\n\n### Why `i + 1`?\n\n`rows[i]` is the list position (headings are position 0), but the sheet's real row number is one more, because sheet rows start at 1.\n\n### Limits you must know\n\n- A free Gmail account can send to about **100 recipients a day** from scripts; Google Workspace accounts get about **1,500**. Check what is left with `MailApp.getRemainingDailyQuota()`.\n- Emails come from the account that runs the script. Use a business account such as info@yourbusiness, not your personal one.\n- Only email people who expect it, such as customers who placed an order. For marketing messages you need their consent under Kenya's Data Protection Act.\n\n### HTML emails\n\nFor a nicer email, pass an object: `MailApp.sendEmail({to: email, subject: 'Order received', htmlBody: '<p>Hi <b>' + customer + '</b> ...</p>'})`. Keep it simple; many people read email on a phone.",
+        "key_points": [
+          "Mark each row when you email it, and skip marked rows, so nothing is sent twice.",
+          "Test only with your own address before touching real customers.",
+          "Sheet row number = list index + 1 when row 1 holds headings.",
+          "Mind the daily sending limit: about 100 a day on free Gmail, about 1,500 on Workspace."
+        ],
+        "try_it": "Run sendConfirmations twice and confirm that the second run sends nothing. Then clear one date in column H and run again: exactly one email should go.",
+        "quiz": {
+          "q": "How does the script avoid emailing the same customer twice?",
+          "options": [
+            "Gmail blocks duplicates automatically",
+            "It writes a date in the Emailed column and skips rows that already have one",
+            "It deletes the row after sending",
+            "It only runs once per day"
+          ],
+          "answer": 1,
+          "why": "The Emailed column is the script's memory. Any row with a date there is skipped."
+        }
+      },
+      {
+        "title": "Triggers: run on a timer or when a form is submitted",
+        "minutes": 15,
+        "body": "A **trigger** runs a function for you. You have already used one: `onOpen`. The useful ones for business are **time-driven** (every hour, every morning at 8) and **on form submit** (every time someone fills your Google Form).\n\n### First, set your time zone\n\nIn the editor, click the **gear icon (Project Settings)**, and set **Time zone** to **(GMT+03:00) Nairobi**. Otherwise \"8 am\" may mean 8 am in California.\n\n### A daily summary\n\n```\nfunction dailySummary() {\n  const tz = 'Africa/Nairobi';\n  const rows = SpreadsheetApp.getActive().getSheetByName('Orders').getDataRange().getValues().slice(1);\n  const yesterday = Utilities.formatDate(new Date(Date.now() - 24 * 60 * 60 * 1000), tz, 'yyyy-MM-dd');\n  const ofYesterday = rows.filter(r => r[0] instanceof Date && Utilities.formatDate(r[0], tz, 'yyyy-MM-dd') === yesterday);\n  const value = ofYesterday.reduce((sum, r) => sum + Number(r[5]), 0);\n  const unpaid = rows.filter(r => r[6] !== 'Paid').length;\n  const body =\n    'Orders yesterday: ' + ofYesterday.length + '\\n' +\n    'Value: KES ' + value.toLocaleString('en-KE') + '\\n' +\n    'Unpaid orders in total: ' + unpaid;\n  MailApp.sendEmail(Session.getEffectiveUser().getEmail(), 'Daily orders summary', body);\n}\n```\n\nRun it once by hand to check the email.\n\n### Step by step: add the trigger\n\n1. In the editor's left bar, click the **alarm clock (Triggers)**.\n2. Click **+ Add Trigger** (bottom right).\n3. Choose function **dailySummary**, event source **Time-driven**, type **Day timer**, time **8am to 9am**.\n4. Click **Save**.\n\nYou can also create it from code. Run this **once**, then check the Triggers page so you do not create copies:\n\n```\nfunction createTriggers() {\n  ScriptApp.newTrigger('dailySummary')\n    .timeBased().everyDays(1).atHour(8).inTimezone('Africa/Nairobi')\n    .create();\n  ScriptApp.newTrigger('sendConfirmations')\n    .timeBased().everyMinutes(15)\n    .create();\n}\n```\n\n### When a Google Form is submitted\n\nIf orders come from a Google Form linked to your sheet, add a trigger with event source **From spreadsheet** and event type **On form submit**. Your function receives the new answers:\n\n```\nfunction onOrderForm(e) {\n  const answers = e.namedValues;        // e.g. answers['Customer name'][0]\n  Logger.log('New order from ' + answers['Customer name'][0]);\n}\n```\n\nTime triggers run within the hour you choose, not at an exact minute. If a run fails, Google emails the owner a failure report; the next lesson shows how to handle errors yourself.",
+        "key_points": [
+          "Set the project time zone to Nairobi before using time triggers.",
+          "Time-driven triggers run a function every N minutes, hours or days.",
+          "Create a trigger once; check the Triggers page for duplicates.",
+          "On form submit triggers receive the new answers in e.namedValues."
+        ],
+        "try_it": "Add a Day timer trigger that runs dailySummary between 8 and 9 am, then take a screenshot of your Triggers page.",
+        "quiz": {
+          "q": "You set a trigger for 8 am but it ran at 8 am California time. What did you forget?",
+          "options": [
+            "To publish the script",
+            "To set the project time zone to Nairobi (or use inTimezone)",
+            "To share the sheet",
+            "To add onOpen"
+          ],
+          "answer": 1,
+          "why": "Triggers use the project's time zone. Set it in Project Settings, or use inTimezone('Africa/Nairobi')."
+        }
+      },
+      {
+        "title": "Errors, logs, safety and handing it over",
+        "minutes": 15,
+        "body": "A script that runs on a timer runs when nobody is watching. Build it so that when something goes wrong, you find out, nothing is sent twice, and someone else can take over.\n\n### Catch errors and log them\n\nCreate a tab called **Log** with headings **Time**, **Function**, **Error**. Then wrap the work:\n\n```\nfunction sendConfirmationsSafely() {\n  const lock = LockService.getScriptLock();\n  if (!lock.tryLock(30 * 1000)) return;            // another run is still going\n  try {\n    sendConfirmations();\n  } catch (err) {\n    SpreadsheetApp.getActive().getSheetByName('Log')\n      .appendRow([new Date(), 'sendConfirmations', String(err)]);\n    MailApp.sendEmail(Session.getEffectiveUser().getEmail(), 'Script error: sendConfirmations', String(err));\n  } finally {\n    lock.releaseLock();\n  }\n}\n```\n\nPoint your timer trigger at **sendConfirmationsSafely** instead of sendConfirmations.\n\n- `try { } catch (err) { }` stops one bad row from failing silently.\n- The **lock** stops two runs (say, the timer and a person using the menu) from emailing the same rows at once.\n- **Executions** (the list icon in the editor's left bar) shows every run, how long it took and any error.\n\n### Keep secrets out of the code\n\nNever paste passwords or API keys into `Code.gs`; anyone who can edit the sheet can read them. Store them in **Project Settings → Script Properties**, and read them with:\n\n```\nconst key = PropertiesService.getScriptProperties().getProperty('SMS_API_KEY');\n```\n\n### Limits worth knowing\n\n- One run can last about **6 minutes**. Process big sheets in batches.\n- Free accounts get about **90 minutes** of trigger run time a day; Workspace accounts more.\n- Emails, URL fetches and other services have daily quotas. Google's \"Quotas for Google Services\" page lists them.\n\n### Handing it over\n\n1. Add a **README** tab in the sheet: what each function does, which triggers run and when, who owns the script, and what to do when an error email arrives.\n2. Put a short comment above each function in the code.\n3. Make sure the sheet and script are owned by a **business account**, not one person's private Gmail. If the owner leaves and the account is deleted, the triggers stop.\n4. Keep a **test copy** of the sheet (File → Make a copy) and try changes there first.",
+        "key_points": [
+          "Wrap timed work in try/catch, log errors to a Log tab and email yourself.",
+          "LockService prevents two runs from processing the same rows at once.",
+          "Keep keys in Script Properties, never in the code.",
+          "Document triggers in a README tab and keep ownership on a business account."
+        ],
+        "try_it": "Break one email address on purpose (for example 'test@'), run sendConfirmationsSafely and check that a row appears in your Log tab.",
+        "quiz": {
+          "q": "Where should an SMS provider's API key go?",
+          "options": [
+            "At the top of Code.gs",
+            "In a cell on the Orders tab",
+            "In Script Properties, read with PropertiesService",
+            "In the README tab"
+          ],
+          "answer": 2,
+          "why": "Script Properties keeps keys out of the code and the sheet, so editors and viewers don't see them in plain text."
+        }
+      }
+    ],
+    "exam": {
+      "title": "Practical exam: automate an order tracker",
+      "intro": "Build a working order tracker for a hardware shop using the practice data. Every learner uses the same file, so a trainer can check your results exactly.",
+      "data": [
+        {
+          "label": "Practice orders (CSV)",
+          "href": "/practice/orders-sample.csv"
+        }
+      ],
+      "steps": [
+        "Create a Google Sheet named 'Exam: Orders automation'. Import orders-sample.csv into a tab named Orders (File → Import → Upload → Replace current sheet).",
+        "Type your own email address in column C (Email) for at least three rows. Leave the others empty.",
+        "Add a custom menu named Yankee Tools with three items: Send confirmations, Flag big orders and Show total paid.",
+        "Show total paid must show an alert with the total of all orders whose Status is Paid.",
+        "Flag big orders must write 'Big order' in column I for every order of KES 10,000 or more, using one setValues call.",
+        "Send confirmations must email each row that has an address and no date in column H, then write the date in H. A second run must send nothing.",
+        "Create a Log tab and a safe version of Send confirmations that writes any error to it.",
+        "Add a time-driven trigger that emails you a daily summary between 8 and 9 am Nairobi time.",
+        "Add a README tab explaining each function, the trigger, who owns the script and what to do if an error email arrives.",
+        "Copy your whole script into a tab named Code (paste it into cell A1), so a reviewer can read it without editing rights."
+      ],
+      "submit": "Share the sheet as 'Anyone with the link: Viewer' and paste that link. In the note box, paste a link to a 2 to 3 minute screen recording (Loom or Google Drive) showing: the Yankee Tools menu, Show total paid, an email arriving, a second Send confirmations run sending 0, and your Triggers page.",
+      "checks": [
+        "Yankee Tools menu appears with the three items (seen in the recording).",
+        "Show total paid shows KES 195,250 for the practice data.",
+        "Flag big orders marks exactly 7 rows as 'Big order' in column I.",
+        "Confirmation emails arrive and column H fills with a date for those rows.",
+        "A second Send confirmations run sends 0 emails.",
+        "Errors are caught and written to the Log tab (shown in the recording or clear in the code).",
+        "A daily time trigger for the summary exists, in Nairobi time.",
+        "No passwords or API keys appear in the code.",
+        "The README tab explains each function, the trigger and the owner."
+      ],
+      "answer_key": [
+        "Total paid (Status = Paid): KES 195,250",
+        "Big orders (Amount ≥ 10,000): 7 rows",
+        "Unpaid orders: 5",
+        "Rows of data: 30"
+      ]
+    }
+  },
+  "gs-dashboards": {
+    "summary": "Turn a messy sales sheet into a live dashboard that updates itself and lands in your manager's inbox every Monday, using Google Sheets, a little Apps Script and, when you outgrow it, Looker Studio.",
+    "lessons": [
+      {
+        "title": "Plan the dashboard before you build it",
+        "minutes": 10,
+        "body": "Most dashboards fail because they show everything. A good one answers **three to five questions** that someone asks every week, such as: *How much did we sell? Which branch is behind? Are customers paying by M-Pesa or cash?*\n\n### Step 1: write the questions\n\nAsk the person who will use it (often the owner or a manager): \"What do you look at on Monday morning, and what do you do when it looks bad?\" Write their questions down. Each becomes one number or one chart.\n\n### Step 2: pick the numbers (KPIs)\n\nFor a shop, a typical first dashboard has:\n\n- **Total sales** (KES) for the period\n- **Number of orders**\n- **Average order value** = total sales ÷ orders\n- **Best branch** or best salesperson\n- A **trend**: sales by month or week\n\n### Step 3: use three tabs\n\n1. **Data**: the raw rows, exactly as they come in. Nobody types here by hand.\n2. **Calc**: the formulas that summarise Data. Messy is fine here.\n3. **Dashboard**: only what people need to see: big numbers, a few charts and a filter.\n\nKeeping these separate means you can replace the data every day without breaking the charts.\n\n### Step 4: sketch it on paper\n\nDraw four boxes across the top for the big numbers and two or three charts below. It takes five minutes and saves an hour of moving things around.\n\n### Get the practice data\n\nDownload **/practice/sales-sample.csv** (link on this course's exam page). It holds 320 sales from four branches over October to December 2026, with the columns A **Date**, B **Branch**, C **Salesperson**, D **Product**, E **Category**, F **Qty**, G **Unit price**, H **Total**, I **Payment**. Create a Google Sheet called **Practice: Sales dashboard**, name the first tab **Data**, and import the file into it (File → Import → Upload → Replace current sheet). Add two empty tabs: **Calc** and **Dashboard**.",
+        "key_points": [
+          "Start from three to five questions the user asks every week.",
+          "Each question becomes one number or one chart.",
+          "Use three tabs: Data (raw), Calc (formulas), Dashboard (display).",
+          "Sketch the layout on paper first."
+        ],
+        "try_it": "Write the three questions your own manager or a client would want answered every Monday, and the number that answers each.",
+        "quiz": {
+          "q": "Why keep raw data on its own Data tab?",
+          "options": [
+            "It looks nicer",
+            "You can replace the data without breaking the formulas and charts that read from it",
+            "Google requires it",
+            "It makes the file smaller"
+          ],
+          "answer": 1,
+          "why": "Separating raw data from calculations means refreshing data never overwrites your work."
+        }
+      },
+      {
+        "title": "Summarise with QUERY, SUMIFS and pivot tables",
+        "minutes": 15,
+        "body": "On the **Calc** tab, turn 320 rows into small tables your charts can read.\n\n### Sales by branch with QUERY\n\nIn **Calc!A1**, type:\n\n```\n=QUERY(Data!A:I, \"select B, sum(H), count(H) where A is not null group by B order by sum(H) desc label sum(H) 'Sales (KES)', count(H) 'Orders'\", 1)\n```\n\nQUERY uses letters for columns: B is Branch, H is Total. `group by B` makes one row per branch. The `1` at the end tells QUERY the data has one heading row.\n\n### Sales by month\n\nIn **Calc!E1**:\n\n```\n=QUERY(Data!A:I, \"select year(A), month(A)+1, sum(H) where A is not null group by year(A), month(A)+1 order by year(A), month(A)+1 label year(A) 'Year', month(A)+1 'Month', sum(H) 'Sales (KES)'\", 1)\n```\n\n`month()` counts January as 0, so we add 1.\n\n### Sales by payment method\n\nIn **Calc!A10**:\n\n```\n=QUERY(Data!A:I, \"select I, sum(H) where A is not null group by I label sum(H) 'Sales (KES)'\", 1)\n```\n\n### Single numbers with SUMIFS and COUNTIFS\n\nFor the big numbers, simple formulas are easier to check:\n\n- Total sales: `=SUM(Data!H2:H)`\n- Orders: `=COUNTA(Data!A2:A)`\n- Average order: `=IFERROR(ROUND(SUM(Data!H2:H)/COUNTA(Data!A2:A)), 0)`\n- Westlands sales: `=SUMIFS(Data!H:H, Data!B:B, \"Westlands\")`\n- December sales: `=SUMIFS(Data!H:H, Data!A:A, \">=\"&DATE(2026,12,1), Data!A:A, \"<\"&DATE(2027,1,1))`\n\n### Or a pivot table, no formulas\n\nClick any cell in Data, then **Insert → Pivot table → New sheet**. In the editor on the right, add **Branch** under Rows and **Total** under Values (SUM). Pivot tables are quick to explore; QUERY is easier to point charts at and to control.\n\n### Check your work\n\nWith the practice data, total sales should be **KES 3,355,631** across **320** orders. If your total differs, look for numbers stored as text (they sit on the left of the cell) and use **Format → Number → Number**.",
+        "key_points": [
+          "QUERY summarises data with a short SQL-like sentence: select, where, group by, order by, label.",
+          "SUMIFS and COUNTIFS are best for single headline numbers.",
+          "Pivot tables are a fast, formula-free way to explore.",
+          "Always check one number by hand against the raw data."
+        ],
+        "try_it": "Write a QUERY on Calc that shows sales by salesperson, highest first.",
+        "quiz": {
+          "q": "In a QUERY formula on Data!A:I, which letter refers to the Total column?",
+          "options": [
+            "T",
+            "H",
+            "8",
+            "Total"
+          ],
+          "answer": 1,
+          "why": "QUERY refers to columns by their sheet letter. Total is in column H."
+        }
+      },
+      {
+        "title": "Scorecards, charts and a branch filter",
+        "minutes": 15,
+        "body": "Now build the **Dashboard** tab people will look at.\n\n### The big numbers\n\n1. In Dashboard, put labels in **B4:E4**: *Total sales*, *Orders*, *Average order*, *Best branch*.\n2. In **B5:E5**, the formulas:\n\n```\n=SUMIFS(Data!H:H, Data!B:B, IF($B$2=\"All branches\", \"*\", $B$2))\n=COUNTIFS(Data!B2:B, IF($B$2=\"All branches\", \"*\", $B$2))\n=IFERROR(ROUND(B5/C5), 0)\n=INDEX(Calc!A2:A5, 1)\n```\n\n(Best branch reads the first row of the sorted branch table you made in Calc.)\n\n3. Format B5 and D5 as currency: **Format → Number → Custom currency**, choose KES. Make row 5 large and bold.\n\n### A branch filter\n\n1. In **B2**, click **Data → Data validation → Add rule**.\n2. Criteria: **Dropdown**, with the options *All branches*, *Nairobi CBD*, *Westlands*, *Mombasa*, *Kisumu*.\n3. Choose *Westlands*: Total sales and Orders change. The `\"*\"` in the formula means \"any branch\" when *All branches* is selected.\n\n### Charts\n\n1. Select **Calc!E1:G4** (sales by month), then **Insert → Chart**. In the chart editor choose **Column chart** or **Line chart**. Drag it onto the Dashboard tab (cut and paste the chart).\n2. Select the branch table and insert a **Bar chart**.\n3. Select the payment table and insert a **Pie chart**. Most of these sales are paid by M-Pesa, which is worth showing the owner.\n\nGive every chart a clear title that says what it shows, such as *Sales by month (KES)*, not *Chart 1*.\n\n### Small touches that help\n\n- `=SPARKLINE(Calc!G2:G4)` draws a tiny trend line inside one cell.\n- **Format → Conditional formatting** can turn a number red when it is below target.\n- **View → Freeze** the top rows so the filter stays visible.\n- Leave white space. Four numbers and three charts are plenty.",
+        "key_points": [
+          "Headline numbers sit in large cells at the top; charts go below.",
+          "A Data validation dropdown plus SUMIFS with \"*\" gives you a working filter.",
+          "Point charts at the small Calc tables, not the raw data.",
+          "Every chart needs a title that says what it shows."
+        ],
+        "try_it": "Add a fifth number, 'M-Pesa share', showing the percentage of sales paid by M-Pesa. (For all branches it is about 59%.)",
+        "quiz": {
+          "q": "Your SUMIFS uses IF(B2=\"All branches\", \"*\", B2). What does the \"*\" do?",
+          "options": [
+            "Multiplies the result",
+            "Matches any text, so every branch is included",
+            "Marks the cell as required",
+            "Nothing; it is a comment"
+          ],
+          "answer": 1,
+          "why": "In SUMIFS and COUNTIFS, * is a wildcard that matches any text."
+        }
+      },
+      {
+        "title": "Refresh the data automatically with Apps Script",
+        "minutes": 15,
+        "body": "A dashboard is only useful if the data is fresh. In real life, sales are typed into a separate sheet by the branches, or exported as a CSV each day. Let a script copy the latest data in, on a timer.\n\n### Option A: copy from another Google Sheet\n\n1. Create a second Google Sheet called **Sales source** and import sales-sample.csv into a tab named **Sales**. This stands in for the sheet your branches fill in.\n2. Copy its ID: in the address bar, it is the long code between `/d/` and `/edit`.\n3. In your dashboard sheet, open **Extensions → Apps Script** and paste:\n\n```\nconst SOURCE_ID = 'PASTE-THE-SOURCE-SHEET-ID-HERE';\n\nfunction refreshData() {\n  const values = SpreadsheetApp.openById(SOURCE_ID).getSheetByName('Sales').getDataRange().getValues();\n  const ss = SpreadsheetApp.getActive();\n  const data = ss.getSheetByName('Data');\n  data.clearContents();                                            // remove old rows\n  data.getRange(1, 1, values.length, values[0].length).setValues(values);\n  ss.getSheetByName('Dashboard').getRange('E2')\n    .setValue('Last updated: ' + Utilities.formatDate(new Date(), 'Africa/Nairobi', 'd MMM yyyy, HH:mm'));\n}\n```\n\n4. Run **refreshData** and allow the permissions. Your Data tab is replaced and the Dashboard shows *Last updated*.\n5. Test it: add a sale in Sales source, run refreshData again, and watch Total sales go up.\n\n### Option B: import the newest CSV from a Drive folder\n\nIf your system emails or exports a CSV every day, save it into one Drive folder and use:\n\n```\nconst FOLDER_ID = 'PASTE-THE-DRIVE-FOLDER-ID-HERE';\n\nfunction importLatestCsv() {\n  const files = DriveApp.getFolderById(FOLDER_ID).getFilesByType(MimeType.CSV);\n  let latest = null;\n  while (files.hasNext()) {\n    const f = files.next();\n    if (!latest || f.getLastUpdated() > latest.getLastUpdated()) latest = f;\n  }\n  if (!latest) return;\n  const rows = Utilities.parseCsv(latest.getBlob().getDataAsString());\n  const data = SpreadsheetApp.getActive().getSheetByName('Data');\n  data.clearContents();\n  data.getRange(1, 1, rows.length, rows[0].length).setValues(rows);\n}\n```\n\n(Numbers from a CSV arrive as text. If totals look wrong, select column H and use Format → Number → Number, or convert with `Number()` in the script.)\n\n### Run it on a timer\n\nOpen **Triggers → + Add Trigger**, choose **refreshData**, **Time-driven**, **Hour timer**, **Every hour**. Set the project time zone to Nairobi first (Project Settings).\n\nYour formulas and charts update on their own, because they read the Data tab.",
+        "key_points": [
+          "Let a script copy fresh data into the Data tab; formulas and charts follow.",
+          "openById reads another sheet; DriveApp can find the newest CSV in a folder.",
+          "Write a 'Last updated' stamp so people trust the numbers.",
+          "Add an hourly or daily time trigger to refresh without anyone clicking."
+        ],
+        "try_it": "Build Option A, add one new sale of KES 5,000 in Sales source, run refreshData and check Total sales rises by exactly 5,000.",
+        "quiz": {
+          "q": "After refreshData replaces the Data tab, why do the charts update without changes?",
+          "options": [
+            "Google redraws all charts every hour",
+            "The formulas and charts read from the Data tab, so new rows flow through",
+            "The script redraws the charts",
+            "They don't; you must rebuild them"
+          ],
+          "answer": 1,
+          "why": "Because Calc and the charts read the Data tab, replacing the data updates everything downstream."
+        }
+      },
+      {
+        "title": "Email a dashboard summary every Monday",
+        "minutes": 10,
+        "body": "Many managers will never open the dashboard. Send them the numbers instead.\n\n### A Settings tab for recipients\n\nCreate a tab named **Settings**. In A1 type *Recipients* and in B1 the email addresses, separated by commas. Changing who receives it then needs no code.\n\n### The script\n\n```\nfunction emailWeeklySummary() {\n  const ss = SpreadsheetApp.getActive();\n  const d = ss.getSheetByName('Dashboard');\n  const to = ss.getSheetByName('Settings').getRange('B1').getValue();\n  const sales = d.getRange('B5').getDisplayValue();     // keeps the KES formatting\n  const orders = d.getRange('C5').getDisplayValue();\n  const average = d.getRange('D5').getDisplayValue();\n  const best = d.getRange('E5').getDisplayValue();\n  const html =\n    '<h2 style=\"margin:0 0 8px\">Weekly sales summary</h2>' +\n    '<p>Total sales: <b>' + sales + '</b><br>' +\n    'Orders: <b>' + orders + '</b><br>' +\n    'Average order: <b>' + average + '</b><br>' +\n    'Best branch: <b>' + best + '</b></p>' +\n    '<p><a href=\"' + ss.getUrl() + '\">Open the full dashboard</a></p>';\n  MailApp.sendEmail({ to: to, subject: 'Weekly sales summary', htmlBody: html });\n}\n```\n\n`getDisplayValue()` returns the number as it looks on screen (for example *KES 3,355,631*), so the email matches the dashboard.\n\n### Step by step\n\n1. Put your own address in Settings!B1 and run **emailWeeklySummary**. Check the email on your phone.\n2. Open **Triggers → + Add Trigger**: function **emailWeeklySummary**, **Time-driven**, **Week timer**, **Every Monday**, **7am to 8am**.\n\nOr create it once from code:\n\n```\nfunction createWeeklyTrigger() {\n  ScriptApp.newTrigger('emailWeeklySummary')\n    .timeBased().onWeekDay(ScriptApp.WeekDay.MONDAY).atHour(7).inTimezone('Africa/Nairobi')\n    .create();\n}\n```\n\n### Make it reliable\n\n- Run **refreshData** before the email (for example at 6 am), so the numbers are fresh.\n- Wrap the function in `try/catch` and log errors, as in the Apps Script course.\n- Keep the email short. A link to the dashboard is better than ten numbers.",
+        "key_points": [
+          "Email the headline numbers to people who will not open the dashboard.",
+          "Keep recipients on a Settings tab, not in the code.",
+          "getDisplayValue keeps the formatting you see on screen.",
+          "Refresh the data before the weekly email trigger runs."
+        ],
+        "try_it": "Set up the Monday trigger and send yourself a test email. Check it on your phone.",
+        "quiz": {
+          "q": "Why read the numbers with getDisplayValue instead of getValue?",
+          "options": [
+            "It is faster",
+            "It returns the value as formatted on screen, like 'KES 3,355,631'",
+            "getValue does not work on formulas",
+            "It sends the email automatically"
+          ],
+          "answer": 1,
+          "why": "getDisplayValue gives the formatted text, so the email looks exactly like the dashboard."
+        }
+      },
+      {
+        "title": "Share it safely, or move to Looker Studio",
+        "minutes": 10,
+        "body": "### Share without breaking it\n\n- Share the dashboard as **Viewer** for most people. Only the person who maintains it needs Editor.\n- Protect the engine: right-click the **Data** and **Calc** tabs, choose **Protect sheet**, and allow only yourself to edit. Hide them if people find them confusing.\n- Never put customer phone numbers or personal data on the Dashboard tab if it is shared widely. Show totals, not people.\n- If you share outside the business, make a separate sheet that pulls only the summary, using `=IMPORTRANGE(\"sheet link\", \"Dashboard!A1:F20\")`.\n\n### When to move to Looker Studio\n\nGoogle Sheets dashboards are perfect up to a few thousand rows and a handful of viewers. Move to **Looker Studio** (free, at lookerstudio.google.com) when:\n\n- the data grows into tens of thousands of rows and the sheet slows down,\n- you want date-range pickers and filters that each viewer can use without changing the sheet,\n- you need to combine Google Sheets with GA4, Google Ads or BigQuery.\n\n### Step by step: your sheet in Looker Studio\n\n1. Open **lookerstudio.google.com** and click **Blank report**.\n2. Choose the **Google Sheets** connector, pick your sheet and the **Data** tab, and click **Add**.\n3. Add a **Scorecard** and set its metric to **Total** (Sum). It should show 3,355,631 for the practice data.\n4. Add a **Time series** chart with **Date** as the dimension and **Total** as the metric.\n5. Add a **Date range control** and a **Drop-down list** control on **Branch**.\n6. Click **Share** and add viewers, just as in Google Docs.\n\nYour Apps Script refresh keeps working: Looker Studio reads the same Data tab.",
+        "key_points": [
+          "Share as Viewer; protect the Data and Calc tabs.",
+          "Show totals, not personal data, on widely shared dashboards.",
+          "Move to Looker Studio for large data, viewer-controlled filters or many sources.",
+          "Looker Studio can read the same sheet your script refreshes."
+        ],
+        "try_it": "Protect your Data and Calc tabs, then build a one-page Looker Studio report with one scorecard and one time series chart from the same sheet.",
+        "quiz": {
+          "q": "Which is the best reason to move a dashboard from Sheets to Looker Studio?",
+          "options": [
+            "You want to use colours",
+            "The data has grown large and viewers need their own date filters",
+            "You want to email it",
+            "Sheets cannot draw charts"
+          ],
+          "answer": 1,
+          "why": "Looker Studio handles bigger data and lets each viewer filter without changing the sheet."
+        }
+      }
+    ],
+    "exam": {
+      "title": "Practical exam: a self-updating sales dashboard",
+      "intro": "Build a sales dashboard for a four-branch electronics shop from the practice data, refresh it with Apps Script and email it every Monday. Every learner uses the same data, so a trainer can check your numbers exactly.",
+      "data": [
+        {
+          "label": "Practice sales (CSV)",
+          "href": "/practice/sales-sample.csv"
+        }
+      ],
+      "steps": [
+        "Create a Google Sheet named 'Sales source' and import sales-sample.csv into a tab named Sales.",
+        "Create a second Google Sheet named 'Exam: Sales dashboard' with tabs Data, Calc, Dashboard and Settings.",
+        "Write refreshData in the dashboard sheet's Apps Script to copy Sales source into Data and stamp 'Last updated' on the Dashboard. Run it once.",
+        "On Calc, build QUERY tables for sales by branch, by month and by payment method.",
+        "On Dashboard, show four big numbers: Total sales, Orders, Average order and Best branch.",
+        "Add a branch dropdown that changes Total sales and Orders.",
+        "Add three titled charts: sales by month, sales by branch and sales by payment method.",
+        "Add an hourly (or daily) trigger for refreshData and a Monday 7 to 8 am Nairobi trigger for an HTML summary email to the address in Settings!B1.",
+        "Protect the Data and Calc tabs.",
+        "Copy your script into a tab named Code (cell A1) so a reviewer can read it."
+      ],
+      "submit": "Share the dashboard sheet as 'Anyone with the link: Viewer' and paste that link. In the note box, paste a link to a 2 to 3 minute screen recording showing: the branch filter changing the numbers, refreshData after adding one sale in Sales source, the summary email, and your Triggers page.",
+      "checks": [
+        "Total sales shows KES 3,355,631 and Orders shows 320 for All branches.",
+        "Average order shows KES 10,486 (rounded).",
+        "Best branch shows Nairobi CBD.",
+        "Choosing Westlands shows KES 948,833 and 94 orders.",
+        "Three charts with clear titles: by month, by branch, by payment method.",
+        "'Last updated' changes when refreshData runs, and a new sale in Sales source appears in the totals.",
+        "Triggers exist for refreshData and for the Monday summary email, in Nairobi time.",
+        "The summary email arrives with formatted numbers and a link to the dashboard.",
+        "Data and Calc tabs are protected; no personal data is shown on the Dashboard."
+      ],
+      "answer_key": [
+        "Total sales: KES 3,355,631 from 320 orders (average KES 10,486)",
+        "By branch: Nairobi CBD 1,326,117 · Westlands 948,833 (94 orders) · Kisumu 555,589 · Mombasa 525,092",
+        "By month: Oct 2026 1,180,380 · Nov 946,331 · Dec 1,228,920",
+        "By payment: M-Pesa 1,994,913 (about 59%) · Cash 721,336 · Card 639,382"
+      ]
+    }
   }
 }

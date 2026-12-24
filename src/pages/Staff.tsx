@@ -21,7 +21,14 @@ export function Trainer() {
   };
   useEffect(() => { load(); }, []);
   const review = async (s: Submission, status: "approved" | "changes_requested") => {
-    const feedback = (document.getElementById("fb-" + s.id) as HTMLTextAreaElement | null)?.value || "";
+    const box = document.getElementById("fb-" + s.id) as HTMLTextAreaElement | null;
+    const exam = COURSES[s.courseId]?.exam;
+    if (exam) {
+      const missed = exam.checks.filter((_, i) => !(document.getElementById(`rb-${s.id}-${i}`) as HTMLInputElement | null)?.checked);
+      if (status === "approved" && missed.length) return toast(`Tick all ${exam.checks.length} checks before approving, or ask for changes.`);
+      if (status === "changes_requested" && box && !box.value.trim() && missed.length) box.value = "Not yet met:\n- " + missed.join("\n- ");
+    }
+    const feedback = box?.value || "";
     if (status === "changes_requested" && !feedback.trim()) return toast("Add feedback so the learner knows what to change.");
     try { await api.review(s.id, status, feedback); toast(status === "approved" ? "Approved." : "Sent back with feedback."); load(); }
     catch (x) { toast(errorText(x)); }
@@ -44,6 +51,7 @@ export function Trainer() {
             <p style={{ margin: "10px 0", wordBreak: "break-all" }}><a href={s.url} target="_blank" rel="noopener noreferrer nofollow">{s.url}</a></p>
             {s.note && <p className="muted" style={{ marginTop: 0 }}>{s.note}</p>}
             <p className="small muted" style={{ marginTop: 0 }}>Brief: {COURSES[s.courseId]?.project}</p>
+            {COURSES[s.courseId]?.exam && <Rubric id={s.id} checks={COURSES[s.courseId]!.exam!.checks} answers={COURSES[s.courseId]!.exam!.answer_key || []} />}
             <label className="field"><span>Feedback</span><textarea id={"fb-" + s.id} defaultValue={s.feedback || ""} maxLength={2000} /></label>
             <div style={{ display: "flex", gap: 10, flexWrap: "wrap" }}>
               <button className="btn primary small" onClick={() => review(s, "approved")}>Approve</button>
@@ -172,6 +180,22 @@ export function CertificatePage() {
         <a className="btn" href={`https://www.linkedin.com/sharing/share-offsite/?url=${encodeURIComponent(url)}`} target="_blank" rel="noopener noreferrer">Share on LinkedIn</a>
         {c && <Link className="btn" to={`/courses/${c.id}`}>About this course</Link>}
       </div>
+      )}
+    </div>
+  );
+}
+
+/** Trainer checklist for a practical exam. Approve needs every box ticked; unticked items prefill feedback. */
+function Rubric({ id, checks, answers }: { id: string; checks: string[]; answers: string[] }) {
+  return (
+    <div className="rubric">
+      <b>Marking checklist</b>
+      {checks.map((c, i) => (
+        <label key={i}><input type="checkbox" id={`rb-${id}-${i}`} /> <span>{c}</span></label>
+      ))}
+      {answers.length > 0 && (
+        <details style={{ marginTop: 6 }}><summary className="small">Answer key for the practice data</summary>
+          <ul className="small" style={{ margin: "6px 0 0" }}>{answers.map((a, i) => <li key={i}>{a}</li>)}</ul></details>
       )}
     </div>
   );

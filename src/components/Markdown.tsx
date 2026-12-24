@@ -1,6 +1,7 @@
-import { Fragment, type ReactNode } from "react";
+import { Fragment, useState, type ReactNode } from "react";
 
-/** A small, safe Markdown renderer for lesson text: paragraphs, ### headings, - and 1. lists, **bold**, *italic*.
+/** A small, safe Markdown renderer for lesson text: paragraphs, ### headings, - and 1. lists, **bold**, *italic*, `code`
+ *  and ``` fenced code blocks (shown with a Copy button).
  *  It builds React elements only (never raw HTML), so lesson text can't inject markup. */
 function inline(text: string): ReactNode[] {
   const out: ReactNode[] = [];
@@ -19,8 +20,33 @@ function inline(text: string): ReactNode[] {
   return out;
 }
 
+function CodeBlock({ code }: { code: string }) {
+  const [copied, setCopied] = useState(false);
+  const copy = async () => {
+    try { await navigator.clipboard.writeText(code); setCopied(true); setTimeout(() => setCopied(false), 1600); } catch { /* clipboard blocked */ }
+  };
+  return (
+    <div className="codeblock">
+      <button type="button" className="copy" onClick={copy} aria-label="Copy code">{copied ? "Copied" : "Copy"}</button>
+      <pre><code>{code}</code></pre>
+    </div>
+  );
+}
+
 export function Markdown({ text }: { text: string }) {
-  const blocks = text.replace(/\r/g, "").split(/\n{2,}/);
+  // Pull out fenced code first (it may contain blank lines), then treat the rest as normal blocks.
+  const parts = text.replace(/\r/g, "").split(/^```[a-z]*\n([\s\S]*?)^```\s*$/m);
+  return (
+    <>
+      {parts.map((part, pi) =>
+        pi % 2 === 1 ? <CodeBlock key={"c" + pi} code={part.replace(/\n$/, "")} /> : <Fragment key={"t" + pi}><Blocks text={part} /></Fragment>,
+      )}
+    </>
+  );
+}
+
+function Blocks({ text }: { text: string }) {
+  const blocks = text.split(/\n{2,}/);
   return (
     <>
       {blocks.map((b, i) => {
